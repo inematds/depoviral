@@ -289,6 +289,8 @@
 .cel-capa{position:absolute;inset:0;display:flex;flex-direction:column;justify-content:flex-end;align-items:center;padding:0 8px 26px;background:linear-gradient(transparent 30%,rgba(0,0,0,.85));font:900 1.3rem/1.05 Sora,sans-serif;color:#fff;text-align:center}
 .cel-capa .am{background:#FACC15;color:#1a1206;padding:2px 6px;margin-top:4px}
 .scan .cel-capa.on:not(.cur){opacity:0}
+.cel-clip{position:absolute;inset:0;display:flex;flex-direction:column;justify-content:space-between;padding:8px 8px 60px;background:linear-gradient(160deg,#3a2a3a,#1b1b24)}
+.scan .cel-clip:not(.cur){opacity:0}
 .cel-rel{text-align:center;font:600 .8rem Sora,sans-serif;color:var(--mut);margin-top:10px}
 .sinais{display:grid;gap:12px}
 .faixa-uma{position:relative;height:30px;border-radius:6px;overflow:hidden;background:#0c0c10}
@@ -331,7 +333,7 @@
     <span class="sep" aria-hidden="true">-</span>
     <a class="pro" href="https://inema.pro" target="_blank" rel="noopener">PRO</a>
   </span>
-  <nav class="menu" aria-label="Sections"><a href="#jeitos">3 formats</a><a href="#importantes">Questions</a><a href="#comecar">In practice</a><a href="#prova">Measured</a></nav>
+  <nav class="menu" aria-label="Sections"><a href="#jeitos">3 formats</a><a href="#importantes">Questions</a><a href="#comecar">In practice</a><a href="#video">Videos</a><a href="#prova">Measured</a></nav>
   <span class="lang" aria-label="Language"><a href="../">PT</a><a class="on" aria-current="true" href="./">EN</a><a href="../es/">ES</a></span>
 </div></div>
 
@@ -350,7 +352,7 @@
 <a class="btn ghost" href="#jeitos">See the 3 formats</a>
 </div>
 <ul class="fatos">
-<li><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M20 6 9 17l-5-5"/></svg><span>The kit is free. You’ll need a computer with a graphics card and a paid HeyGen plan.</span></li>
+<li><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M20 6 9 17l-5-5"/></svg><span>The kit is free. You’ll need a computer with a graphics card, a paid HeyGen subscription, and a paid subscription to either Claude or Codex.</span></li>
 <li><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M20 6 9 17l-5-5"/></svg><span>You see the real person and the source on screen, and hear their exact words. AI never recreates their face.</span></li>
 <li><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M20 6 9 17l-5-5"/></svg><span>3 videos were published on YouTube on December 14, 2026, ranging from 58 seconds to 2 minutes and 35 seconds.</span></li>
 </ul>
@@ -370,7 +372,7 @@
 </ul>
 <p class="mut">Leave your computer on while it transcribes the footage and puts the video together. Your avatar comes from HeyGen.</p>
 <h2 style="margin-top:44px">What are reaction videos and avatars?</h2>
-<p class="sub">In a reaction video, someone shows another video and comments on it. Here, the screen is split: the original clip plays at the top, and your avatar appears below. HeyGen is a website that turns what you write into a video with a digital presenter that looks and sounds like you. You write it, and your avatar says it.</p>
+<p class="sub">In a reaction video, someone shows another video and comments on it. Here, the person fills the screen while they speak. When your avatar comments, the screen splits, with a silent clip of the person on top and your avatar below. HeyGen is a website that turns what you write into a video with a digital presenter that looks and sounds like you. You write it, and your avatar says it.</p>
 
 <p class="analogia"><b>Like in everyday life:</b> think of a soccer commentator. The player scores the goal, the commentator explains the play, and everyone knows who scored. In depoviral, the person tells their own story, with their name on screen. Your commentary is labeled as opinion.</p>
 </div></div></section>
@@ -421,7 +423,7 @@
 </article>
 <article class="passo">
 <header><span class="n">3</span><h3>The AI writes the script</h3></header>
-<div class="quem"><span class="tag ia">The AI</span><p>It uses the person's own strongest line or title as the headline, selects clips that quote them word for word, and writes your commentary between the clips. The script makes clear which claims come from the person and which opinions are yours.</p></div>
+<div class="quem"><span class="tag ia">The AI</span><p>It takes the headline from the person’s strongest line or title, or writes one that sums up the story accurately. Then it selects clips that quote them word for word and writes your commentary between the clips. The script makes clear which claims come from the person and which opinions are yours.</p></div>
 <div class="quem"><span class="tag">You</span><p>Read and approve the script before the program makes the video.</p></div>
 <p class="porque"><span>Why</span> The clips stay short, and your commentary takes up most of the video. That gives you room to respond to what the person says in your own words.</p>
 </article>
@@ -433,11 +435,11 @@
 <article class="passo">
 <header><span class="n">5</span><h3>The avatar delivers the commentary</h3></header>
 <div class="quem"><span class="tag prog">The program</span><p>It sends the commentary to the HeyGen studio, which returns a video of your avatar speaking. If you want to hear the person in Portuguese, a voice generated on your computer reads the translation while the original audio plays quietly underneath.</p></div>
-<p class="porque"><span>Why</span> The dub uses a different voice and keeps the original lip movements. The screen says "dubbed in Portuguese" the whole time.</p>
+<p class="porque"><span>Why</span> The dub uses a different voice and keeps the original lip movements. The screen says "dubbed in Portuguese" whenever the person speaks.</p>
 </article>
 <article class="passo">
 <header><span class="n">6</span><h3>The program puts the video together</h3></header>
-<div class="quem"><span class="tag prog">The program</span><p>It builds the video frame by frame. The first frame has a big headline. A yellow banner across the top changes with each section. The video also has captions, large text cards for the steps, and a source credit. When the avatar speaks, the screen shows "OPINION" with the name of the person giving the commentary. The kit currently uses labels from Emily's story ("EMILY HONG", "OPINION · Nei Maldaner"). Before your first video, your AI swaps in your source's name and your own.</p></div>
+<div class="quem"><span class="tag prog">The program</span><p>It builds the video frame by frame. The first frame has a big headline. A yellow banner across the top changes with each section. The video also has captions, large text cards for the steps, and a source credit. The credit says whose video it is while the person speaks. When the avatar tells their story, it shows "Story of" with their name. When the avatar gives your opinion, it shows "OPINION" or "ANALYSIS" with your name. The kit currently uses labels from Emily's story ("EMILY HONG", "OPINION · Nei Maldaner"). Before your first video, your AI swaps in your source's name and your own.</p></div>
 <p class="porque"><span>Why</span> People scrolling through their feed decide in a second. The big headline and the title that stays on screen help keep them watching. The source credit shows whose story they're hearing.</p>
 </article>
 <article class="passo">
@@ -455,11 +457,12 @@
 <p class="sub">All three came from the same video of Emily Hong sharing her experience, posted on YouTube on December 9, 2026. Each animation shows how the format looks on screen.</p>
 <div class="jeitos-l">
 <article class="jeito-l">
-<div class="scan" data-cena="4" data-ms="900"><div class="ctl"><span>Short: The headline and the split screen</span><button data-btn="" type="button">Pause</button></div>
+<div class="scan" data-cena="4" data-ms="900"><div class="ctl"><span>Short: The headline, then the speaker, then the split screen</span><button data-btn="" type="button">Pause</button></div>
 <div class="cel">
 <div class="cel-faixa" data-at="3">AI TOOK HER JOB</div>
-<div class="cel-cima" data-at="2"><span class="cred">EMILY HONG · original video</span><span class="fala">"It already replaced me."</span></div>
-<div class="cel-baixo" data-at="2"><span class="cred">OPINION · avatar</span><span class="fala">Nobody fired Emily…</span></div>
+<div class="cel-cima" data-at="3"><span class="cred">Story of Emily Hong</span><span class="fala">Nobody fired Emily…</span></div>
+<div class="cel-baixo" data-at="3"><span class="cred">The avatar comments</span></div>
+<div class="cel-clip" data-at="2"><span class="cred">EMILY HONG · original video</span><span class="fala">"It already replaced me."</span></div>
 <div class="cel-capa" data-at="1"><b>"AI DESTROYED</b><b class="am">MY FUTURE"</b></div>
 </div>
 <p class="cel-rel" data-at="4">58 sec · opens just like the original</p>
@@ -468,7 +471,7 @@
 <p class="num">Format 1</p>
 <h3>The 1-minute short</h3>
 <p class="bom">It opens with her own strongest hook in huge letters.</p>
-<p>The headline fills the first frame, using the title she gave her video: "AI destroyed my future." Then the screen splits. The original clip plays on top, with her voice and Portuguese subtitles. The avatar comments below. The yellow banner stays at the top and tells you what the video is about.</p>
+<p>The headline fills the first frame, using the title she gave her video: "AI destroyed my future." Then she speaks full screen in her own voice, with Portuguese subtitles. When the avatar comments, the screen splits, with a clip of her on top and the avatar below. The yellow banner stays at the top and tells you what the video is about.</p>
 <p class="analogia">Like in everyday life: a newspaper front page with a quote in the headline. You read what the person who lived through it said, and the story below gives you the details.</p>
 <ul class="chips"><li>58 sec</li><li>original voice + subtitles</li><li><a href="https://www.youtube.com/watch?v=E8Fvu1GKbuU" target="_blank" rel="noopener">Watch on YouTube</a></li></ul>
 </div>
@@ -508,9 +511,9 @@
 <p class="num">Format 3</p>
 <h3>The dubbed video, with an on-screen label</h3>
 <p class="bom">You hear her words in Portuguese, and the on-screen label tells you it's dubbed.</p>
-<p>A voice generated on your computer reads her words in Portuguese. The original audio plays quietly underneath. The label "dubbed in Portuguese" stays in the on-screen credit throughout. The dub uses a different voice and keeps her original lip movements.</p>
+<p>A voice generated on your computer reads her words in Portuguese. The original audio plays quietly underneath. The label "dubbed in Portuguese" appears whenever she speaks. The dub uses a different voice and keeps her original lip movements. The reaction video’s creator wrote the headline "Fired by AI, but now an entrepreneur." Emily already ran her own business and gradually lost clients. She had no boss to fire her.</p>
 <p class="analogia">Like in everyday life: a dubbed movie on TV. You see the same actor and hear someone else's voice.</p>
-<ul class="chips"><li>1:17</li><li>"dubbed" label stays on screen</li><li><a href="https://www.youtube.com/watch?v=zKZDv3Xsmtc" target="_blank" rel="noopener">Watch on YouTube</a></li></ul>
+<ul class="chips"><li>1:17</li><li>"dubbed" label while she speaks</li><li><a href="https://www.youtube.com/watch?v=zKZDv3Xsmtc" target="_blank" rel="noopener">Watch on YouTube</a></li></ul>
 </div>
 </article>
 </div>
@@ -550,7 +553,7 @@
 <h3>What the program borrows</h3>
 <p class="mut">It borrows only the structure. It opens the same way the original video does, with her hook in huge letters.</p>
 <img alt="First frame of the published short video. Emily’s video title, “AI destroyed my future,” appears in huge letters over her face." class="prova-img" height="853" loading="lazy" src="../assets/prova-manchete.jpg" width="480"/>
-<p class="legenda">Frame 0 of the published short video. Image from Emily Hong’s original YouTube video.</p>
+<p class="legenda">First frame of the published short video. Image from Emily Hong’s original YouTube video.</p>
 </div>
 </div>
 <p class="analogia"><b>Like in everyday life:</b> when you’re talking with friends, everyone stops to listen when someone says, “This happened to me.” Nobody stops when someone says, “Studies show.”</p>
@@ -563,13 +566,13 @@
 <h3>What the program does every time</h3>
 <ul class="lista sim">
 <li><div><strong>Uses short clips.</strong><span>Each clip is followed by commentary, which gets more time overall than the clips do.</span></div></li>
-<li><div><strong>Credits the creator and includes the date and link.</strong><span>Her name stays on screen the whole time, and the link goes in the description.</span></div></li>
-<li><div><strong>Removes the original music</strong><span>when it can separate the music from the rest of the audio.</span></div></li>
+<li><div><strong>Credits the creator and includes the date and link.</strong><span>Her name appears when she speaks and when the avatar tells her story, and the link goes in the description.</span></div></li>
 </ul>
 </div>
 <div class="bloco">
 <h3>What you do</h3>
 <ul class="lista">
+<li><div><strong>Choose clips without music when possible.</strong><span>The engine uses the original audio as it is. Background music can lead to a copyright claim.</span></div></li>
 <li><div><strong>Take the video down if the creator asks.</strong><span>Do it without arguing.</span></div></li>
 <li><div><strong>If the video shows a student or client, get written permission first.</strong><span>Keep the permission with the video.</span></div></li>
 </ul>
@@ -579,14 +582,14 @@
 </div>
 <div class="questao">
 <h3 class="q-tit"><span>3</span>Does this make the video fake?</h3>
-<p class="sub">The program keeps the person’s real face and voice from the original video. It never uses AI to recreate her face, imitate her voice, or change what she said.</p>
+<p class="sub">The program always keeps the person’s real face from the original video. It also keeps their original voice except in the dubbed format, where a computer-generated voice reads the translation and a label appears on screen. It never uses AI to recreate her face, imitate her voice, or change the meaning of what she said.</p>
 <div class="duas">
 <div class="bloco">
 <h3>What the on-screen credits show</h3>
 <ul class="lista sim">
 <li><div><strong>Whose story it is.</strong><span>“EMILY HONG · original video on YouTube, December 9, 2026.”</span></div></li>
-<li><div><strong>Whose opinion it is.</strong><span>“OPINION · Nei Maldaner” when the avatar speaks. Your video shows your name after your AI updates the credit in step 6.</span></div></li>
-<li><div><strong>When the video is dubbed.</strong><span>“Dubbed in Portuguese” stays visible in the credit.</span></div></li>
+<li><div><strong>Whose opinion it is.</strong><span>“OPINION · Nei Maldaner” appears when the avatar gives an opinion. When the avatar simply tells the story, the screen shows “Story of Emily Hong.” Your video shows your name and your source’s name after your AI updates the credits in step 6.</span></div></li>
+<li><div><strong>When the video is dubbed.</strong><span>“Dubbed in Portuguese” appears in the credit whenever she speaks.</span></div></li>
 </ul>
 </div>
 <div class="bloco">
@@ -602,13 +605,14 @@
 <section id="precisa"><div class="wrap">
 <p class="kicker">Before you install</p>
 <h2>What you need and what the kit can’t guarantee</h2>
-<p class="sub"><strong>Just want to see how it works?</strong> Watch the videos linked under each of the <a href="#jeitos">3 formats</a> and read the <a href="#importantes">important questions</a>. You can do both without installing anything.</p>
+<p class="sub"><strong>Just want to see how it works?</strong> Watch the <a href="#video">videos</a> and read the <a href="#importantes">important questions</a>. You can do both without installing anything.</p>
 <div class="duas">
 <div class="bloco">
 <h3>What you need</h3>
 <ul class="lista sim">
-<li><div><strong>A computer with a graphics card that stays on while the kit runs.</strong><span>Your computer transcribes and dubs the video without uploading it. The kit was tested on December 14, 2026, on a computer with an NVIDIA graphics card running Linux, an operating system like Windows.</span></div></li>
-<li><div><strong>Claude Code or Codex.</strong><span>These AI tools use your subscription. They ask for permission before changing files or running programs on your computer.</span></div></li>
+<li><div><strong>A computer with a graphics card that stays on while the kit runs.</strong><span>Your computer transcribes and dubs the video without uploading it. The kit was tested on December 14, 2026, on a computer with an NVIDIA graphics card running Linux. Testing covered Linux only.</span></div></li>
+<li><div><strong>Claude Code or Codex.</strong><span>These AI tools use your paid subscription. They usually ask for permission before changing files or running programs on your computer. Their official sites explain how to install them: <a href="https://claude.com/product/claude-code" target="_blank" rel="noopener">Claude Code</a> and <a href="https://openai.com/codex/" target="_blank" rel="noopener">Codex</a>.</span></div></li>
+<li><div><strong>inemavox, another free kit from INEMA.</strong><span>It downloads and transcribes the video and creates the voice for the dub. You can find it at <a href="https://github.com/inematds/inemavox" target="_blank" rel="noopener">github.com/inematds/inemavox</a>. The prompt on this page tells your AI to install it. To dub a video, you’ll also need a short recording of your own voice or a recording you have the speaker’s permission to use.</span></div></li>
 <li><div><strong>Your own HeyGen avatar.</strong><span>HeyGen requires a paid subscription. Check its website for pricing. The kit uses HeyGen Studio through your subscription.</span></div></li>
 <li><div><strong>A link to a public testimonial.</strong><span>It should feature a real person telling their own story.</span></div></li>
 </ul>
@@ -629,7 +633,7 @@
 <p class="kicker">In practice</p>
 <h2>To get started, paste this prompt into your AI</h2>
 <ol class="tres">
-<li><p>Open Claude Code or Codex in a folder of your own.</p></li>
+<li><p>Create an empty folder on your computer and open Claude Code or Codex in it.</p></li>
 <li><p>Paste the prompt. The AI reads the kit and explains in plain language how it works, what safeguards it has, and what you need to replace with your own details.</p></li>
 <li><p>Say yes. Then paste a link to a testimonial. Review the script the AI suggests, including the timestamp for each clip, before it makes any video.</p></li>
 </ol>
@@ -639,12 +643,12 @@
 <button class="btn" id="copiar" type="button">
 <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M20 6 9 17l-5-5"/></svg><span id="copiarTxt">Copy the prompt</span></button>
 </div>
-<pre id="pedidoTxt">Read the https://github.com/inematds/depoviral repository (the README, PLAYBOOK.md, PLANO.md, and the motor folder). Explain in plain language how it turns a real, publicly posted testimonial into a vertical reaction video. Explain the safeguards: feature a real person, quote them word for word and give the timestamp from the original, credit the source on screen, never use AI to generate the person's face or voice, and always tell viewers if the clip is dubbed. Wait for me to say yes before installing or changing anything. Once I say yes, check what my computer still needs to download, transcribe, and put together the video. Show me where the engine uses the author's details and assets that I need to replace with my own, including the "EMILY HONG" and "OPINIÃO · Nei Maldaner" credits in the code, the avatar, the bot, and the channels. Wait for me to say yes before making those changes. Then, when I paste a link to a testimonial, write a script with exact quotes and a timestamp for each clip. Show me the script before making any video.</pre>
+<pre id="pedidoTxt">Read the https://github.com/inematds/depoviral repository (the README, PLAYBOOK.md, PLANO.md, and the motor folder). Explain in plain language how it turns a real, publicly posted testimonial into a vertical reaction video. Explain the safeguards: feature a real person, quote them word for word and give the timestamp from the original, credit the source on screen, never use AI to generate the person's face, never imitate a voice, and always tell viewers if the clip is dubbed. Wait for me to say yes before installing or changing anything. Once I say yes, check what my computer still needs to download, transcribe, and put together the video. Downloading, transcribing, and dubbing depend on another repository, https://github.com/inematds/inemavox. Update the folder paths and the voice file for dubbing so they point to files and folders on my computer. Show me where the engine uses the author's details and assets that I need to replace with my own, including the "EMILY HONG" and "OPINIÃO · Nei Maldaner" credits in the code, the avatar, the bot, and the channels. Wait for me to say yes before making those changes. Then, when I paste a link to a testimonial, write a script with exact quotes and a timestamp for each clip. Show me the script before making any video.</pre>
 </div>
 <span aria-live="polite" class="vh" id="aviso" role="status"></span>
 <div class="cartoes3">
-<div class="bloco"><h3>Just want to see how it works?</h3><p class="mut">Follow the links for the <a href="#jeitos">3 formats</a> to watch the 3 published videos. Then read the questions below.</p></div>
-<div class="bloco"><h3>Where can you download it?</h3><p class="mut">The engine runs from source code on your computer. You can get all the kit’s code from its public repository at <a href="https://github.com/inematds/depoviral" target="_blank" rel="noopener">github.com/inematds/depoviral</a>.</p></div>
+<div class="bloco"><h3>Just want to see how it works?</h3><p class="mut">Watch the 3 published videos in the <a href="#video">Videos</a> section on this page.</p></div>
+<div class="bloco"><h3>Where can you download it?</h3><p class="mut">The engine runs from source code on your computer. You can get the kit’s code from its public repository at <a href="https://github.com/inematds/depoviral" target="_blank" rel="noopener">github.com/inematds/depoviral</a>. It also uses <a href="https://github.com/inematds/inemavox" target="_blank" rel="noopener">inemavox</a> to download, transcribe, and dub videos.</p></div>
 <div class="bloco"><h3>Are you technical?</h3><p class="mut">The <a href="https://github.com/inematds/depoviral/blob/main/README.en.md" target="_blank" rel="noopener">README</a> is the kit’s technical manual. It lists the commands and files. To build it from scratch, follow the step-by-step <a href="https://github.com/inematds/depoviral/blob/main/PLAYBOOK.md" target="_blank" rel="noopener">playbook</a>.</p></div>
 </div>
 </div></div></section>
@@ -664,12 +668,12 @@
 <p class="kicker">Measured</p>
 <h2>What the engine has produced so far and where the idea came from</h2>
 <div class="numeros">
-<div class="numero"><b>585 thousand</b><span>views in 3 days for Emily Hong’s original testimonial, as of December 12, 2026. That’s about 8 times her channel’s median of roughly 72 thousand views per video.</span></div>
+<div class="numero"><b>585 thousand</b><span>views in 3 days for Emily Hong’s original testimonial, as of December 12, 2026. That’s about 8 times the roughly 72 thousand views a typical video on her channel gets.</span></div>
 <div class="numero"><b>3</b><span>videos made with the engine were published on YouTube on December 14, 2026. Two went up on INEMA FTD, and a dubbed video went up on INEMA TDS.</span></div>
 <div class="numero"><b>58 s</b><span>is how long the short video runs, close to the 1-minute target. The long video runs 2 min 35 sec, and the dubbed video runs 1 min 17 sec.</span></div>
 </div>
 <div class="quadros">
-<figure><img alt="Frame from the short video with the headline ‘AI destroyed my future’" height="853" loading="lazy" src="../assets/prova-manchete.jpg" width="480"/><figcaption>Headline at frame 0</figcaption></figure>
+<figure><img alt="Frame from the short video with the headline ‘AI destroyed my future’" height="853" loading="lazy" src="../assets/prova-manchete.jpg" width="480"/><figcaption>Headline in the first frame</figcaption></figure>
 <figure><img alt="Frame from the short video showing a split screen with Emily above the avatar and a yellow banner at the top" height="853" loading="lazy" src="../assets/prova-react.jpg" width="480"/><figcaption>Split screen and fixed banner</figcaption></figure>
 <figure><img alt="Frame from the long video with a yellow banner that reads ‘Sign 2 of 3’" height="853" loading="lazy" src="../assets/prova-sinal.jpg" width="480"/><figcaption>"SIGN 2 OF 3" in the long video</figcaption></figure>
 <figure><img alt="Frame from the dubbed video with the headline ‘Laid off because of AI, now an entrepreneur’" height="853" loading="lazy" src="../assets/prova-dublado.jpg" width="480"/><figcaption>Dubbing notice</figcaption></figure>
@@ -695,7 +699,7 @@
 <section class="fecho"><div class="wrap">
 <h2>Which true story would you comment on first?</h2>
 <p>The depoviral kit is free to use online at inema.club.</p>
-<div class="cta"><a class="btn" href="#comecar">Copy the prompt</a></div>
+<div class="cta"><a class="btn" href="#comecar">Go to the prompt</a></div>
 <p class="tresv"><a href="https://github.com/inematds/depoviral/blob/main/PLAYBOOK.md" target="_blank" rel="noopener">Build from scratch (playbook)</a><a href="https://github.com/inematds/depoviral/blob/main/README.en.md" target="_blank" rel="noopener">Technical setup (README)</a><a href="https://github.com/inematds/depoviral" target="_blank" rel="noopener">The kit on GitHub</a></p>
 </div></section>
 

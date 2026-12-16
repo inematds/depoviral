@@ -28,11 +28,11 @@ Depoimento de origem: Emily Hong, ["La IA destruyó mi futuro en China, y la de 
 
 ## O formato (o que deu certo)
 
-- **Manchete gigante no quadro 0**, com a frase ou o título forte da própria pessoa, entre aspas ("A IA DESTRUIU MEU FUTURO"). Cada linha ocupa a largura da tela e a última vem numa faixa amarela.
+- **Manchete gigante no primeiro quadro**, com a frase ou o título forte da própria pessoa, entre aspas ("A IA DESTRUIU MEU FUTURO"). Cada linha ocupa a largura da tela e a última vem numa faixa amarela.
 - **Abertura como a do original**: perda na primeira frase, com o rosto da pessoa.
 - **Faixa fixa no topo** depois da manchete, que muda por parte ("SINAL 1 DE 3", "O RECOMEÇO DELA", "O QUE VOCÊ PODE FAZER").
 - **Imagem real da pessoa** enquanto o Nei comenta, e cartões de letra gigante para os passos. Imagem gerada por IA não entra no lugar da pessoa.
-- **Crédito o tempo todo**: "EMILY HONG · vídeo original no YouTube", "OPINIÃO · Nei Maldaner" quando quem fala é ele, e "dublado em português" quando houver dublagem.
+- **Crédito conforme quem fala**: "EMILY HONG · vídeo original no YouTube" quando a pessoa fala (com "dublado em português" se houver dublagem), "História de Emily Hong" quando o avatar conta a história, e "OPINIÃO" ou "ANÁLISE · Nei Maldaner" quando ele opina.
 
 ## Travas
 
@@ -64,7 +64,7 @@ Depoimento de origem: Emily Hong, ["La IA destruyó mi futuro en China, y la de 
 
 ## Instalação técnica
 
-**Pré-requisitos (Linux):** Python 3.10+, Node 20+ com Playwright (Chromium), ffmpeg, o [inemavox](https://github.com/inematds) (Whisper local e Chatterbox), conta HeyGen com o estúdio logado (perfil do navegador), e o `yt-pubx` para publicar. A fonte Montserrat Black fica em `~/.local/share/fonts/`.
+**Pré-requisitos (Linux):** Python 3.10+, Node 20+ com Playwright (Chromium), ffmpeg, o [inemavox](https://github.com/inematds/inemavox) em `~/projetos/inemavox` (Whisper local e Chatterbox), um arquivo de voz para a dublagem (variável `VOZ`; o padrão aponta para o computador do autor), conta HeyGen com o estúdio logado (perfil do navegador), e o `yt-pubx` para publicar. A fonte Montserrat Black fica em `~/.local/share/fonts/`.
 
 | Arquivo | O que faz |
 |---|---|

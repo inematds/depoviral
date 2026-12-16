@@ -28,11 +28,11 @@ El testimonio original es de Emily Hong, ["La IA destruyó mi futuro en China, y
 
 ## El formato (lo que funcionó)
 
-- **Titular gigante en el fotograma 0** con la frase o el título fuerte de la propia persona, entre comillas ("LA IA DESTRUYÓ MI FUTURO"). Cada línea ocupa todo el ancho de la pantalla y la última va en una franja amarilla.
+- **Titular gigante en el primer fotograma** con la frase o el título fuerte de la propia persona, entre comillas ("LA IA DESTRUYÓ MI FUTURO"). Cada línea ocupa todo el ancho de la pantalla y la última va en una franja amarilla.
 - **Apertura como la del original**, con la pérdida en la primera frase y el rostro de la persona en pantalla.
 - **Franja fija en la parte superior** después del titular, con un texto distinto en cada parte ("SEÑAL 1 DE 3", "SU NUEVO COMIENZO", "LO QUE PUEDES HACER").
 - **Imagen real de la persona** mientras Nei comenta, y tarjetas con letras gigantes para los pasos. Las imágenes generadas por IA nunca sustituyen a la persona.
-- **Créditos en todo momento** con "EMILY HONG · video original en YouTube", "OPINIÓN · Nei Maldaner" cuando él habla y "doblado al portugués" cuando hay doblaje.
+- **Créditos según quién habla**: "EMILY HONG · video original en YouTube" cuando habla la persona (con "doblado al portugués" si hay doblaje), "Historia de Emily Hong" cuando el avatar cuenta la historia y "OPINIÓN" o "ANÁLISIS · Nei Maldaner" cuando él da su opinión.
 
 ## Reglas
 
@@ -64,7 +64,7 @@ El testimonio original es de Emily Hong, ["La IA destruyó mi futuro en China, y
 
 ## Instalación técnica
 
-**Requisitos (Linux)**
+**Requisitos (Linux):** Python 3.10+, Node 20+ con Playwright (Chromium), ffmpeg, [inemavox](https://github.com/inematds/inemavox) en `~/projetos/inemavox` (Whisper local y Chatterbox), un archivo de voz para el doblaje (variable `VOZ`; la ruta predeterminada apunta a la computadora del autor), una cuenta de HeyGen con la sesión del estudio iniciada (perfil del navegador) y `yt-pubx` para publicar. La fuente Montserrat Black está en `~/.local/share/fonts/`.
 
 Python 3.10+, Node 20+ con Playwright (Chromium), ffmpeg, [inemavox](https://github.com/inematds) (Whisper local y Chatterbox), una cuenta de HeyGen con sesión iniciada en el estudio (perfil del navegador) y `yt-pubx` para publicar. La fuente Montserrat Black se encuentra en `~/.local/share/fonts/`.
 

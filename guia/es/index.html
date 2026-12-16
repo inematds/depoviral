@@ -289,6 +289,8 @@
 .cel-capa{position:absolute;inset:0;display:flex;flex-direction:column;justify-content:flex-end;align-items:center;padding:0 8px 26px;background:linear-gradient(transparent 30%,rgba(0,0,0,.85));font:900 1.3rem/1.05 Sora,sans-serif;color:#fff;text-align:center}
 .cel-capa .am{background:#FACC15;color:#1a1206;padding:2px 6px;margin-top:4px}
 .scan .cel-capa.on:not(.cur){opacity:0}
+.cel-clip{position:absolute;inset:0;display:flex;flex-direction:column;justify-content:space-between;padding:8px 8px 60px;background:linear-gradient(160deg,#3a2a3a,#1b1b24)}
+.scan .cel-clip:not(.cur){opacity:0}
 .cel-rel{text-align:center;font:600 .8rem Sora,sans-serif;color:var(--mut);margin-top:10px}
 .sinais{display:grid;gap:12px}
 .faixa-uma{position:relative;height:30px;border-radius:6px;overflow:hidden;background:#0c0c10}
@@ -331,7 +333,7 @@
     <span class="sep" aria-hidden="true">-</span>
     <a class="pro" href="https://inema.pro" target="_blank" rel="noopener">PRO</a>
   </span>
-  <nav class="menu" aria-label="Secciones"><a href="#jeitos">3 formatos</a><a href="#importantes">Preguntas</a><a href="#comecar">En la práctica</a><a href="#prova">Medido</a></nav>
+  <nav class="menu" aria-label="Secciones"><a href="#jeitos">3 formatos</a><a href="#importantes">Preguntas</a><a href="#comecar">En la práctica</a><a href="#video">Videos</a><a href="#prova">Medido</a></nav>
   <span class="lang" aria-label="Idioma"><a href="../">PT</a><a href="../en/">EN</a><a class="on" aria-current="true" href="./">ES</a></span>
 </div></div>
 
@@ -350,7 +352,7 @@
 <a class="btn ghost" href="#jeitos">Ver los 3 formatos</a>
 </div>
 <ul class="fatos">
-<li><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M20 6 9 17l-5-5"/></svg><span>El kit es gratis. Necesitas una computadora con tarjeta gráfica y HeyGen, que es de pago.</span></li>
+<li><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M20 6 9 17l-5-5"/></svg><span>El kit es gratis. Necesitas una computadora con tarjeta gráfica, una suscripción de pago a HeyGen y otra a Claude o Codex.</span></li>
 <li><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M20 6 9 17l-5-5"/></svg><span>Una persona real, sus palabras exactas y la fuente en pantalla. La IA no genera el rostro de esa persona.</span></li>
 <li><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M20 6 9 17l-5-5"/></svg><span>3 videos publicados en YouTube el 14 de diciembre de 2026, de 58 s a 2 min 35 s.</span></li>
 </ul>
@@ -370,7 +372,7 @@
 </ul>
 <p class="mut">Tu computadora transcribe y edita el video. Déjala encendida mientras trabaja. El avatar se crea en HeyGen.</p>
 <h2 style="margin-top:44px">Qué es un video de reacción y qué es un avatar</h2>
-<p class="sub">En un video de reacción, alguien muestra otro video y lo comenta. Aquí la pantalla se divide en dos: arriba va el fragmento original de la persona y abajo aparece tu avatar. El avatar es un presentador digital con tu cara y tu voz. HeyGen lo crea para que diga lo que escribes.</p>
+<p class="sub">En un video de reacción, alguien muestra otro video y lo comenta. Aquí, cuando habla la persona, ocupa toda la pantalla. Cuando comenta tu avatar, la pantalla se divide en dos: arriba va una escena de la persona sin sonido y abajo aparece tu avatar. El avatar es un presentador digital con tu cara y tu voz. HeyGen lo crea para que diga lo que escribes.</p>
 
 <p class="analogia"><b>Como en el día a día:</b> piensa en un comentarista de fútbol. El gol es real y lo mete el jugador. El comentarista explica la jugada y todos saben quién metió el gol. En depoviral, la historia la cuenta la persona y su nombre aparece en pantalla. El comentario es tuyo y se identifica como una opinión.</p>
 </div></div></section>
@@ -421,7 +423,7 @@
 </article>
 <article class="passo">
 <header><span class="n">3</span><h3>La IA escribe el guion</h3></header>
-<div class="quem"><span class="tag ia">La IA</span><p>Usa la frase o el título más fuerte de la propia persona como titular, selecciona los fragmentos textuales y escribe tu comentario entre ellos. El guion deja claro qué afirma la persona y qué parte es tu opinión.</p></div>
+<div class="quem"><span class="tag ia">La IA</span><p>Usa la frase o el título más fuerte de la propia persona como titular, o escribe uno que resuma la historia sin mentir. Luego selecciona los fragmentos textuales y escribe tu comentario entre ellos. El guion deja claro qué afirma la persona y qué parte es tu opinión.</p></div>
 <div class="quem"><span class="tag">Tú</span><p>Lee y aprueba el guion antes de que se haga el video.</p></div>
 <p class="porque"><span>Por qué</span> Los fragmentos son breves y el comentario ocupa más tiempo. Así, el video aporta tu punto de vista sobre el testimonio.</p>
 </article>
@@ -433,11 +435,11 @@
 <article class="passo">
 <header><span class="n">5</span><h3>El avatar dice el comentario</h3></header>
 <div class="quem"><span class="tag prog">El programa</span><p>Envía el texto del comentario al estudio de HeyGen, que genera un video de tu avatar hablando. Si quieres escuchar el testimonio en portugués, una voz generada en tu computadora lee la traducción mientras el audio original suena a volumen bajo.</p></div>
-<p class="porque"><span>Por qué</span> El doblaje conserva los movimientos de los labios y usa una voz distinta. La pantalla muestra «doblado al portugués» todo el tiempo.</p>
+<p class="porque"><span>Por qué</span> El doblaje conserva los movimientos de los labios y usa una voz distinta. La pantalla muestra «doblado al portugués» cada vez que habla la persona.</p>
 </article>
 <article class="passo">
 <header><span class="n">6</span><h3>El programa monta el video</h3></header>
-<div class="quem"><span class="tag prog">El programa</span><p>Monta el video cuadro por cuadro. En el primero pone un titular gigante. Agrega una franja amarilla arriba que cambia en cada parte, subtítulos, tarjetas con letras grandes para los pasos y el crédito a la fuente. Cuando habla el avatar, muestra «OPINIÓN» y el nombre de quien comenta. Por ahora, esos textos llevan los nombres del caso de Emily («EMILY HONG», «OPINIÓN · Nei Maldaner»). Antes de tu primer video, tu IA los reemplaza por el nombre de tu fuente y el tuyo.</p></div>
+<div class="quem"><span class="tag prog">El programa</span><p>Monta el video cuadro por cuadro. En el primero pone un titular gigante. Agrega una franja amarilla arriba que cambia en cada parte, subtítulos, tarjetas con letras grandes para los pasos y el crédito. El crédito indica de quién es el video cuando habla la persona. Cuando el avatar cuenta la historia, muestra «Historia de» y el nombre de la persona. Cuando da su opinión, muestra «OPINIÓN» o «ANÁLISIS» junto con tu nombre. Por ahora, esos textos llevan los nombres del caso de Emily («EMILY HONG», «OPINIÓN · Nei Maldaner»). Antes de tu primer video, tu IA los reemplaza por el nombre de tu fuente y el tuyo.</p></div>
 <p class="porque"><span>Por qué</span> Quien se desplaza por el feed decide en un segundo. El titular gigante y el título fijo captan la atención. El crédito deja claro de quién es la historia.</p>
 </article>
 <article class="passo">
@@ -455,11 +457,12 @@
 <p class="sub">Los tres salen del mismo testimonio, el de Emily Hong, publicado en YouTube el 9 de diciembre de 2026. Cada animación muestra cómo se organiza el formato en pantalla.</p>
 <div class="jeitos-l">
 <article class="jeito-l">
-<div class="scan" data-cena="4" data-ms="900"><div class="ctl"><span>Corto: el titular y la pantalla dividida</span><button data-btn="" type="button">Pausar</button></div>
+<div class="scan" data-cena="4" data-ms="900"><div class="ctl"><span>Corto: primero el titular, luego la persona y al final la pantalla dividida</span><button data-btn="" type="button">Pausar</button></div>
 <div class="cel">
 <div class="cel-faixa" data-at="3">LA IA LE QUITÓ EL TRABAJO</div>
-<div class="cel-cima" data-at="2"><span class="cred">EMILY HONG · video original</span><span class="fala">"ya me reemplazó."</span></div>
-<div class="cel-baixo" data-at="2"><span class="cred">OPINIÓN · avatar</span><span class="fala">nadie despidió a Emily…</span></div>
+<div class="cel-cima" data-at="3"><span class="cred">Historia de Emily Hong</span><span class="fala">nadie despidió a Emily…</span></div>
+<div class="cel-baixo" data-at="3"><span class="cred">el avatar comenta</span></div>
+<div class="cel-clip" data-at="2"><span class="cred">EMILY HONG · video original</span><span class="fala">"ya me reemplazó."</span></div>
 <div class="cel-capa" data-at="1"><b>"LA IA DESTRUYÓ</b><b class="am">MI FUTURO"</b></div>
 </div>
 <p class="cel-rel" data-at="4">58 s · empieza igual que el original</p>
@@ -468,7 +471,7 @@
 <p class="num">Formato 1</p>
 <h3>El corto, de 1 minuto</h3>
 <p class="bom">Empieza con el gancho más fuerte de la propia persona, en letras enormes.</p>
-<p>Lo primero que ves es un titular con el título que ella misma le puso al video: "La IA destruyó mi futuro". Luego se divide la pantalla. Arriba va el fragmento original, con su voz y subtítulos en portugués. Abajo comenta el avatar. La franja amarilla de arriba queda fija y dice de qué trata el video.</p>
+<p>Lo primero que ves es un titular con el título que ella misma le puso al video: "La IA destruyó mi futuro". Luego habla en pantalla completa, con su propia voz y subtítulos en portugués. Cuando comenta el avatar, la pantalla se divide: arriba va una escena de ella y abajo aparece el avatar. La franja amarilla de arriba queda fija y dice de qué trata el video.</p>
 <p class="analogia">Como en el día a día: la portada de un periódico con una frase entre comillas. Lees lo que dijo quien lo vivió y abajo el reportaje explica qué pasó.</p>
 <ul class="chips"><li>58 s</li><li>voz original + subtítulos</li><li><a href="https://www.youtube.com/watch?v=E8Fvu1GKbuU" target="_blank" rel="noopener">ver en YouTube</a></li></ul>
 </div>
@@ -508,9 +511,9 @@
 <p class="num">Formato 3</p>
 <h3>El doblado, con aviso en pantalla</h3>
 <p class="bom">Ves a la persona y la oyes hablar en portugués. Un aviso en pantalla indica que es un doblaje.</p>
-<p>Una voz generada en tu computadora lee la traducción de lo que dice. El audio original se oye de fondo, a volumen bajo. El aviso "doblado al portugués" aparece junto al crédito durante todo el video. La voz del doblaje no imita la suya y los movimientos de sus labios se conservan.</p>
+<p>Una voz generada en tu computadora lee la traducción de lo que dice. El audio original se oye de fondo, a volumen bajo. El aviso "doblado al portugués" aparece cada vez que ella habla. La voz del doblaje no imita la suya y los movimientos de sus labios se conservan. El autor del video de reacción escribió el titular "Despedida por la IA, pero ahora emprendedora". Emily tenía su propia empresa y fue perdiendo clientes. No tenía un jefe que la despidiera.</p>
 <p class="analogia">Como en el día a día: una película doblada en la tele. Sabes que la voz es de otra persona, pero en pantalla sigue el mismo actor.</p>
-<ul class="chips"><li>1min17</li><li>aviso fijo de doblaje</li><li><a href="https://www.youtube.com/watch?v=zKZDv3Xsmtc" target="_blank" rel="noopener">ver en YouTube</a></li></ul>
+<ul class="chips"><li>1min17</li><li>aviso de doblaje cuando ella habla</li><li><a href="https://www.youtube.com/watch?v=zKZDv3Xsmtc" target="_blank" rel="noopener">ver en YouTube</a></li></ul>
 </div>
 </article>
 </div>
@@ -550,7 +553,7 @@
 <h3>Qué copia el programa</h3>
 <p class="mut">Solo copia la estructura del video original. Empieza con el gancho de ella en letras enormes.</p>
 <img alt="Primer fotograma del video corto publicado. El título del video de Emily, «La IA destruyó mi futuro», aparece en letras enormes sobre su rostro" class="prova-img" height="853" loading="lazy" src="../assets/prova-manchete.jpg" width="480"/>
-<p class="legenda">Fotograma 0 del video corto publicado. Imagen de Emily Hong en el video original de YouTube.</p>
+<p class="legenda">Primer fotograma del video corto publicado. Imagen de Emily Hong en el video original de YouTube.</p>
 </div>
 </div>
 <p class="analogia"><b>Como en el día a día:</b> en una charla, todos prestan atención cuando alguien dice «esto me pasó a mí». Nadie se detiene a escuchar cuando alguien dice «hay estudios que muestran».</p>
@@ -563,13 +566,13 @@
 <h3>Qué hace siempre el programa</h3>
 <ul class="lista sim">
 <li><div><strong>Fragmentos cortos.</strong><span>Después de cada fragmento viene un comentario. En total, los comentarios duran más que los fragmentos.</span></div></li>
-<li><div><strong>Autor, fecha y enlace.</strong><span>Su nombre aparece en pantalla todo el tiempo y el enlace va en la descripción.</span></div></li>
-<li><div><strong>Quita la música original</strong><span>cuando se puede separar del resto del audio.</span></div></li>
+<li><div><strong>Autor, fecha y enlace.</strong><span>Su nombre aparece cuando ella habla y cuando el avatar cuenta su historia. El enlace va en la descripción.</span></div></li>
 </ul>
 </div>
 <div class="bloco">
 <h3>Qué haces tú</h3>
 <ul class="lista">
+<li><div><strong>Elige fragmentos sin música.</strong><span>El programa usa el audio original tal como está. La música de fondo puede generar reclamos.</span></div></li>
 <li><div><strong>Si el autor te pide que retires el video, retíralo.</strong><span>Sin discutir.</span></div></li>
 <li><div><strong>Usa el video de un estudiante o cliente</strong><span>solo si tienes su autorización por escrito. Guárdala junto con el video.</span></div></li>
 </ul>
@@ -579,14 +582,14 @@
 </div>
 <div class="questao">
 <h3 class="q-tit"><span>3</span>¿El resultado es un video falso?</h3>
-<p class="sub">El programa tiene límites para evitarlo. Usa la imagen del video original y toma de ahí la voz de la persona. Jamás genera su rostro con IA, imita su voz ni cambia lo que dijo.</p>
+<p class="sub">El programa tiene límites para evitarlo. Usa la imagen y la voz del video original. En el formato doblado, una voz generada en la computadora lee la traducción y la pantalla avisa. Jamás genera su rostro con IA, imita su voz ni cambia el sentido de lo que dijo.</p>
 <div class="duas">
 <div class="bloco">
 <h3>Qué aparece en pantalla</h3>
 <ul class="lista sim">
 <li><div><strong>De quién es la historia.</strong><span>«EMILY HONG · video original en YouTube, 9 de diciembre de 2026».</span></div></li>
-<li><div><strong>De quién es la opinión.</strong><span>«OPINIÓN · Nei Maldaner» cuando habla el avatar. En tu video aparecerá tu nombre cuando tu IA haga el cambio del paso 6.</span></div></li>
-<li><div><strong>Si hay doblaje.</strong><span>El aviso «doblado al portugués» siempre está visible en el crédito.</span></div></li>
+<li><div><strong>De quién es la opinión.</strong><span>«OPINIÓN · Nei Maldaner» cuando el avatar da su opinión. Cuando solo cuenta lo que pasó, aparece «Historia de Emily Hong». En tu video aparecerán tu nombre y el de tu fuente cuando tu IA haga el cambio del paso 6.</span></div></li>
+<li><div><strong>Si hay doblaje.</strong><span>El aviso «doblado al portugués» aparece en el crédito cada vez que ella habla.</span></div></li>
 </ul>
 </div>
 <div class="bloco">
@@ -602,13 +605,14 @@
 <section id="precisa"><div class="wrap">
 <p class="kicker">Antes de instalar</p>
 <h2>Qué necesitas y qué no promete el kit</h2>
-<p class="sub"><strong>¿Solo quieres entender el formato?</strong> Mira los videos en los enlaces de cada uno de los <a href="#jeitos">3 formatos</a> y lee las <a href="#importantes">preguntas importantes</a>. No necesitas instalar nada.</p>
+<p class="sub"><strong>¿Solo quieres entender el formato?</strong> Mira los <a href="#video">videos</a> y lee las <a href="#importantes">preguntas importantes</a>. No necesitas instalar nada.</p>
 <div class="duas">
 <div class="bloco">
 <h3>Necesitas</h3>
 <ul class="lista sim">
-<li><div><strong>Una computadora con tarjeta gráfica que se mantenga encendida durante el proceso.</strong><span>La transcripción y el doblaje se hacen en tu computadora, sin enviar el video a otro lugar. Se probó el 14 de diciembre de 2026 en una computadora con Linux (un sistema como Windows) y una tarjeta gráfica NVIDIA.</span></div></li>
-<li><div><strong>Claude Code o Codex.</strong><span>Son herramientas de IA que pueden modificar archivos y ejecutar programas en tu computadora. Siempre te piden permiso. Funcionan con tu suscripción.</span></div></li>
+<li><div><strong>Una computadora con tarjeta gráfica que se mantenga encendida durante el proceso.</strong><span>La transcripción y el doblaje se hacen en tu computadora, sin enviar el video a otro lugar. Se probó el 14 de diciembre de 2026 en una computadora con Linux y una tarjeta gráfica NVIDIA. No se probó en Windows ni en Mac.</span></div></li>
+<li><div><strong>Claude Code o Codex.</strong><span>Son herramientas de IA que pueden modificar archivos y ejecutar programas en tu computadora. Por lo general, te piden permiso antes. Funcionan con tu suscripción de pago. El sitio oficial de cada herramienta explica cómo instalarla: <a href="https://claude.com/product/claude-code" target="_blank" rel="noopener">Claude Code</a> y <a href="https://openai.com/codex/" target="_blank" rel="noopener">Codex</a>.</span></div></li>
+<li><div><strong>inemavox, otro kit gratuito de INEMA.</strong><span>Descarga y transcribe el video, y genera la voz del doblaje. Está en <a href="https://github.com/inematds/inemavox" target="_blank" rel="noopener">github.com/inematds/inemavox</a>. La instrucción de esta página le pide a tu IA que lo instale. Para doblar, también necesitas una grabación corta de tu voz o de la voz de otra persona que te haya dado permiso.</span></div></li>
 <li><div><strong>Un avatar tuyo en HeyGen.</strong><span>HeyGen es de pago. Puedes consultar el precio en su sitio web. El kit usa el estudio de HeyGen con tu suscripción.</span></div></li>
 <li><div><strong>Un testimonio público con enlace.</strong><span>Una persona real cuenta su propia historia.</span></div></li>
 </ul>
@@ -629,7 +633,7 @@
 <p class="kicker">En la práctica</p>
 <h2>Para empezar, pega esta instrucción en tu IA</h2>
 <ol class="tres">
-<li><p>Abre Claude Code o Codex en una carpeta tuya.</p></li>
+<li><p>Crea una carpeta vacía en tu computadora y abre Claude Code o Codex en esa carpeta.</p></li>
 <li><p>Pega la instrucción. La IA lee el kit y te explica en palabras sencillas cómo funciona, qué reglas sigue y qué debes reemplazar por tus propios recursos.</p></li>
 <li><p>Di que sí. Luego pega el enlace a un testimonio y lee el guion que propone la IA, con el segundo exacto de cada fragmento, antes de que se genere cualquier video.</p></li>
 </ol>
@@ -639,12 +643,12 @@
 <button class="btn" id="copiar" type="button">
 <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M20 6 9 17l-5-5"/></svg><span id="copiarTxt">Copiar la instrucción</span></button>
 </div>
-<pre id="pedidoTxt">Lee el repositorio https://github.com/inematds/depoviral (el README, el PLAYBOOK.md, el PLANO.md y la carpeta motor). Explícame en palabras sencillas cómo el motor convierte un testimonio real ya publicado en un video vertical de reacción. Explícame también qué reglas sigue: el testimonio debe ser de una persona real, cada fragmento debe citarse palabra por palabra e indicar el segundo exacto en el video original, el crédito de la fuente debe aparecer en pantalla, la IA no puede generar el rostro ni la voz de la persona y, si hay doblaje, debe indicarse. No instales ni cambies nada hasta que te diga que sí. Cuando te dé permiso, revisa qué le falta a mi computadora para descargar, transcribir y editar el video. Dime dónde usa el motor los recursos del autor que debo reemplazar por los míos (los créditos «EMILY HONG» y «OPINIÃO · Nei Maldaner» tal como aparecen en el código, el avatar, el bot y los canales). Espera a que te dé permiso para reemplazarlos. Luego, cuando pegue el enlace a un testimonio, escribe el guion con los fragmentos citados palabra por palabra y el segundo exacto de cada uno. Muéstrame el guion antes de generar cualquier video.</pre>
+<pre id="pedidoTxt">Lee el repositorio https://github.com/inematds/depoviral (el README, el PLAYBOOK.md, el PLANO.md y la carpeta motor). Explícame en palabras sencillas cómo el motor convierte un testimonio real ya publicado en un video vertical de reacción. Explícame también qué reglas sigue: el testimonio debe ser de una persona real, cada fragmento debe citarse palabra por palabra e indicar el segundo exacto en el video original, el crédito de la fuente debe aparecer en pantalla, la IA no puede generar el rostro de la persona ni imitar su voz y, si hay doblaje, debe indicarse. No instales ni cambies nada hasta que te diga que sí. Cuando te dé permiso, revisa qué le falta a mi computadora para descargar, transcribir y editar el video. Para descargar, transcribir y doblar se necesita otro repositorio, https://github.com/inematds/inemavox. Ajusta las rutas de las carpetas y el archivo de voz para el doblaje, que corresponden a la computadora del autor. Dime dónde usa el motor los recursos del autor que debo reemplazar por los míos (los créditos «EMILY HONG» y «OPINIÃO · Nei Maldaner» tal como aparecen en el código, el avatar, el bot y los canales). Espera a que te dé permiso para reemplazarlos. Luego, cuando pegue el enlace a un testimonio, escribe el guion con los fragmentos citados palabra por palabra y el segundo exacto de cada uno. Muéstrame el guion antes de generar cualquier video.</pre>
 </div>
 <span aria-live="polite" class="vh" id="aviso" role="status"></span>
 <div class="cartoes3">
-<div class="bloco"><h3>¿Solo quieres ver cómo funciona, sin instalar nada?</h3><p class="mut">Mira los 3 videos publicados en los enlaces de los <a href="#jeitos">3 formatos</a> y lee las preguntas más importantes.</p></div>
-<div class="bloco"><h3>¿Dónde lo descargas?</h3><p class="mut">El motor se ejecuta en tu computadora directamente desde el código, sin instalador. El repositorio (la carpeta pública con todo el código del kit) está en <a href="https://github.com/inematds/depoviral" target="_blank" rel="noopener">github.com/inematds/depoviral</a>.</p></div>
+<div class="bloco"><h3>¿Solo quieres ver cómo funciona, sin instalar nada?</h3><p class="mut">Mira los 3 videos publicados en la sección <a href="#video">Videos</a> de esta misma página.</p></div>
+<div class="bloco"><h3>¿Dónde lo descargas?</h3><p class="mut">El motor se ejecuta en tu computadora directamente desde el código, sin instalador. El repositorio (la carpeta pública con el código del kit) está en <a href="https://github.com/inematds/depoviral" target="_blank" rel="noopener">github.com/inematds/depoviral</a>. También usa <a href="https://github.com/inematds/inemavox" target="_blank" rel="noopener">inemavox</a> para descargar, transcribir y doblar los videos.</p></div>
 <div class="bloco"><h3>¿Tienes perfil técnico?</h3><p class="mut">En el <a href="https://github.com/inematds/depoviral/blob/main/README.es.md" target="_blank" rel="noopener">README</a>, el manual técnico del kit, encontrarás los comandos y los archivos. Si quieres armarlo desde cero, sigue los pasos del <a href="https://github.com/inematds/depoviral/blob/main/PLAYBOOK.md" target="_blank" rel="noopener">manual de implementación</a>.</p></div>
 </div>
 </div></div></section>
@@ -664,12 +668,12 @@
 <p class="kicker">Medido</p>
 <h2>Qué videos produjo el motor y de dónde salió la idea</h2>
 <div class="numeros">
-<div class="numero"><b>585 mil</b><span>vistas del testimonio original de Emily Hong en 3 días, al 12 de diciembre de 2026. Son unas 8 veces la mediana de su canal, que ronda las 72 mil vistas.</span></div>
+<div class="numero"><b>585 mil</b><span>vistas del testimonio original de Emily Hong en 3 días, al 12 de diciembre de 2026. Son unas 8 veces las vistas que suelen tener los videos de su canal, que rondan las 72 mil.</span></div>
 <div class="numero"><b>3</b><span>videos hechos con el motor se publicaron en YouTube el 14 de diciembre de 2026: dos en el canal INEMA FTD y uno doblado en INEMA TDS.</span></div>
 <div class="numero"><b>58 s</b><span>dura el video corto, cerca de la meta de 1 minuto. El largo dura 2 min 35 s y el doblado, 1 min 17 s.</span></div>
 </div>
 <div class="quadros">
-<figure><img alt="Fotograma del video corto con el titular «La IA destruyó mi futuro»" height="853" loading="lazy" src="../assets/prova-manchete.jpg" width="480"/><figcaption>Titular en el fotograma 0</figcaption></figure>
+<figure><img alt="Fotograma del video corto con el titular «La IA destruyó mi futuro»" height="853" loading="lazy" src="../assets/prova-manchete.jpg" width="480"/><figcaption>Titular en el primer fotograma</figcaption></figure>
 <figure><img alt="Fotograma del video corto con la pantalla dividida: Emily arriba, el avatar abajo y una franja amarilla en la parte superior" height="853" loading="lazy" src="../assets/prova-react.jpg" width="480"/><figcaption>Pantalla dividida y franja fija</figcaption></figure>
 <figure><img alt="Fotograma del video largo con una franja amarilla que dice «Señal 2 de 3»" height="853" loading="lazy" src="../assets/prova-sinal.jpg" width="480"/><figcaption>«SEÑAL 2 DE 3» en el video largo</figcaption></figure>
 <figure><img alt="Fotograma del video doblado con el texto «La IA la dejó sin trabajo y ahora es emprendedora»" height="853" loading="lazy" src="../assets/prova-dublado.jpg" width="480"/><figcaption>Aviso de doblaje</figcaption></figure>
@@ -695,7 +699,7 @@
 <section class="fecho"><div class="wrap">
 <h2>¿Qué historia real comentarías primero?</h2>
 <p>El kit depoviral es gratis en inema.club, directo en internet.</p>
-<div class="cta"><a class="btn" href="#comecar">Copiar la instrucción</a></div>
+<div class="cta"><a class="btn" href="#comecar">Ir a la instrucción</a></div>
 <p class="tresv"><a href="https://github.com/inematds/depoviral/blob/main/PLAYBOOK.md" target="_blank" rel="noopener">Construir desde cero (guía paso a paso)</a><a href="https://github.com/inematds/depoviral/blob/main/README.es.md" target="_blank" rel="noopener">Instalación técnica (README)</a><a href="https://github.com/inematds/depoviral" target="_blank" rel="noopener">El kit en GitHub</a></p>
 </div></section>
 
