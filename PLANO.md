@@ -57,8 +57,8 @@ Canais: lives7 e lives1 em PT; espanhol pela fila do Inema Espanhol (nela, os tr
 ## 5. Travas
 - Depoimento nunca é inventado nem "montado" com personagem. Sem fonte real, não há vídeo.
 - Trecho original da pessoa falando: PODE. Proibido é gerar o rosto dela por IA, clonar a voz ou mudar o que ela disse.
-- React: trechos curtos, cada um seguido de comentário do Nei; mais comentário do que trecho; preferir trechos sem música (o motor usa o som do original como está)
-  ; autor, data e link sempre. Se o autor pedir para tirar, avisar o Nei.
+- React: trechos curtos, cada um seguido de comentário do Nei; mais comentário do que trecho; preferir trechos sem música (o motor usa o som do original como está);
+  autor, data e link sempre. Se o autor pedir para tirar, avisar o Nei.
 - Direito autoral: estar público no YouTube não libera o uso. A citação com comentário e fonte (Lei 9.610, art. 46) reduz
   o risco, não zera; o autor ou o Content ID ainda podem reclamar.
 - Depoimento enviado por aluno só entra com autorização por escrito guardada na edição.
