@@ -1,0 +1,767 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>depoviral — tu avatar reacciona a un testimonio real en un video vertical</title>
+<meta name="description" content="Comenta historias reales en videos verticales sin grabarte. La persona habla con su propia voz, tu avatar comenta y la fuente aparece en pantalla. Kit gratis.">
+<meta property="og:title" content="depoviral: una historia real atrapa. La persona cuenta lo que vivió. Tu avatar comenta.">
+<meta property="og:description" content="Convierte un testimonio real ya publicado en un video vertical de reacción de 1 minuto, con un fragmento original, un titular y el crédito a la fuente. Gratis en inema.club.">
+<meta property="og:image" content="https://inematds.github.io/depoviral/guia/assets/banner-es.jpg">
+<link rel="alternate" hreflang="pt-BR" href="https://inematds.github.io/depoviral/guia/">
+<link rel="alternate" hreflang="en" href="https://inematds.github.io/depoviral/guia/en/">
+<link rel="alternate" hreflang="es" href="https://inematds.github.io/depoviral/guia/es/">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Sora:wght@600;800&family=Inter:wght@400;500;600&family=JetBrains+Mono:wght@500;700&display=swap" rel="stylesheet">
+<style>
+  :root{
+    --bg:#0c0c10; --bg2:#14141b; --card:#16161e; --line:#272730; --dash:#4b4b5a;
+    --txt:#e9e9ee; --mut:#9a9aa6;
+    --fill:#FACC15; --tinta:#1a1206; --amb-t:#FACC15; --amb:#FACC15;
+    --link:#FACC15; --foco:#FACC15; --dica:#16161e; --dica-b:#FACC15;
+    --sky:#38bdf8; --pro:#cbd5e1; --azul:#3B9EFF;
+    --bad:#F0918A; --badbg:#2a1214; --ok:#7CE0C6;
+    color-scheme:dark;
+  }
+  body.light{
+    --bg:#f6f7f9; --bg2:#eceef2; --card:#ffffff; --line:#e1e3ea; --dash:#b4b7c4;
+    --txt:#1a1a22; --mut:#5b5b68;
+    --amb-t:#1a1a22; --amb:#a16207; --link:#854d0e; --foco:#1a1a22;
+    --dica:#FEF9C3; --dica-b:#EAB308;
+    --sky:#0369a1; --pro:#b45309; --azul:#0b63c4;
+    --bad:#A83426; --badbg:#fdecea; --ok:#0E6B55;
+    color-scheme:light;
+  }
+  *{box-sizing:border-box}
+  html{-webkit-text-size-adjust:100%}
+  @media (prefers-reduced-motion:no-preference){html{scroll-behavior:smooth}}
+  body{margin:0;background:var(--bg);color:var(--txt);font:400 17px/1.6 Inter,system-ui,-apple-system,"Segoe UI",sans-serif;-webkit-font-smoothing:antialiased;overflow-x:hidden}
+  h1,h2,h3{font-family:Sora,system-ui,sans-serif;margin:0;line-height:1.12;letter-spacing:-.02em}
+  p{margin:0}
+  a{color:var(--link);text-decoration:underline;text-decoration-thickness:1px;text-underline-offset:3px}
+  body.light a{text-decoration-color:#FACC15;text-decoration-thickness:3px}
+  :focus-visible{outline:2px solid var(--foco);outline-offset:3px;border-radius:4px}
+  svg{flex:none}
+  code,.mono{font-family:"JetBrains Mono",ui-monospace,Menlo,Consolas,monospace}
+  .wrap{max-width:1080px;margin:0 auto;padding:0 20px}
+  .col{max-width:760px}
+  .vh{position:absolute;width:1px;height:1px;overflow:hidden;clip:rect(0 0 0 0);white-space:nowrap}
+
+  /* barra do topo */
+  .topo{border-bottom:1px solid var(--line)}
+  .topo .wrap{display:flex;flex-wrap:wrap;align-items:center;justify-content:space-between;gap:12px;min-height:48px}
+  .topo a{text-decoration:none;font:600 .875rem Sora,sans-serif}
+  .marca{display:inline-flex;align-items:center;gap:7px}
+  .marca .logo{color:var(--amb-t)}
+  .marca .inema{color:var(--sky)} .marca .pro{color:var(--pro)} .marca .sep{color:var(--mut);opacity:.6}
+  .menu{display:flex;gap:4px 18px;flex-wrap:wrap}
+  .menu a{color:var(--mut)} .menu a:hover{color:var(--txt)}
+  .lang{display:inline-flex;gap:2px}
+  .lang a{color:var(--mut);padding:.35em .55em;border-radius:6px}
+  .lang a.on{color:var(--txt);background:var(--bg2)}
+
+  /* TOPO */
+  .hero .wrap{display:grid;grid-template-columns:minmax(0,1.05fr) minmax(0,.95fr);grid-template-areas:"top f2" "bot f1";column-gap:44px;row-gap:26px;align-items:start;padding-top:40px;padding-bottom:56px}
+  .h-top{grid-area:top}.h-bot{grid-area:bot;align-self:start}
+  .marcao{display:flex;align-items:baseline;flex-wrap:wrap;gap:4px 14px;margin-bottom:16px}
+  .marcao .nm{font:800 clamp(2rem,4.4vw,2.9rem)/1 Sora,sans-serif;letter-spacing:-.01em;text-transform:uppercase;color:var(--azul)}
+  .marcao .esp{font:800 clamp(.95rem,1.7vw,1.15rem)/1.25 Sora,sans-serif;letter-spacing:.05em;text-transform:uppercase;color:var(--amb-t)}
+  body.light .marcao .esp{background:linear-gradient(transparent 55%,#FACC15 55%);padding:0 .2em}
+  .manchete{display:block;font-size:clamp(1.7rem,3.6vw,2.5rem);font-weight:800;line-height:1.08;letter-spacing:-.03em}
+  .manchete .l{display:block;text-wrap:balance}
+  .manchete em{font-style:normal;color:var(--amb-t)}
+  body.light .manchete em{background:linear-gradient(transparent 62%,#FACC15 62%)}
+  .lead{font-size:clamp(1.05rem,1.45vw,1.18rem);line-height:1.55;margin-top:18px;max-width:34em}
+  .cta{display:flex;flex-wrap:wrap;gap:12px}
+  .btn{display:inline-flex;align-items:center;justify-content:center;gap:.55em;min-height:50px;padding:.7em 1.3em;border-radius:10px;border:1px solid var(--fill);background:var(--fill);color:var(--tinta);font:800 1rem Sora,sans-serif;text-decoration:none;cursor:pointer}
+  body.light a.btn{text-decoration:none}
+  .btn svg{width:18px;height:18px}
+  .btn.ghost{background:transparent;color:var(--txt);border-color:var(--line);font-weight:600}
+  .btn:hover{filter:brightness(1.07)} .btn.ghost:hover{border-color:var(--mut);filter:none}
+  .fatos{list-style:none;margin:20px 0 0;padding:0;display:grid;gap:8px;font-size:.97rem}
+  .fatos li{display:flex;gap:10px;align-items:flex-start}
+  .fatos svg{width:18px;height:18px;margin-top:.22em}
+  .hero .f1,.hero .f2{margin:0;border-radius:16px;overflow:hidden;border:1px solid var(--line);box-shadow:0 20px 60px rgba(0,0,0,.35);align-self:start}
+  .hero .f2{grid-area:f2}.hero .f1{grid-area:f1}
+  .hero .f1 img,.hero .f2 img{display:block;width:100%;height:auto}
+  .hero .f1 img{aspect-ratio:16/9;object-fit:cover}
+
+  /* seções */
+  section{padding:68px 0;border-top:1px solid var(--line)}
+  h2{font-size:clamp(1.6rem,3.5vw,2.3rem);font-weight:800;text-wrap:balance}
+  .sub{color:var(--mut);margin-top:12px;max-width:40em}
+  .kicker{font:800 clamp(1.35rem,2.6vw,1.75rem)/1.1 Sora,sans-serif;letter-spacing:.04em;text-transform:uppercase;color:var(--amb-t);margin-bottom:14px;padding-bottom:12px;border-bottom:3px solid var(--fill);display:inline-block}
+  .frase{font-size:clamp(1.1rem,1.6vw,1.25rem);line-height:1.6}
+  .tres-j{margin:16px 0;padding-left:1.2em;display:grid;gap:8px;font-size:1.05rem}
+  .tres-j b{color:var(--amb-t)}
+  .mut{color:var(--mut);font-size:.97rem}
+  .analogia{margin-top:22px;background:var(--dica);border:1px solid var(--line);border-left:4px solid var(--dica-b);border-radius:10px;padding:14px 18px;max-width:52em}
+  .analogia b{font-family:Sora,sans-serif;font-weight:600}
+  .largo{margin:28px 0 0;border-radius:16px;overflow:hidden;border:1px solid var(--line)}
+  .largo img{display:block;width:100%;height:auto}
+  .largo.topo-sec{margin:0}
+  .risco{border:0;border-top:1px solid var(--line);margin:44px 0 40px}
+
+  /* o que é: as duas letras */
+  .gemeas{display:grid;grid-template-columns:1fr 1fr;gap:14px;margin-top:22px;max-width:640px}
+  .gemea{background:var(--card);border:1px solid var(--line);border-radius:14px;padding:18px;text-align:center}
+  .gemea.f{border-color:var(--bad);background:var(--badbg)}
+  .gemea .letra{font:700 4.2rem/1.1 "JetBrains Mono",monospace}
+  .gemea .cod{font:700 1rem "JetBrains Mono",monospace;margin-top:6px}
+  .gemea .rot{font:600 .78rem Sora,sans-serif;letter-spacing:.08em;text-transform:uppercase;color:var(--mut);margin-top:6px}
+  .gemea.f .rot{color:var(--bad)}
+  .exemplo{display:inline-block;font:700 .72rem Sora,sans-serif;letter-spacing:.1em;text-transform:uppercase;background:var(--fill);color:var(--tinta);border-radius:999px;padding:.25em .7em;margin-left:.4em;vertical-align:middle}
+
+  /* públicos */
+  .publicos{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:16px;margin-top:28px}
+  .pub{background:var(--card);border:1px solid var(--line);border-radius:14px;overflow:hidden;display:flex;flex-direction:column}
+  .quem-img{width:100%;height:auto;aspect-ratio:3/2;object-fit:cover;display:block}
+  .pub h3{font-size:1.15rem;font-weight:800;margin:16px 18px 8px}
+  .pub p{margin:0 18px;color:var(--mut);font-size:.97rem}
+  .pub .usa{margin:auto 18px 18px;padding-top:12px;color:var(--txt);font-size:.9rem}
+  .pub .usa b{color:var(--amb-t)}
+
+  /* passos */
+  .passos{margin-top:34px;display:grid;gap:16px;max-width:860px}
+  .passo{background:var(--card);border:1px solid var(--line);border-radius:14px;padding:24px}
+  .passo header{display:flex;align-items:center;gap:14px;margin-bottom:18px}
+  .n{flex:none;width:46px;height:46px;border-radius:12px;background:var(--fill);color:var(--tinta);font:800 1.4rem/46px Sora,sans-serif;text-align:center}
+  .passo h3{font-size:clamp(1.2rem,2.2vw,1.45rem);font-weight:800}
+  .quem{display:grid;grid-template-columns:120px minmax(0,1fr);gap:14px;align-items:start;padding:11px 0;border-top:1px solid var(--line)}
+  .tag{display:inline-block;justify-self:start;margin-top:.15em;font:600 .75rem/1 Sora,sans-serif;letter-spacing:.08em;text-transform:uppercase;padding:.5em .65em;border-radius:6px;border:1px solid var(--dash);color:var(--txt);white-space:nowrap}
+  .tag.prog{background:var(--fill);border-color:var(--fill);color:var(--tinta)}
+  .tag.ia{background:var(--txt);border-color:var(--txt);color:var(--bg)}
+  .porque{border-top:1px solid var(--line);padding-top:12px;color:var(--mut);font-size:.97rem}
+  .porque span{font:600 .75rem Sora,sans-serif;letter-spacing:.08em;text-transform:uppercase;color:var(--txt);margin-right:.6em}
+
+  /* as 3 respostas: faixa com animação à esquerda */
+  .jeitos-l{display:grid;gap:40px;margin-top:32px}
+  .jeito-l{display:grid;grid-template-columns:400px minmax(0,1fr);gap:32px;align-items:start;padding-bottom:40px;border-bottom:1px solid var(--line)}
+  .jl-txt{display:flex;flex-direction:column;gap:12px}
+  .jl-txt .num{font:600 .8rem Sora,sans-serif;letter-spacing:.1em;text-transform:uppercase;color:var(--mut)}
+  .jl-txt h3{font-size:1.5rem;font-weight:800}
+  .jl-txt .bom{font-weight:600}
+  .jl-txt .analogia{margin-top:4px}
+  .chips{list-style:none;margin:0;padding:0;display:flex;flex-wrap:wrap;gap:6px}
+  .chips li{font:600 .78rem Inter,sans-serif;padding:.35em .6em;border-radius:6px;border:1px solid var(--dash)}
+  .scan{background:var(--bg2);border:1px solid var(--line);border-radius:16px;padding:12px 14px 16px}
+  .scan .ctl{display:flex;justify-content:space-between;align-items:center;gap:8px;margin-bottom:12px;font:600 .78rem Sora,sans-serif;color:var(--mut)}
+  .scan .ctl button{background:transparent;border:1px solid var(--line);color:var(--txt);border-radius:8px;padding:.25em .7em;font:600 .78rem Sora,sans-serif;cursor:pointer}
+  .scan .lbl{font:600 .72rem Sora,sans-serif;letter-spacing:.08em;text-transform:uppercase;color:var(--mut);margin:10px 0 6px}
+  .letras{display:flex;flex-wrap:wrap;gap:3px}
+  .lt{position:relative;display:flex;flex-direction:column;align-items:center;min-width:26px}
+  .lt .c{display:block;width:100%;text-align:center;font:700 1.35rem/1.6 "JetBrains Mono",monospace;border:1px solid var(--line);border-radius:6px;background:var(--card);transition:background .25s,border-color .25s,color .25s}
+  .lt .r{font:600 .62rem/1.2 Sora,sans-serif;color:var(--bad);margin-top:4px;min-height:1.6em;text-align:center;opacity:0;transition:opacity .25s;white-space:nowrap}
+  .lt.cur .c{border-color:var(--amb)}
+  .lt.ok .c{color:var(--txt)}
+  .lt.imp .c{background:var(--badbg);border-color:var(--bad);color:var(--bad)}
+  .lt.imp .r{opacity:1}
+  .lt.esp .c{border-color:var(--amb);border-style:dashed}
+  .lt.esp .r{opacity:1;color:var(--mut)}
+  .verdade{font:700 1.05rem "JetBrains Mono",monospace;min-height:1.6em;overflow-wrap:anywhere;opacity:0;transition:opacity .3s}
+  .veredito{margin-top:12px;border-radius:10px;padding:10px 12px;font:700 .95rem Sora,sans-serif;opacity:0;transition:opacity .3s;border:1px solid var(--line)}
+  .veredito.s{background:var(--badbg);border-color:var(--bad);color:var(--bad)}
+  .veredito.a{border-color:var(--amb);border-style:dashed}
+  .veredito.k{border-color:var(--ok);color:var(--ok)}
+  .scan.fim .verdade,.scan.fim .veredito{opacity:1}
+  .tabela-wrap{overflow-x:auto;margin-top:48px;border:1px solid var(--line);border-radius:14px}
+  .tabela{border-collapse:collapse;width:100%;min-width:620px;font-size:.95rem}
+  .tabela th,.tabela td{padding:12px 14px;border-top:1px solid var(--line);text-align:left;vertical-align:top}
+  .tabela thead th{border-top:none;font:800 .95rem Sora,sans-serif;background:var(--bg2)}
+  .tabela tbody th{font-weight:600;white-space:nowrap}
+
+  /* questões */
+  .questao{margin-top:36px;padding-top:28px;border-top:1px dashed var(--line)}
+  .questao:first-of-type{border-top:none;padding-top:0}
+  .q-tit{display:flex;align-items:center;gap:14px;font-size:clamp(1.3rem,2.6vw,1.7rem);font-weight:800}
+  .q-tit span{flex:none;width:42px;height:42px;border-radius:12px;background:var(--fill);color:var(--tinta);display:grid;place-items:center;font-size:1.2rem}
+  .duas{display:grid;grid-template-columns:1fr 1fr;gap:16px;margin-top:24px}
+  .bloco{background:var(--card);border:1px solid var(--line);border-radius:14px;padding:24px;min-width:0}
+  .bloco h3{font-size:1.15rem;font-weight:800;margin-bottom:8px}
+  .bloco p + p{margin-top:12px}
+  .medido{border-left:3px solid var(--fill);padding-left:12px;font-weight:500}
+  .msgs{display:grid;gap:10px;margin-top:6px}
+  .msg{background:#1f2c33;color:#e9edef;border-radius:14px 14px 14px 4px;padding:12px 14px;font-size:.97rem;max-width:30em}
+  .msg u{color:#53bdeb;text-decoration:underline}
+  .lista{list-style:none;margin:0;padding:0}
+  .lista li{display:flex;gap:12px;align-items:flex-start;padding:12px 0;border-top:1px solid var(--line)}
+  .lista li:first-child{border-top:none}
+  .lista svg{width:18px;height:18px;margin-top:.28em;color:var(--mut)}
+  .lista.sim svg{color:var(--txt)}
+  .lista strong{font-weight:600;display:block}
+  .lista span{color:var(--mut);font-size:.97rem}
+
+  /* começar */
+  .tres{list-style:none;counter-reset:c;margin:28px 0 0;padding:0;display:grid;gap:12px}
+  .tres li{counter-increment:c;display:grid;grid-template-columns:34px minmax(0,1fr);gap:14px;align-items:start}
+  .tres li::before{content:counter(c);width:34px;height:34px;border-radius:10px;border:1px solid var(--dash);font:800 1rem/32px Sora,sans-serif;text-align:center}
+  .tres p{padding-top:.2em}
+  .pedido{margin-top:26px;border:1px solid var(--line);border-radius:14px;overflow:hidden;background:var(--card)}
+  .pedido-barra{display:flex;flex-wrap:wrap;align-items:center;justify-content:space-between;gap:10px 16px;padding:12px 14px 12px 18px;border-bottom:1px solid var(--line)}
+  .pedido-barra p{font-size:.95rem;color:var(--mut)}
+  .pedido-barra .btn{min-height:44px;padding:.5em 1.05em}
+  .pedido pre{margin:0;padding:18px;font:400 .9rem/1.65 ui-monospace,"SF Mono",Menlo,Consolas,monospace;white-space:pre-wrap;overflow-wrap:anywhere;color:var(--txt)}
+  .cartoes3{display:grid;grid-template-columns:1fr;gap:12px;margin-top:22px}
+  .cartoes3 h3{font-size:1.05rem;margin-bottom:6px}
+
+  /* vídeos */
+  .video16{margin-top:26px;position:relative;aspect-ratio:16/9;border-radius:16px;overflow:hidden;border:1px solid var(--line);background:#000;max-width:860px}
+  .video16 iframe{position:absolute;inset:0;width:100%;height:100%;border:0}
+  .videos{display:grid;grid-template-columns:repeat(2,minmax(0,260px));gap:16px;margin-top:26px}
+  .short{margin:0}
+  .short a{position:relative;display:block;aspect-ratio:9/16;border-radius:14px;overflow:hidden;border:1px solid var(--line);background:var(--bg2)}
+  .short img{width:100%;height:100%;object-fit:cover;display:block}
+  .short .play{position:absolute;inset:0;margin:auto;width:64px;height:64px;border-radius:50%;background:var(--fill);color:var(--tinta);display:grid;place-items:center;font-size:1.4rem}
+  .short figcaption{margin-top:10px;font:600 .95rem Sora,sans-serif}
+
+  /* medido */
+  .numeros{display:grid;grid-template-columns:repeat(4,minmax(0,1fr));gap:14px;margin-top:26px}
+  .numero{background:var(--card);border:1px solid var(--line);border-radius:14px;padding:20px;display:flex;flex-direction:column;gap:8px}
+  .numero b{font:800 2.1rem/1 Sora,sans-serif;color:var(--amb-t)}
+  .numero span{color:var(--mut);font-size:.93rem}
+
+  /* perguntas */
+  .faq{margin-top:26px;border-top:1px solid var(--line)}
+  .faq details{border-bottom:1px solid var(--line)}
+  .faq summary{list-style:none;cursor:pointer;display:flex;justify-content:space-between;align-items:center;gap:16px;padding:17px 2px;font:600 1.05rem/1.35 Sora,sans-serif}
+  .faq summary::-webkit-details-marker{display:none}
+  .faq summary::after{content:"+";flex:none;font:400 1.5rem/1 Inter,sans-serif;color:var(--mut)}
+  .faq details[open] summary::after{content:"\2212"}
+  .faq details p{padding:0 2px 18px;color:var(--mut);max-width:42em}
+
+  .fecho{text-align:center}
+  .fecho h2{max-width:20em;margin:0 auto}
+  .fecho p{margin:16px auto 0;max-width:30em;font-size:1.1rem}
+  .fecho .cta{justify-content:center;margin-top:22px}
+  .tresv{display:flex;flex-wrap:wrap;justify-content:center;gap:8px 20px;margin-top:20px;font-size:.95rem}
+
+  footer{border-top:1px solid var(--line);padding:30px 0 44px;color:var(--mut);font-size:.9rem}
+  footer .wrap{display:flex;flex-wrap:wrap;gap:10px 22px;align-items:center;justify-content:space-between}
+  footer nav{display:flex;flex-wrap:wrap;gap:6px 18px}
+  footer a{color:var(--mut)}
+  footer a.inema{color:var(--sky)}
+  .tema{background:transparent;border:1px solid var(--line);color:var(--mut);border-radius:10px;min-height:40px;padding:.4em .9em;font:600 .875rem Sora,sans-serif;cursor:pointer}
+
+  @media (max-width:900px){
+    .hero .wrap{grid-template-columns:1fr;grid-template-areas:"top" "bot" "f2" "f1";gap:28px;padding-top:34px;padding-bottom:48px}
+    .publicos{grid-template-columns:1fr}
+    .jeito-l{grid-template-columns:1fr}
+    .duas{grid-template-columns:1fr}
+    .numeros{grid-template-columns:1fr 1fr}
+    .menu{display:none}
+    section{padding:52px 0}
+  }
+  @media (max-width:480px){
+    .wrap{padding:0 16px}
+    .manchete{font-size:clamp(1.6rem,6.4vw,2.2rem)}
+    .cta .btn{flex:1 1 auto}
+    .passo,.bloco{padding:18px}
+    .quem{grid-template-columns:1fr;gap:7px}
+    .n{width:40px;height:40px;line-height:40px;font-size:1.2rem}
+    .videos{grid-template-columns:1fr 1fr;gap:12px}
+    .numeros{grid-template-columns:1fr}
+    .pedido-barra .btn{width:100%}
+    .gemea .letra{font-size:3.2rem}
+    .lt{min-width:22px}
+    .lt .c{font-size:1.1rem}
+  }
+  @media (max-width:640px){
+    .tabela-wrap{position:relative;background:linear-gradient(to left,rgba(250,204,21,.18),transparent 28px) right/28px 100% no-repeat}
+    .tabela-wrap::before{content:"\2194";position:sticky;left:0;display:block;text-align:right;padding:6px 10px 0;color:var(--amb-t);font:700 1rem Sora,sans-serif}
+  }
+
+  /* cenas (novo-guia.py): base comum; o desenho de cada cena vem do <style> do corpo */
+  .scan [data-at]{opacity:.16;transition:opacity .3s,transform .3s,background .3s,border-color .3s}
+  .scan [data-at].on{opacity:1}
+  .scan .ctl>span{min-width:0}.scan .ctl button{flex:none;min-height:32px}
+  .q-img{margin:0;border-radius:14px;overflow:hidden;border:1px solid var(--line)}
+  .q-img img{display:block;width:100%;height:100%;object-fit:cover}
+  .cta .btn{text-align:center}.tresv span{color:var(--mut)}.fonte{font-size:.93rem}
+
+/* só as cenas deste guia */
+.cel{position:relative;width:min(230px,100%);aspect-ratio:9/16;margin:0 auto;border:2px solid var(--line);border-radius:18px;overflow:hidden;background:#0c0c10;display:flex;flex-direction:column}
+.cel-faixa{background:#FACC15;color:#1a1206;font:800 .62rem Sora,sans-serif;text-align:center;padding:6px 4px;letter-spacing:.04em}
+.cel-cima,.cel-baixo{flex:1;display:flex;flex-direction:column;justify-content:space-between;padding:8px;background:linear-gradient(160deg,#3a2a3a,#1b1b24)}
+.cel-baixo{background:linear-gradient(160deg,#20303a,#14141b);border-top:2px solid #FACC15}
+.cred{font:700 .52rem Sora,sans-serif;color:#e9e9ee;opacity:.85}
+.fala{font:800 .72rem Sora,sans-serif;color:#fff;text-align:center}
+.cel-capa{position:absolute;inset:0;display:flex;flex-direction:column;justify-content:flex-end;align-items:center;padding:0 8px 26px;background:linear-gradient(transparent 30%,rgba(0,0,0,.85));font:900 1.3rem/1.05 Sora,sans-serif;color:#fff;text-align:center}
+.cel-capa .am{background:#FACC15;color:#1a1206;padding:2px 6px;margin-top:4px}
+.scan .cel-capa.on:not(.cur){opacity:0}
+.cel-rel{text-align:center;font:600 .8rem Sora,sans-serif;color:var(--mut);margin-top:10px}
+.sinais{display:grid;gap:12px}
+.faixa-uma{position:relative;height:30px;border-radius:6px;overflow:hidden;background:#0c0c10}
+.faixa-uma span{position:absolute;inset:0;display:grid;place-items:center;background:#FACC15;color:#1a1206;font:800 .78rem Sora,sans-serif;letter-spacing:.04em}
+.scan .faixa-uma span:not(.on){opacity:0}
+.cartao3{display:flex;align-items:baseline;justify-content:center;gap:10px;background:#0c0c10;border:1px solid var(--line);border-radius:12px;padding:10px}
+.cartao3 b{font:900 2.4rem Sora,sans-serif;color:#fff}
+.cartao3 span{font:900 1.3rem Sora,sans-serif;background:#FACC15;color:#1a1206;padding:2px 10px;border-radius:6px}
+.trilha{list-style:none;margin:0;padding:0;display:grid;gap:8px}
+.trilha li{display:grid;gap:4px;border:1px solid var(--line);border-radius:10px;padding:8px 10px;background:var(--card)}
+.trilha li i{font:800 .72rem Sora,sans-serif;font-style:normal;background:#FACC15;color:#1a1206;padding:3px 8px;border-radius:4px;justify-self:start}
+.trilha li span{font-size:.88rem}
+.trilha li.cur{border-color:#FACC15}
+.trilhas{display:grid;gap:12px}
+.tri{display:grid;gap:4px;border:1px solid var(--line);border-radius:10px;padding:8px 10px;background:var(--card)}
+.tri .rot{font:700 .78rem Sora,sans-serif}
+.tri .nota{font-size:.8rem;color:var(--mut)}
+.onda{display:flex;align-items:center;gap:3px;height:34px}
+.onda i{flex:1;background:var(--mut);border-radius:2px;height:20%}
+.onda.alta i{background:#EC4899}
+.onda.alta i:nth-child(3n){height:90%}.onda.alta i:nth-child(3n+1){height:55%}.onda.alta i:nth-child(3n+2){height:75%}
+.onda.baixa i:nth-child(2n){height:28%}.onda.baixa i:nth-child(2n+1){height:16%}
+.aviso-dub{font:700 .78rem Sora,sans-serif;border-left:3px solid #FACC15;padding:6px 10px;background:#0c0c10;color:#e9e9ee;border-radius:4px}
+.labios{font-size:.86rem;margin:0}
+.prova-img{width:min(220px,100%);height:auto;border-radius:12px;display:block;margin:10px auto 0;border:1px solid var(--line)}
+.legenda{font-size:.85rem;color:var(--mut);text-align:center;margin-top:6px}
+.quadros{display:grid;grid-template-columns:repeat(4,1fr);gap:14px;margin:26px 0 10px}
+.quadros figure{margin:0}
+.quadros img{width:100%;height:auto;border-radius:12px;border:1px solid var(--line);display:block}
+.quadros figcaption{font-size:.85rem;color:var(--mut);margin-top:6px;text-align:center}
+@media (max-width:700px){.quadros{grid-template-columns:repeat(2,1fr)}}
+</style>
+</head>
+<body>
+<div class="topo"><div class="wrap">
+  <span class="marca">
+    <a class="logo" href="#top">🎬 depoviral</a>
+    <span class="sep" aria-hidden="true">|</span>
+    <a class="inema" href="https://inema.club" target="_blank" rel="noopener">INEMA.CLUB</a>
+    <span class="sep" aria-hidden="true">-</span>
+    <a class="pro" href="https://inema.pro" target="_blank" rel="noopener">PRO</a>
+  </span>
+  <nav class="menu" aria-label="Secciones"><a href="#jeitos">3 formatos</a><a href="#importantes">Preguntas</a><a href="#comecar">En la práctica</a><a href="#prova">Medido</a></nav>
+  <span class="lang" aria-label="Idioma"><a href="../">PT</a><a href="../en/">EN</a><a class="on" aria-current="true" href="./">ES</a></span>
+</div></div>
+
+<header class="hero" id="top"><div class="wrap">
+<div class="h-top">
+<h1>
+<span class="marcao"><span class="nm">depoviral</span> <span class="esp">el motor que convierte un testimonio real en un video de reacción vertical</span></span><span class="vh">: </span>
+<span class="manchete"><span class="l">Un relato real atrapa.</span> <span class="l">Lo cuenta con su voz.</span> <span class="l"><em>Tu avatar comenta.</em></span></span>
+</h1>
+<p class="lead">Un testimonio real atrapa a quien lo ve, pero grabar un video de reacción te puede tomar todo el día. Depoviral toma un testimonio que ya se publicó, recorta frases de la persona que lo dio y pone a tu avatar a comentarlas. Así arma un video vertical de cerca de 1 minuto, con titular, subtítulos y crédito de la fuente.</p>
+</div>
+<figure class="f2"><img alt="Banner de depoviral: un testimonio se convierte en un video de reacción que se ve en un celular con la pantalla dividida" height="788" src="../assets/banner-es.jpg" width="1400"/></figure>
+<div class="h-bot">
+<div class="cta">
+<a class="btn" href="#comecar">Copiar la instrucción y empezar</a>
+<a class="btn ghost" href="#jeitos">Ver los 3 formatos</a>
+</div>
+<ul class="fatos">
+<li><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M20 6 9 17l-5-5"/></svg><span>El kit es gratis. Necesitas una computadora con tarjeta gráfica y HeyGen, que es de pago.</span></li>
+<li><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M20 6 9 17l-5-5"/></svg><span>Una persona real, sus palabras exactas y la fuente en pantalla. La IA no genera el rostro de esa persona.</span></li>
+<li><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M20 6 9 17l-5-5"/></svg><span>3 videos publicados en YouTube el 14 de diciembre de 2026, de 58 s a 2 min 35 s.</span></li>
+</ul>
+</div>
+<figure class="f1"><img alt='Tres cuadros de los videos publicados: el titular en portugués, la pantalla dividida con Emily Hong arriba y el avatar abajo, y la franja "Señal 2 de 3"' height="675" src="../assets/hero.jpg" width="1200"/></figure>
+</div></header>
+
+<main>
+
+<section id="resumo"><div class="wrap"><div class="col">
+<p class="kicker">En una frase</p>
+<p class="frase"><strong>Conviertes un testimonio real publicado en YouTube en un video vertical de reacción sin grabarte:</strong> la persona aparece hablando, tu avatar comenta y el video queda listo. El kit gratuito incluye tres cosas:</p>
+<ul class="tres-j">
+<li>el guion con citas textuales: cada frase de la persona lleva el segundo exacto en que la dijo en el video original;</li>
+<li>la edición: un titular en letras grandes, una franja amarilla arriba, subtítulos, el crédito de la fuente y tu avatar abajo;</li>
+<li>las reglas: el testimonio es de una persona real, su rostro y su voz se mantienen libres de recreaciones con IA, y solo se permite el doblaje con un aviso en pantalla.</li>
+</ul>
+<p class="mut">Tu computadora transcribe y edita el video. Déjala encendida mientras trabaja. El avatar se crea en HeyGen.</p>
+<h2 style="margin-top:44px">Qué es un video de reacción y qué es un avatar</h2>
+<p class="sub">En un video de reacción, alguien muestra otro video y lo comenta. Aquí la pantalla se divide en dos: arriba va el fragmento original de la persona y abajo aparece tu avatar. El avatar es un presentador digital con tu cara y tu voz. HeyGen lo crea para que diga lo que escribes.</p>
+
+<p class="analogia"><b>Como en el día a día:</b> piensa en un comentarista de fútbol. El gol es real y lo mete el jugador. El comentarista explica la jugada y todos saben quién metió el gol. En depoviral, la historia la cuenta la persona y su nombre aparece en pantalla. El comentario es tuyo y se identifica como una opinión.</p>
+</div></div></section>
+
+
+
+
+
+<section id="quem"><div class="wrap">
+<p class="kicker">Para quién</p>
+<h2>Es para ti si…</h2>
+<div class="publicos">
+<article class="pub"><img alt="Creador de contenido sonriente junto a un celular en un trípode que muestra un video en pantalla dividida" class="quem-img" height="507" loading="lazy" src="../assets/quem-criador.jpg" width="760"/>
+<h3>Creas contenido y no quieres grabar todos los días</h3>
+<p>Quieres publicar videos cortos con frecuencia y comentar historias que ya llaman la atención, sin tener que preparar la cámara, poner las luces y editar cada video.</p>
+<p class="usa">Usa todo el sistema, desde el enlace hasta el video listo</p></article>
+<article class="pub"><img alt="Profesora explicando algo junto a una computadora portátil que muestra un video vertical" class="quem-img" height="507" loading="lazy" src="../assets/quem-professor.jpg" width="760"/>
+<h3>Das clases o asesorías</h3>
+<p>Un caso real explica mejor que la teoría. Quieres mostrar la historia de alguien y contarle a tu estudiante o cliente qué puede aprender de ella.</p>
+<p class="usa">Usa el guion con citas textuales y el comentario identificado como opinión</p></article>
+<article class="pub"><img alt="Hombre sentado en el sofá que mira el celular con atención y emoción" class="quem-img" height="507" loading="lazy" src="../assets/quem-curioso.jpg" width="760"/>
+<h3>Quieres entender por qué un testimonio atrapa</h3>
+<p>Viste un video sencillo de alguien hablando que superó el medio millón de reproducciones y quieres saber qué lo hace tan atractivo.</p>
+<p class="usa">Usa la pregunta 1 y los 3 formatos sin instalar nada</p></article>
+</div>
+</div></section>
+
+
+
+
+
+<section id="passos"><div class="wrap">
+<figure class="largo topo-sec"><img alt="Los seis puntos de depoviral: testimonio real, fragmento textual, titular gigante, comentario del avatar, crédito a la fuente y publicación en YouTube" height="788" loading="lazy" src="../assets/banner-grade-es.jpg" width="1400"/></figure>
+<hr class="risco"/>
+<p class="kicker">Cómo funciona</p>
+<h2>Del enlace al video publicado en 7 pasos</h2>
+<p class="sub">Haces el paso 1 y das tu aprobación en los pasos 3 y 7. Del resto se encargan el programa y la IA.</p>
+<div class="passos">
+<article class="passo">
+<header><span class="n">1</span><h3>Eliges el testimonio</h3></header>
+<div class="quem"><span class="tag">Tú</span><p>Pega el enlace a un testimonio público. Por ejemplo, un video de YouTube en el que alguien cuente su propia historia. Si un estudiante envía un video, solo se usa con su autorización por escrito.</p></div>
+<p class="porque"><span>Por qué</span> Sin una persona real, con nombre, enlace y fecha, no hay video. El programa nunca inventa testimonios ni personajes.</p>
+</article>
+<article class="passo">
+<header><span class="n">2</span><h3>El programa descarga y transcribe el video</h3></header>
+<div class="quem"><span class="tag prog">El programa</span><p>Descarga el video y escribe en tu computadora todo lo que dijo la persona. También registra cuándo empieza y termina cada palabra.</p></div>
+<p class="porque"><span>Por qué</span> Esos tiempos permiten cortar justo donde empieza y termina la frase elegida. Así, el video respeta las palabras de la persona.</p>
+</article>
+<article class="passo">
+<header><span class="n">3</span><h3>La IA escribe el guion</h3></header>
+<div class="quem"><span class="tag ia">La IA</span><p>Elige la frase más impactante de la persona para el titular, selecciona los fragmentos textuales y escribe tu comentario entre ellos. El guion deja claro qué afirma la persona y qué parte es tu opinión.</p></div>
+<div class="quem"><span class="tag">Tú</span><p>Lee y aprueba el guion antes de que se haga el video.</p></div>
+<p class="porque"><span>Por qué</span> Los fragmentos son breves y el comentario ocupa más tiempo. Así, el video aporta tu punto de vista sobre el testimonio.</p>
+</article>
+<article class="passo">
+<header><span class="n">4</span><h3>Otra IA revisa el guion</h3></header>
+<div class="quem"><span class="tag ia">La IA</span><p>Una IA distinta de la que escribió el guion verifica que cada fragmento aparezca en el original, que el titular sea fiel al testimonio y que el inicio capte la atención.</p></div>
+<p class="porque"><span>Por qué</span> Quien escribe el guion puede pasar por alto sus propios errores. Una revisión independiente detecta una frase cambiada antes de que llegue al video.</p>
+</article>
+<article class="passo">
+<header><span class="n">5</span><h3>El avatar dice el comentario</h3></header>
+<div class="quem"><span class="tag prog">El programa</span><p>Envía el texto del comentario al estudio de HeyGen, que genera un video de tu avatar hablando. Si quieres escuchar el testimonio en portugués, una voz generada en tu computadora lee la traducción mientras el audio original suena a volumen bajo.</p></div>
+<p class="porque"><span>Por qué</span> El doblaje conserva los movimientos de los labios y usa una voz distinta. La pantalla muestra «doblado al portugués» todo el tiempo.</p>
+</article>
+<article class="passo">
+<header><span class="n">6</span><h3>El programa monta el video</h3></header>
+<div class="quem"><span class="tag prog">El programa</span><p>Monta el video cuadro por cuadro. En el primero pone un titular gigante. Agrega una franja amarilla arriba que cambia en cada parte, subtítulos, tarjetas con letras grandes para los pasos y el crédito a la fuente. Cuando habla el avatar, muestra «OPINIÓN» y el nombre de quien comenta. Por ahora, esos textos llevan los nombres del caso de Emily («EMILY HONG», «OPINIÓN · Nei Maldaner»). Antes de tu primer video, tu IA los reemplaza por el nombre de tu fuente y el tuyo.</p></div>
+<p class="porque"><span>Por qué</span> Quien se desplaza por el feed decide en un segundo. El titular gigante y el título fijo captan la atención. El crédito deja claro de quién es la historia.</p>
+</article>
+<article class="passo">
+<header><span class="n">7</span><h3>Revisión final y publicación</h3></header>
+<div class="quem"><span class="tag ia">La IA</span><p>Una IA revisora independiente mira una hoja con un cuadro de cada escena y comprueba que lo que se ve coincida con lo que se dice.</p></div>
+<div class="quem"><span class="tag">Tú</span><p>Mira el video, apruébalo y publícalo en YouTube. También puedes publicar el mismo video en TikTok e Instagram.</p></div>
+<p class="porque"><span>Por qué</span> Tú tienes la última palabra. El video se publica solo después de que lo hayas visto.</p>
+</article>
+</div>
+</div></section>
+
+<section id="jeitos"><div class="wrap">
+<p class="kicker">Los 3 formatos</p>
+<h2>Corto, largo o doblado: los tres ya están publicados</h2>
+<p class="sub">Los tres salen del mismo testimonio, el de Emily Hong, publicado en YouTube el 9 de diciembre de 2026. Cada animación muestra cómo se organiza el formato en pantalla.</p>
+<div class="jeitos-l">
+<article class="jeito-l">
+<div class="scan" data-cena="4" data-ms="900"><div class="ctl"><span>Corto: el titular y la pantalla dividida</span><button data-btn="" type="button">Pausar</button></div>
+<div class="cel">
+<div class="cel-faixa" data-at="3">LA IA LE QUITÓ EL TRABAJO</div>
+<div class="cel-cima" data-at="2"><span class="cred">EMILY HONG · video original</span><span class="fala">"ya me reemplazó."</span></div>
+<div class="cel-baixo" data-at="2"><span class="cred">OPINIÓN · avatar</span><span class="fala">nadie despidió a Emily…</span></div>
+<div class="cel-capa" data-at="1"><b>"LA IA DESTRUYÓ</b><b class="am">MI FUTURO"</b></div>
+</div>
+<p class="cel-rel" data-at="4">58 s · empieza igual que el original</p>
+</div>
+<div class="jl-txt">
+<p class="num">Formato 1</p>
+<h3>El corto, de 1 minuto</h3>
+<p class="bom">Empieza con la frase más fuerte de la persona, en letras enormes.</p>
+<p>Lo primero que ves es un titular con sus propias palabras: "La IA destruyó mi futuro". Luego se divide la pantalla. Arriba va el fragmento original, con su voz y subtítulos en portugués. Abajo comenta el avatar. La franja amarilla de arriba queda fija y dice de qué trata el video.</p>
+<p class="analogia">Como en el día a día: la portada de un periódico con una frase entre comillas. Lees lo que dijo quien lo vivió y abajo el reportaje explica qué pasó.</p>
+<ul class="chips"><li>58 s</li><li>voz original + subtítulos</li><li><a href="https://www.youtube.com/watch?v=E8Fvu1GKbuU" target="_blank" rel="noopener">ver en YouTube</a></li></ul>
+</div>
+</article>
+<article class="jeito-l">
+<div class="scan" data-cena="4" data-ms="900"><div class="ctl"><span>Largo: la franja de arriba cambia con cada señal</span><button data-btn="" type="button">Pausar</button></div>
+<div class="sinais">
+<div class="faixa-uma"><span data-at="1">LA IA LE QUITÓ EL TRABAJO</span><span data-at="2">SEÑAL 1 DE 3</span><span data-at="3">SEÑAL 2 DE 3</span><span data-at="4">SEÑAL 3 DE 3</span></div>
+<div class="cartao3" data-at="1"><b>3</b><span>SEÑALES</span></div>
+<ol class="trilha">
+<li data-at="2"><i>SEÑAL 1 DE 3</i><span>probó la IA y encontró un error</span></li>
+<li data-at="3"><i>SEÑAL 2 DE 3</i><span>"lleva casi el mismo tiempo"</span></li>
+<li data-at="4"><i>SEÑAL 3 DE 3</i><span>el cliente solo la llama menos</span></li>
+</ol>
+</div>
+<p class="cel-rel" data-at="4">2min35 · la franja de arriba te dice en qué parte estás</p>
+</div>
+<div class="jl-txt">
+<p class="num">Formato 2</p>
+<h3>El largo, en partes numeradas</h3>
+<p class="bom">La historia se divide en señales y la franja de arriba indica cuál estás viendo.</p>
+<p>Una tarjeta con letras enormes anuncia "3 señales". La franja amarilla de arriba cambia con cada parte: "SEÑAL 1 DE 3", "SEÑAL 2 DE 3", "SEÑAL 3 DE 3". Entre una señal y otra se ven fragmentos del video original en lugar de imágenes generadas.</p>
+<p class="analogia">Como en el día a día: el marcador en la esquina de la tele. Empiezas a ver el partido cuando ya está en marcha y enseguida sabes en qué tiempo va.</p>
+<ul class="chips"><li>2min35</li><li>tarjetas con letras enormes</li><li><a href="https://www.youtube.com/watch?v=ajjtAqAT9ps" target="_blank" rel="noopener">ver en YouTube</a></li></ul>
+</div>
+</article>
+<article class="jeito-l">
+<div class="scan" data-cena="4" data-ms="900"><div class="ctl"><span>Doblado: dos pistas de voz y un aviso</span><button data-btn="" type="button">Pausar</button></div>
+<div class="trilhas">
+<div class="tri" data-at="1"><span class="rot">Voz original, en español</span><span class="onda baixa"><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i></span><span class="nota">de fondo, a volumen bajo</span></div>
+<div class="tri" data-at="2"><span class="rot">Doblaje en portugués</span><span class="onda alta"><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i></span><span class="nota">voz generada en la computadora</span></div>
+<div class="aviso-dub" data-at="3">doblado al portugués · YouTube, 9 de diciembre de 2026</div>
+<p class="labios" data-at="4">Se conservan el rostro y los movimientos de los labios del video original</p>
+</div>
+</div>
+<div class="jl-txt">
+<p class="num">Formato 3</p>
+<h3>El doblado, con aviso en pantalla</h3>
+<p class="bom">Ves a la persona y la oyes hablar en portugués. Un aviso en pantalla indica que es un doblaje.</p>
+<p>Una voz generada en tu computadora lee la traducción de lo que dice. El audio original se oye de fondo, a volumen bajo. El aviso "doblado al portugués" aparece junto al crédito durante todo el video. La voz del doblaje no imita la suya y los movimientos de sus labios se conservan.</p>
+<p class="analogia">Como en el día a día: una película doblada en la tele. Sabes que la voz es de otra persona, pero en pantalla sigue el mismo actor.</p>
+<ul class="chips"><li>1min17</li><li>aviso fijo de doblaje</li><li><a href="https://www.youtube.com/watch?v=zKZDv3Xsmtc" target="_blank" rel="noopener">ver en YouTube</a></li></ul>
+</div>
+</article>
+</div>
+<div class="tabela-wrap">
+<table class="tabela">
+<thead><tr><th></th><th>Corto</th><th>Largo</th><th>Doblado</th></tr></thead>
+<tbody>
+<tr><th>Duración</th><td>58 s</td><td>2min35</td><td>1min17</td></tr>
+<tr><th>Voz de la persona</th><td>voz original, con subtítulos en portugués</td><td>voz original, con subtítulos en portugués</td><td>voz generada en portugués, con la original de fondo</td></tr>
+<tr><th>Aviso en pantalla</th><td>crédito de la fuente</td><td>crédito de la fuente</td><td>crédito + "doblado al portugués"</td></tr>
+<tr><th>Cómo se organiza</th><td>titular, fragmento, comentario</td><td>3 señales, franja que cambia</td><td>titular, fragmento doblado, comentario</td></tr>
+<tr><th>Dónde se publicó</th><td>canal INEMA FTD en YouTube</td><td>canal INEMA FTD en YouTube</td><td>canal INEMA TDS en YouTube</td></tr>
+</tbody>
+</table>
+</div>
+</div></section>
+
+
+
+<section id="importantes"><div class="wrap">
+<p class="kicker">Preguntas importantes</p>
+<h2>Tres preguntas antes de hacer tu primer video de reacción</h2>
+<div class="questao">
+<h3 class="q-tit"><span>1</span>¿Por qué un testimonio atrapa más que una explicación?</h3>
+<p class="sub">Porque una persona real cuenta lo que perdió y da un detalle que nadie inventaría. En el video, Emily habla con el celular en la mano. Tuvo 585 mil reproducciones en 3 días, unas 8 veces lo habitual en su canal.</p>
+<div class="duas">
+<div class="bloco">
+<h3>Qué tiene el video original</h3>
+<ul class="lista sim">
+<li><div><strong>Quién es y qué perdió, desde el inicio.</strong><span>En los primeros segundos dice su nombre y cuenta que la IA ya la reemplazó.</span></div></li>
+<li><div><strong>Un detalle concreto.</strong><span>Acompañaba al cliente durante 8 horas y solo le pagaban las 2 que pasaba traduciendo.</span></div></li>
+<li><div><strong>Una imagen que se queda en la memoria.</strong><span>El bambú, que se dobla con el viento sin romperse.</span></div></li>
+<li><div><strong>Un giro real.</strong><span>Vuelve a empezar con su propio negocio de piezas de jade.</span></div></li>
+</ul>
+</div>
+<div class="bloco">
+<h3>Qué copia el programa</h3>
+<p class="mut">Solo copia la estructura del video original. Empieza con su frase más impactante en letras enormes.</p>
+<img alt="Primer fotograma del video corto publicado. La frase de Emily «La IA destruyó mi futuro» aparece en letras enormes sobre su rostro" class="prova-img" height="853" loading="lazy" src="../assets/prova-manchete.jpg" width="480"/>
+<p class="legenda">Fotograma 0 del video corto publicado. Imagen de Emily Hong en el video original de YouTube.</p>
+</div>
+</div>
+<p class="analogia"><b>Como en el día a día:</b> en una charla, todos prestan atención cuando alguien dice «esto me pasó a mí». Nadie se detiene a escuchar cuando alguien dice «hay estudios que muestran».</p>
+</div>
+<div class="questao">
+<h3 class="q-tit"><span>2</span>¿Puedo usar el video de otra persona?</h3>
+<p class="sub">Con cuidado. Que el video sea público en YouTube no te da permiso para usarlo. La ley brasileña de derechos de autor (Ley 9.610, art. 46) permite citar un fragmento corto si lo comentas e indicas la fuente. Aun así, queda un riesgo. El autor o el sistema de derechos de autor de YouTube todavía pueden presentar un reclamo.</p>
+<div class="duas">
+<div class="bloco">
+<h3>Qué hace siempre el programa</h3>
+<ul class="lista sim">
+<li><div><strong>Fragmentos cortos.</strong><span>Después de cada fragmento viene un comentario. En total, los comentarios duran más que los fragmentos.</span></div></li>
+<li><div><strong>Autor, fecha y enlace.</strong><span>Su nombre aparece en pantalla todo el tiempo y el enlace va en la descripción.</span></div></li>
+<li><div><strong>Quita la música original</strong><span>cuando se puede separar del resto del audio.</span></div></li>
+</ul>
+</div>
+<div class="bloco">
+<h3>Qué haces tú</h3>
+<ul class="lista">
+<li><div><strong>Si el autor te pide que retires el video, retíralo.</strong><span>Sin discutir.</span></div></li>
+<li><div><strong>Usa el video de un estudiante o cliente</strong><span>solo si tienes su autorización por escrito. Guárdala junto con el video.</span></div></li>
+</ul>
+</div>
+</div>
+<p class="analogia"><b>Como en el día a día:</b> citar una frase de un libro en una reseña y mencionar al autor es distinto de fotocopiar el libro.</p>
+</div>
+<div class="questao">
+<h3 class="q-tit"><span>3</span>¿El resultado es un video falso?</h3>
+<p class="sub">El programa tiene límites para evitarlo. Usa la imagen del video original y toma de ahí la voz de la persona. Jamás genera su rostro con IA, imita su voz ni cambia lo que dijo.</p>
+<div class="duas">
+<div class="bloco">
+<h3>Qué aparece en pantalla</h3>
+<ul class="lista sim">
+<li><div><strong>De quién es la historia.</strong><span>«EMILY HONG · video original en YouTube, 9 de diciembre de 2026».</span></div></li>
+<li><div><strong>De quién es la opinión.</strong><span>«OPINIÓN · Nei Maldaner» cuando habla el avatar. En tu video aparecerá tu nombre cuando tu IA haga el cambio del paso 6.</span></div></li>
+<li><div><strong>Si hay doblaje.</strong><span>El aviso «doblado al portugués» siempre está visible en el crédito.</span></div></li>
+</ul>
+</div>
+<div class="bloco">
+<h3>En el video doblado</h3>
+<img alt="Primer fotograma del video doblado. El texto dice «La IA me dejó sin trabajo y ahora soy emprendedora». Arriba aparece el aviso «doblado al portugués»" class="prova-img" height="853" loading="lazy" src="../assets/prova-dublado.jpg" width="480"/>
+<p class="legenda">El aviso «doblado al portugués» aparece arriba. Imagen de Emily Hong en el video original de YouTube.</p>
+</div>
+</div>
+<p class="analogia"><b>Como en el día a día:</b> en una entrevista de TV, el intérprete está al lado de la persona entrevistada. Traduce fielmente lo que dice y todos saben quién es quién.</p>
+</div>
+</div></section>
+
+<section id="precisa"><div class="wrap">
+<p class="kicker">Antes de instalar</p>
+<h2>Qué necesitas y qué no promete el kit</h2>
+<p class="sub"><strong>¿Solo quieres entender el formato?</strong> Mira los videos en los enlaces de cada uno de los <a href="#jeitos">3 formatos</a> y lee las <a href="#importantes">preguntas importantes</a>. No necesitas instalar nada.</p>
+<div class="duas">
+<div class="bloco">
+<h3>Necesitas</h3>
+<ul class="lista sim">
+<li><div><strong>Una computadora con tarjeta gráfica que se mantenga encendida durante el proceso.</strong><span>La transcripción y el doblaje se hacen en tu computadora, sin enviar el video a otro lugar. Se probó el 14 de diciembre de 2026 en una computadora con Linux (un sistema como Windows) y una tarjeta gráfica NVIDIA.</span></div></li>
+<li><div><strong>Claude Code o Codex.</strong><span>Son herramientas de IA que pueden modificar archivos y ejecutar programas en tu computadora. Siempre te piden permiso. Funcionan con tu suscripción.</span></div></li>
+<li><div><strong>Un avatar tuyo en HeyGen.</strong><span>HeyGen es de pago. Puedes consultar el precio en su sitio web. El kit usa el estudio de HeyGen con tu suscripción.</span></div></li>
+<li><div><strong>Un testimonio público con enlace.</strong><span>Una persona real cuenta su propia historia.</span></div></li>
+</ul>
+</div>
+<div class="bloco">
+<h3>El kit no promete</h3>
+<ul class="lista">
+<li><div><strong>Que el video se vuelva viral.</strong><span>El kit sigue la estructura de un testimonio que se volvió viral. El resultado de tu video depende de la historia y de tu canal.</span></div></li>
+<li><div><strong>Permiso para usar contenido protegido por derechos de autor.</strong><span>Comentar el material y citar la fuente reduce el riesgo, pero no lo elimina (pregunta 2).</span></div></li>
+<li><div><strong>Que funcione sin ajustes.</strong><span>El programa se creó para la forma de trabajar de Nei. Su código todavía incluye los datos del primer caso: el crédito a Emily, el nombre de Nei, su avatar, su bot de Telegram y sus canales. Tu IA adapta esos datos a tu caso antes de crear el primer video.</span></div></li>
+<li><div><strong>Una duración exacta.</strong><span>La meta es que dure cerca de 1 minuto. El kit también acepta videos más largos.</span></div></li>
+</ul>
+</div>
+</div>
+</div></section>
+
+<section id="comecar"><div class="wrap"><div class="col">
+<p class="kicker">En la práctica</p>
+<h2>Para empezar, pega esta instrucción en tu IA</h2>
+<ol class="tres">
+<li><p>Abre Claude Code o Codex en una carpeta tuya.</p></li>
+<li><p>Pega la instrucción. La IA lee el kit y te explica en palabras sencillas cómo funciona, qué reglas sigue y qué debes reemplazar por tus propios recursos.</p></li>
+<li><p>Di que sí. Luego pega el enlace a un testimonio y lee el guion que propone la IA, con el segundo exacto de cada fragmento, antes de que se genere cualquier video.</p></li>
+</ol>
+<div class="pedido">
+<div class="pedido-barra">
+<p>El texto es para la IA. Solo tienes que copiarlo.</p>
+<button class="btn" id="copiar" type="button">
+<svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M20 6 9 17l-5-5"/></svg><span id="copiarTxt">Copiar la instrucción</span></button>
+</div>
+<pre id="pedidoTxt">Lee el repositorio https://github.com/inematds/depoviral (el README, el PLAYBOOK.md, el PLANO.md y la carpeta motor). Explícame en palabras sencillas cómo el motor convierte un testimonio real ya publicado en un video vertical de reacción. Explícame también qué reglas sigue: el testimonio debe ser de una persona real, cada fragmento debe citarse palabra por palabra e indicar el segundo exacto en el video original, el crédito de la fuente debe aparecer en pantalla, la IA no puede generar el rostro ni la voz de la persona y, si hay doblaje, debe indicarse. No instales ni cambies nada hasta que te diga que sí. Cuando te dé permiso, revisa qué le falta a mi computadora para descargar, transcribir y editar el video. Dime dónde usa el motor los recursos del autor que debo reemplazar por los míos (los créditos «EMILY HONG» y «OPINIÃO · Nei Maldaner» tal como aparecen en el código, el avatar, el bot y los canales). Espera a que te dé permiso para reemplazarlos. Luego, cuando pegue el enlace a un testimonio, escribe el guion con los fragmentos citados palabra por palabra y el segundo exacto de cada uno. Muéstrame el guion antes de generar cualquier video.</pre>
+</div>
+<span aria-live="polite" class="vh" id="aviso" role="status"></span>
+<div class="cartoes3">
+<div class="bloco"><h3>¿Solo quieres ver cómo funciona, sin instalar nada?</h3><p class="mut">Mira los 3 videos publicados en los enlaces de los <a href="#jeitos">3 formatos</a> y lee las preguntas más importantes.</p></div>
+<div class="bloco"><h3>¿Dónde lo descargas?</h3><p class="mut">El motor se ejecuta en tu computadora directamente desde el código, sin instalador. El repositorio (la carpeta pública con todo el código del kit) está en <a href="https://github.com/inematds/depoviral" target="_blank" rel="noopener">github.com/inematds/depoviral</a>.</p></div>
+<div class="bloco"><h3>¿Tienes perfil técnico?</h3><p class="mut">En el <a href="https://github.com/inematds/depoviral/blob/main/README.es.md" target="_blank" rel="noopener">README</a>, el manual técnico del kit, encontrarás los comandos y los archivos. Si quieres armarlo desde cero, sigue los pasos del <a href="https://github.com/inematds/depoviral/blob/main/PLAYBOOK.md" target="_blank" rel="noopener">manual de implementación</a>.</p></div>
+</div>
+</div></div></section>
+
+<section id="video" data-gv-secao hidden><div class="wrap">
+<p class="kicker">Videos</p>
+<h2>Mira el proyecto en video</h2>
+</div><div class="wrap">
+
+<!-- VIDEOS:INICIO (gerado por guia-videos; não editar à mão) -->
+
+
+<!-- VIDEOS:FIM --></div></section>
+
+
+
+<section id="prova"><div class="wrap">
+<p class="kicker">Medido</p>
+<h2>Qué videos produjo el motor y de dónde salió la idea</h2>
+<div class="numeros">
+<div class="numero"><b>585 mil</b><span>vistas del testimonio original de Emily Hong en 3 días, al 12 de diciembre de 2026. Son unas 8 veces la mediana de su canal, que ronda las 72 mil vistas.</span></div>
+<div class="numero"><b>3</b><span>videos hechos con el motor se publicaron en YouTube el 14 de diciembre de 2026: dos en el canal INEMA FTD y uno doblado en INEMA TDS.</span></div>
+<div class="numero"><b>58 s</b><span>dura el video corto, cerca de la meta de 1 minuto. El largo dura 2 min 35 s y el doblado, 1 min 17 s.</span></div>
+</div>
+<div class="quadros">
+<figure><img alt="Fotograma del video corto con el titular «La IA destruyó mi futuro»" height="853" loading="lazy" src="../assets/prova-manchete.jpg" width="480"/><figcaption>Titular en el fotograma 0</figcaption></figure>
+<figure><img alt="Fotograma del video corto con la pantalla dividida: Emily arriba, el avatar abajo y una franja amarilla en la parte superior" height="853" loading="lazy" src="../assets/prova-react.jpg" width="480"/><figcaption>Pantalla dividida y franja fija</figcaption></figure>
+<figure><img alt="Fotograma del video largo con una franja amarilla que dice «Señal 2 de 3»" height="853" loading="lazy" src="../assets/prova-sinal.jpg" width="480"/><figcaption>«SEÑAL 2 DE 3» en el video largo</figcaption></figure>
+<figure><img alt="Fotograma del video doblado con el texto «La IA la dejó sin trabajo y ahora es emprendedora»" height="853" loading="lazy" src="../assets/prova-dublado.jpg" width="480"/><figcaption>Aviso de doblaje</figcaption></figure>
+</div>
+<p class="sub" style="font-size:.93rem">Fuentes: <a href="https://www.youtube.com/watch?v=l6BXssmS9p0" target="_blank" rel="noopener">"La IA destruyó mi futuro en China, y la de muchos jóvenes", Emily Hong, YouTube, 9 de diciembre de 2026</a> (en español). Videos hechos con el motor: <a href="https://www.youtube.com/watch?v=E8Fvu1GKbuU" target="_blank" rel="noopener">corto</a>, <a href="https://www.youtube.com/watch?v=ajjtAqAT9ps" target="_blank" rel="noopener">largo</a> y <a href="https://www.youtube.com/watch?v=zKZDv3Xsmtc" target="_blank" rel="noopener">doblado</a>. Imágenes de los fotogramas: video original de Emily Hong.</p>
+</div></section>
+
+
+
+<section id="perguntas"><div class="wrap"><div class="col">
+<p class="kicker">Preguntas</p>
+<h2>Preguntas antes de empezar</h2>
+<div class="faq">
+<details><summary>¿Tengo que grabar algo?</summary><p>No para cada video. Creas tu avatar en HeyGen una sola vez y luego el avatar lee el comentario. La persona que da el testimonio aparece en su video original.</p></details>
+<details><summary>¿Tengo que saber programar?</summary><p>No. Pegas la instrucción en tu IA y respondes sí o no. Los comandos están en el README y la IA se encarga de ejecutarlos.</p></details>
+<details><summary>¿Tiene algún costo?</summary><p>El kit es gratis y abierto. La transcripción y el doblaje se hacen en tu computadora. Para el avatar usas tu suscripción de pago a HeyGen y, para la IA, tu suscripción a Claude o Codex.</p></details>
+<details><summary>¿El testimonio puede estar en otro idioma?</summary><p>Sí. El de Emily está en español. Puedes dejar su voz original con subtítulos en portugués o usar el doblaje al portugués con un aviso en pantalla.</p></details>
+<details><summary>¿Sirve para TikTok o Instagram?</summary><p>El testimonio de ejemplo salió de YouTube. Con ese video se probó el programa. También puedes publicar el video final en TikTok e Instagram cuando conectes tu canal a esas plataformas.</p></details>
+<details><summary>¿Y si la persona que dio el testimonio se queja?</summary><p>Retira el video. Comentar el testimonio y citar la fuente reduce el riesgo, pero no te da derecho a mantener el video publicado contra la voluntad de su autor.</p></details>
+</div>
+</div></div></section>
+
+<section class="fecho"><div class="wrap">
+<h2>¿Qué historia real comentarías primero?</h2>
+<p>El kit depoviral es gratis en inema.club, directo en internet.</p>
+<div class="cta"><a class="btn" href="#comecar">Copiar la instrucción</a></div>
+<p class="tresv"><a href="https://github.com/inematds/depoviral/blob/main/PLAYBOOK.md" target="_blank" rel="noopener">Construir desde cero (guía paso a paso)</a><a href="https://github.com/inematds/depoviral/blob/main/README.es.md" target="_blank" rel="noopener">Instalación técnica (README)</a><a href="https://github.com/inematds/depoviral" target="_blank" rel="noopener">El kit en GitHub</a></p>
+</div></section>
+
+</main>
+
+<footer><div class="wrap">
+  <nav aria-label="Pie de página">
+    <span>depoviral · kit de INEMA</span>
+    <a class="inema" href="https://inema.club" target="_blank" rel="noopener">INEMA.CLUB</a>
+    <a href="https://github.com/inematds/depoviral" target="_blank" rel="noopener">GitHub</a>
+  </nav>
+  <button class="tema" id="tema" type="button">Tema claro</button>
+</div></footer>
+<script>
+var T={"temaClaro": "Tema claro", "temaEscuro": "Tema oscuro", "copiado": "Copiado", "avisoCopiado": "Instrucción copiada.", "selecione": "Selecciona el texto y copia", "pausar": "Pausar", "repetir": "Repetir"};
+(function(){
+  var K='depoviral-theme', b=document.body, t=document.getElementById('tema');
+  function rot(){ t.textContent = b.classList.contains('light') ? T.temaEscuro : T.temaClaro; }
+  try{ if(localStorage.getItem(K)==='light') b.classList.add('light'); }catch(e){}
+  rot();
+  t.addEventListener('click',function(){
+    var l=b.classList.toggle('light'); rot();
+    try{ localStorage.setItem(K, l?'light':'dark'); }catch(e){}
+  });
+
+  var bt=document.getElementById('copiar'), lb=document.getElementById('copiarTxt'),
+      tx=document.getElementById('pedidoTxt'), av=document.getElementById('aviso'), orig=lb.textContent, timer;
+  function ok(){ lb.textContent=T.copiado; av.textContent=T.avisoCopiado; clearTimeout(timer);
+    timer=setTimeout(function(){ lb.textContent=orig; av.textContent=''; },2500); }
+  function falhou(){ lb.textContent=T.selecione; var r=document.createRange(); r.selectNodeContents(tx);
+    var s=window.getSelection(); s.removeAllRanges(); s.addRange(r); }
+  function direto(){
+    var a=document.createElement('textarea'); a.value=tx.textContent; a.setAttribute('readonly','');
+    a.style.position='fixed'; a.style.opacity='0'; document.body.appendChild(a); a.select();
+    var feito=false; try{ feito=document.execCommand('copy'); }catch(e){}
+    document.body.removeChild(a); return feito;
+  }
+  bt.addEventListener('click',function(){
+    if(direto()){ ok(); return; }
+    var resolvido=false;
+    function fim(f){ return function(){ if(!resolvido){ resolvido=true; f(); } }; }
+    if(navigator.clipboard && navigator.clipboard.writeText){
+      try{ navigator.clipboard.writeText(tx.textContent).then(fim(ok), fim(falhou)); }catch(e){ fim(falhou)(); }
+      setTimeout(fim(falhou),1500);
+    }else{ falhou(); }
+  });
+})();
+
+/* Um loop rAF só, parado fora da tela; movimento reduzido = estado final parado. */
+(function(){
+  var reduz=window.matchMedia&&matchMedia('(prefers-reduced-motion: reduce)').matches, FIM=3500;
+  var cenas=[].slice.call(document.querySelectorAll('[data-cena]')).map(function(el){
+    var n=+el.getAttribute('data-cena'),passo=+(el.getAttribute('data-ms')||700),btn=el.querySelector('[data-btn]');
+    var s={el:el,passo:passo,total:n*passo+FIM,t:0,vis:false,play:!reduz,btn:btn,its:[].slice.call(el.querySelectorAll('[data-at]'))};
+    btn.onclick=function(){if(s.t>=s.total-1){s.t=0;s.play=true}else s.play=!s.play;btn.textContent=s.play?T.pausar:T.repetir;kick()};
+    if(reduz){s.t=s.total-1;btn.textContent=T.repetir}
+    desenha(s);return s});
+  function desenha(s){var k=Math.floor(s.t/s.passo);s.its.forEach(function(e){var a=+e.getAttribute('data-at');e.classList.toggle('on',k>=a);e.classList.toggle('cur',k===a)})}
+  var io='IntersectionObserver' in window?new IntersectionObserver(function(es){es.forEach(function(e){cenas.forEach(function(s){if(s.el===e.target)s.vis=e.isIntersecting})});kick()},{threshold:.2}):null;
+  cenas.forEach(function(s){if(io)io.observe(s.el);else s.vis=true});
+  var rodando=false,ult=0;
+  function kick(){if(!rodando&&cenas.some(function(s){return s.vis&&s.play})){rodando=true;ult=performance.now();requestAnimationFrame(loop)}}
+  function loop(now){var dt=Math.min(64,now-ult),algum=false;ult=now;cenas.forEach(function(s){if(!s.vis||!s.play)return;algum=true;s.t+=dt;if(s.t>=s.total){if(reduz){s.t=s.total-1;s.play=false;s.btn.textContent=T.repetir}else s.t=0}desenha(s)});if(algum)requestAnimationFrame(loop);else rodando=false}
+  kick();
+})();
+</script>
+</body>
+</html>

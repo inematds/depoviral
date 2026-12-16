@@ -1,0 +1,19 @@
+"""Terceiro vídeo da Emily. clip com 'dub' = fala dela dublada em português por cima do original baixinho."""
+FIM = '<div class=p>SE VOCÊ FOSSE ABRIR UM NEGÓCIO <span class=y>AMANHÃ</span>, QUAL SERIA?</div><div class=i>inema.club</div><div class=g>curso grátis, direto na internet</div><div class=c>Trechos: “La IA destruyó mi futuro en China…”<br>Emily Hong, YouTube, 09/12/2026 · dublado em português</div>'
+N = lambda t, *vis, op=None: dict(tipo="nei", fala=t, op=op, vis=[dict(de=a, img=b, txt=list(c)) for a, b, *c in vis])
+D = lambda ini, fim, foco, dub, **k: dict(tipo="clip", ini=ini, fim=fim, foco=foco, dub=dub, leg=[], **k)
+VIDEOS = {"empreendedora": dict(fim=FIM, cauda=3.5, manchete=["DEMITIDA", "PELA IA", "MAS AGORA", "EMPREENDEDORA"],
+ faixas=[(0, "", "DEMITIDA PELA IA"), (2, "", "AGORA EMPREENDEDORA"), (6, "E você pode", "E VOCÊ?")], blocos=[
+  D(8.45, 14.85, .5, "E agora a inteligência artificial me substituiu. Me deixou sem trabalho e sem renda.", frases=["E agora a inteligência artificial", "me substituiu.", "Me deixou sem trabalho", "e sem renda."], imagens=[(8.45, 18.75, 19.45, .6), (10.5, 26.0, 28.7, .57, 13.72), (13.72, 13.72, 15.05, .56)]),
+  N("Não foi um chefe que demitiu a Emily. Foi a inteligência artificial: os clientes passaram a traduzir com ela. A Emily era tradutora na China, com empresa própria, e o trabalho foi encolhendo, pagando menos, até não dar mais. Só que a história não acaba aí. Ela resolveu empreender de novo. Olha:",
+    ("", "card", "NÃO FOI", "UM CHEFE"), ("Foi a inteligência", "@286.5,292.5,.27,1.6,405", "O CLIENTE", "FOI PRA IA"), ("A Emily era", "real_interprete", "TRADUTORA"), ("com empresa", "real_evento"), ("e o trabalho", "@232.5,239,.45", "O TRABALHO", "ENCOLHEU"), ("Só que a", "@378,384.5,.42")),
+  D(336.1, 343.72, .56, "Então eu tomei uma decisão. Fazer uma coisa que eu queria há muito tempo, mas que me dava medo: começar de novo.", frases=["Então eu tomei uma decisão.", "Fazer uma coisa que eu queria", "há muito tempo,", "mas que me dava medo:", "começar de novo."]),
+  N("A família dela já trabalhava com jade. Ela foi para Yunnan, região chinesa famosa por isso, e está criando o próprio projeto, de peças personalizadas. E repara no que ela percebeu:",
+    ("", "@595,600.8,.5", "A FAMÍLIA", "JÁ CONHECIA"), ("Ela foi para", "@526,532.5,.75", "FOI ATRÁS"), ("e está criando", "@582.3,586.3,.6", "PROJETO", "PRÓPRIO"), ("de peças", "real_jade"), ("E repara", "@546.8,549.8,.56,1.3,250")),
+  D(528.75, 534.74, .6, "Quanto mais tecnologia a gente tem, mais a gente valoriza o que nos faz humanos.", frases=["Quanto mais tecnologia", "a gente tem,", "mais a gente valoriza", "o que nos faz humanos."]),
+  D(577.0, 582.4, .6, "E eu não acho que a inteligência artificial tenha que ser, necessariamente, uma coisa ruim.", imagens=[(577.0, 315.05, 317.35, .6, 580.2), (580.2, 582.3, 586.3, .6)], frases=["E eu não acho que a", "inteligência artificial", "tenha que ser, necessariamente,", "uma coisa ruim."]),
+  N("A ferramenta que tirou o trabalho dela também pode ajudar o negócio novo. E você pode fazer parecido. Pega uma coisa que já sabe fazer, acha uma pessoa que precisa disso, e pede ajuda à inteligência artificial para montar a oferta e o preço. Começa pequeno, sem largar tudo.",
+    ("", "card", "A MESMA IA", "PODE", "AJUDAR"), ("E você pode", "@550,553,.6,1.3,250", "E VOCÊ", "TAMBÉM"), ("Pega uma coisa", "card", "1", "O QUE VOCÊ", "JÁ SABE"), ("acha uma pessoa", "card", "2", "QUEM", "PRECISA"), ("e pede ajuda", "card", "3", "OFERTA", "E PREÇO"), ("Começa pequeno", "card", "COMECE", "PEQUENO"), op="A ferramenta que"),
+  N("Tem curso grátis no inema ponto club, direto na internet. E me conta: se você fosse abrir um negócio amanhã, qual seria?",
+    ("", "card", "CURSO", "GRÁTIS", "INEMA.CLUB"), ("E me conta", "card", "E O SEU", "NEGÓCIO?"), op="Tem curso"),
+ ])}

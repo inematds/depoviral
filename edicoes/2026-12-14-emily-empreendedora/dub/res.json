@@ -1,0 +1,33 @@
+{
+  "sr": 24000,
+  "segments": [
+    {
+      "idx": 1,
+      "file": "seg_0001.wav",
+      "target": 15,
+      "actual": 6.64,
+      "ratio": 0.44266666666666665
+    },
+    {
+      "idx": 2,
+      "file": "seg_0002.wav",
+      "target": 15,
+      "actual": 7.76,
+      "ratio": 0.5173333333333333
+    },
+    {
+      "idx": 3,
+      "file": "seg_0003.wav",
+      "target": 15,
+      "actual": 5.08,
+      "ratio": 0.33866666666666667
+    },
+    {
+      "idx": 4,
+      "file": "seg_0004.wav",
+      "target": 15,
+      "actual": 5.8,
+      "ratio": 0.38666666666666666
+    }
+  ]
+}
