@@ -2,13 +2,13 @@
  "versao": 1,
  "videos": [
   {
-   "id": "E8Fvu1GKbuU",
+   "id": "zKZDv3Xsmtc",
    "tipo": "exemplo",
    "formato": "9:16",
    "idioma": "pt",
    "titulo": "",
    "data": "2026-12-14",
-   "canal": "lives3",
+   "canal": "lives1",
    "fonte": "manual"
   },
   {
@@ -22,13 +22,13 @@
    "fonte": "manual"
   },
   {
-   "id": "zKZDv3Xsmtc",
+   "id": "E8Fvu1GKbuU",
    "tipo": "exemplo",
    "formato": "9:16",
    "idioma": "pt",
    "titulo": "",
    "data": "2026-12-14",
-   "canal": "lives1",
+   "canal": "lives3",
    "fonte": "manual"
   }
  ]
