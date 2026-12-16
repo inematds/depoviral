@@ -6,7 +6,7 @@
 
 ## What it is
 
-depoviral turns a real person’s story shared online into a vertical reaction video that runs from 1 to 3 minutes. The person appears on screen, either speaking in their original voice with Portuguese subtitles or dubbed in Portuguese with an on-screen notice. Nei’s avatar comments on the story, and the video opens with a huge headline taken from the person’s strongest line or title. It’s for anyone who wants to make engaging videos based on real stories without filming themselves. Every quote comes with a link and a timestamp so viewers can find it in the original.
+depoviral turns a real person’s story shared online into a vertical reaction video that runs from 1 to 3 minutes. The person appears on screen, either speaking in their original voice with Portuguese subtitles or dubbed in Portuguese with an on-screen notice. Nei’s avatar comments on the story, and the video opens with a huge headline taken from the person’s strongest line or title. It’s for anyone who wants to make engaging videos based on real stories without filming themselves. The testimonial is never made up: every quote comes with a link and a timestamp so viewers can find it in the original.
 
 ## 📖 User guide
 
@@ -18,7 +18,7 @@ Full guide (landing page and step-by-step instructions): **https://inematds.gith
 |---|---|---|
 | "AI destroyed my future" (short, 58 s) | INEMA FTD (lives3) | https://www.youtube.com/watch?v=E8Fvu1GKbuU |
 | "AI destroyed my future": 3 signs (2 min 35 s) | INEMA FTD (lives3) | https://www.youtube.com/watch?v=ajjtAqAT9ps |
-| Laid off because of AI, now an entrepreneur (1 min 17 s, dubbed) | INEMA TDS (lives1) | https://www.youtube.com/watch?v=zKZDv3Xsmtc |
+| Fired by AI, but now an entrepreneur (1 min 17 s, dubbed) | INEMA TDS (lives1) | https://www.youtube.com/watch?v=zKZDv3Xsmtc |
 
 Original story by Emily Hong, ["La IA destruyó mi futuro en China, y la de muchos jóvenes"](https://www.youtube.com/watch?v=l6BXssmS9p0) (585,000 views in 3 days, about 8 times the channel’s median view count).
 
