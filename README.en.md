@@ -6,7 +6,7 @@
 
 ## What it is
 
-depoviral turns a real person’s story shared online into a vertical reaction video that runs from 1 to 3 minutes. The person appears on screen, either speaking in their original voice with Portuguese subtitles or dubbed in Portuguese with an on-screen notice. Nei’s avatar comments on the story, and the video opens with a huge headline drawn from the person’s most powerful quote. It’s for anyone who wants to make engaging videos based on real stories without filming themselves. Every quote comes with a link and a timestamp so viewers can find it in the original.
+depoviral turns a real person’s story shared online into a vertical reaction video that runs from 1 to 3 minutes. The person appears on screen, either speaking in their original voice with Portuguese subtitles or dubbed in Portuguese with an on-screen notice. Nei’s avatar comments on the story, and the video opens with a huge headline taken from the person’s strongest line or title. It’s for anyone who wants to make engaging videos based on real stories without filming themselves. Every quote comes with a link and a timestamp so viewers can find it in the original.
 
 ## 📖 User guide
 
@@ -28,7 +28,7 @@ Original story by Emily Hong, ["La IA destruyó mi futuro en China, y la de much
 
 ## The format (what worked)
 
-- **Giant headline on frame 0** featuring the person’s most powerful quote in quotation marks ("AI DESTROYED MY FUTURE"). Each line spans the width of the screen, and the last line sits on a yellow banner.
+- **Giant headline on frame 0** with the person’s own strong line or title in quotation marks ("AI DESTROYED MY FUTURE"). Each line spans the width of the screen, and the last line sits on a yellow banner.
 - **An opening that follows the original** shows the person’s face as they describe the loss in the first sentence.
 - **A fixed banner at the top** appears after the headline and changes with each segment ("SIGN 1 OF 3", "HER FRESH START", "WHAT YOU CAN DO").
 - **Real footage of the person** plays while Nei comments, and cards with oversized text show the steps. Only real footage is used to show the person.

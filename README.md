@@ -6,7 +6,7 @@
 
 ## O que é
 
-O depoviral transforma o depoimento real de uma pessoa, publicado na internet, num vídeo vertical de react de 1 a 3 minutos. A própria pessoa aparece falando, com a voz original e legenda em português, ou dublada em português com aviso na tela. O avatar do Nei comenta a história, e o vídeo abre com uma manchete enorme, tirada da frase mais forte dela. Serve para quem quer fazer vídeos que prendem a partir de histórias reais, sem gravar a si mesmo. O depoimento nunca é inventado: cada fala tem o link e o segundo do original.
+O depoviral transforma o depoimento real de uma pessoa, publicado na internet, num vídeo vertical de react de 1 a 3 minutos. A própria pessoa aparece falando, com a voz original e legenda em português, ou dublada em português com aviso na tela. O avatar do Nei comenta a história, e o vídeo abre com uma manchete enorme, tirada da frase ou do título mais forte dela. Serve para quem quer fazer vídeos que prendem a partir de histórias reais, sem gravar a si mesmo. O depoimento nunca é inventado: cada fala tem o link e o segundo do original.
 
 ## 📖 Guia de uso
 
@@ -28,7 +28,7 @@ Depoimento de origem: Emily Hong, ["La IA destruyó mi futuro en China, y la de 
 
 ## O formato (o que deu certo)
 
-- **Manchete gigante no quadro 0**, com a frase forte da pessoa, entre aspas ("A IA DESTRUIU MEU FUTURO"). Cada linha ocupa a largura da tela e a última vem numa faixa amarela.
+- **Manchete gigante no quadro 0**, com a frase ou o título forte da própria pessoa, entre aspas ("A IA DESTRUIU MEU FUTURO"). Cada linha ocupa a largura da tela e a última vem numa faixa amarela.
 - **Abertura como a do original**: perda na primeira frase, com o rosto da pessoa.
 - **Faixa fixa no topo** depois da manchete, que muda por parte ("SINAL 1 DE 3", "O RECOMEÇO DELA", "O QUE VOCÊ PODE FAZER").
 - **Imagem real da pessoa** enquanto o Nei comenta, e cartões de letra gigante para os passos. Imagem gerada por IA não entra no lugar da pessoa.

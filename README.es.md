@@ -6,7 +6,7 @@
 
 ## Qué es
 
-depoviral transforma el testimonio real de una persona, publicado en internet, en un video vertical de reacción de 1 a 3 minutos. La propia persona aparece hablando, con su voz original y subtítulos en portugués, o con doblaje al portugués y un aviso en pantalla. El avatar de Nei comenta la historia y el video abre con un titular enorme sacado de la frase más impactante de la persona. Sirve para quienes quieren hacer videos que capten la atención a partir de historias reales, sin grabarse. El testimonio nunca se inventa. Cada intervención incluye el enlace al original y el segundo exacto en el que aparece.
+depoviral transforma el testimonio real de una persona, publicado en internet, en un video vertical de reacción de 1 a 3 minutos. La propia persona aparece hablando, con su voz original y subtítulos en portugués, o con doblaje al portugués y un aviso en pantalla. El avatar de Nei comenta la historia y el video abre con un titular enorme tomado de la frase o el título más fuerte de la persona. Sirve para quienes quieren hacer videos que capten la atención a partir de historias reales, sin grabarse. El testimonio nunca se inventa. Cada intervención incluye el enlace al original y el segundo exacto en el que aparece.
 
 ## 📖 Guía de uso
 
@@ -28,7 +28,7 @@ El testimonio original es de Emily Hong, ["La IA destruyó mi futuro en China, y
 
 ## El formato (lo que funcionó)
 
-- **Titular gigante en el fotograma 0** con la frase más impactante de la persona entre comillas ("LA IA DESTRUYÓ MI FUTURO"). Cada línea ocupa todo el ancho de la pantalla y la última va en una franja amarilla.
+- **Titular gigante en el fotograma 0** con la frase o el título fuerte de la propia persona, entre comillas ("LA IA DESTRUYÓ MI FUTURO"). Cada línea ocupa todo el ancho de la pantalla y la última va en una franja amarilla.
 - **Apertura como la del original**, con la pérdida en la primera frase y el rostro de la persona en pantalla.
 - **Franja fija en la parte superior** después del titular, con un texto distinto en cada parte ("SEÑAL 1 DE 3", "SU NUEVO COMIENZO", "LO QUE PUEDES HACER").
 - **Imagen real de la persona** mientras Nei comenta, y tarjetas con letras gigantes para los pasos. Las imágenes generadas por IA nunca sustituyen a la persona.
