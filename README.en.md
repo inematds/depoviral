@@ -81,7 +81,7 @@ The reference video (`ref/`) and generated media stay outside Git.
 
 **Quick test:** `python3 motor/montar.py edicoes/2026-12-13-emily curto --quadros 0.05,5,30` generates three frames in `edicoes/2026-12-13-emily/quadros/` (requires `ref/video.mp4` and `avatar/curto.mp4`).
 
-Build from scratch: [PLAYBOOK.md](PLAYBOOK.md).
+Build from scratch: [PLAYBOOK.md](PLAYBOOK.md) (in Portuguese).
 
 ## License
 

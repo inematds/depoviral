@@ -37,7 +37,7 @@ El testimonio original es de Emily Hong, ["La IA destruyó mi futuro en China, y
 ## Reglas
 
 - Testimonio real con enlace, fecha y fragmento textual (en el `BRIEF.md` de cada edición). Las afirmaciones se atribuyen a la persona que las hizo.
-- Nunca se genera el rostro de la persona con IA, se clona su voz ni se modifica el movimiento de sus labios. El doblaje superpone una voz genérica al audio original a bajo volumen y se indica en pantalla y en la descripción.
+- Nunca se genera el rostro de la persona con IA, ni se clona su voz, ni se modifica el movimiento de sus labios. El doblaje superpone una voz genérica al audio original a bajo volumen y se indica en pantalla y en la descripción.
 - El guion y el video pasan por una revisión independiente antes de publicarse.
 - La duración objetivo es de alrededor de 1 minuto (o hasta 3 en el formato largo). La duración por sí sola no es motivo de rechazo.
 
@@ -66,8 +66,6 @@ El testimonio original es de Emily Hong, ["La IA destruyó mi futuro en China, y
 
 **Requisitos (Linux):** Python 3.10+, Node 20+ con Playwright (Chromium), ffmpeg, [inemavox](https://github.com/inematds/inemavox) en `~/projetos/inemavox` (Whisper local y Chatterbox), un archivo de voz para el doblaje (variable `VOZ`; la ruta predeterminada apunta a la computadora del autor), una cuenta de HeyGen con la sesión del estudio iniciada (perfil del navegador) y `yt-pubx` para publicar. La fuente Montserrat Black está en `~/.local/share/fonts/`.
 
-Python 3.10+, Node 20+ con Playwright (Chromium), ffmpeg, [inemavox](https://github.com/inematds) (Whisper local y Chatterbox), una cuenta de HeyGen con sesión iniciada en el estudio (perfil del navegador) y `yt-pubx` para publicar. La fuente Montserrat Black se encuentra en `~/.local/share/fonts/`.
-
 | Archivo | Qué hace |
 |---|---|
 | `motor/montar.py` | Lee `roteiro.py`, sincroniza la voz del avatar con el guion, recorta fragmentos y escenas del original, monta `cena.js`, renderiza y mezcla el sonido (−14 LUFS) |
@@ -83,7 +81,7 @@ El video de referencia (`ref/`) y los archivos multimedia generados quedan fuera
 
 **Prueba rápida.** `python3 motor/montar.py edicoes/2026-12-13-emily curto --quadros 0.05,5,30` genera tres fotogramas en `edicoes/2026-12-13-emily/quadros/` (requiere `ref/video.mp4` y `avatar/curto.mp4`).
 
-Para construirlo desde cero, consulta [PLAYBOOK.md](PLAYBOOK.md).
+Para construirlo desde cero, consulta [PLAYBOOK.md](PLAYBOOK.md) (en portugués).
 
 ## Licencia
 
