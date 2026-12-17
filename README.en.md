@@ -22,6 +22,10 @@ Full guide (landing page and step-by-step instructions): **https://inematds.gith
 
 <!-- casos:inicio -->
 
+| Caso do dia | Canal | Link |
+|---|---|---|
+| “Perdi meu emprego para IA”: os sinais que o editor de vídeo viu antes da demissão | INEMA FTD (lives3) | https://www.youtube.com/watch?v=oaKvHSmZvRg |
+| Ele foi substituído pela IA, mas já tinha um plano B pronto | INEMA TDS (lives1) | https://www.youtube.com/watch?v=4tjGLd_SjkE |
 <!-- casos:fim -->
 
 Original story by Emily Hong, ["La IA destruyó mi futuro en China, y la de muchos jóvenes"](https://www.youtube.com/watch?v=l6BXssmS9p0) (585,000 views in 3 days, about 8 times the channel’s median view count).

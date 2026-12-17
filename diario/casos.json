@@ -7,7 +7,7 @@
   "nota": "três vídeos feitos à mão em 13 e 14/12/2026"
  },
  "IEHWYo2yxlM": {
-  "estado": "agendado",
+  "estado": "publicado",
   "ordem": 1,
   "canal": "Caleno",
   "titulo": "Sou Editor de Vídeo e perdi meu emprego para IA",
@@ -22,6 +22,14 @@
   "itens": {
    "lives3": 4895,
    "lives1": 4896
+  },
+  "urls": {
+   "lives3": "https://www.youtube.com/watch?v=oaKvHSmZvRg",
+   "lives1": "https://www.youtube.com/watch?v=4tjGLd_SjkE"
+  },
+  "titulos": {
+   "lives3": "“Perdi meu emprego para IA”: os sinais que o editor de vídeo viu antes da demissão",
+   "lives1": "Ele foi substituído pela IA, mas já tinha um plano B pronto"
   }
  },
  "OovTIngZtCY": {
