@@ -7,7 +7,7 @@
   "nota": "três vídeos feitos à mão em 13 e 14/12/2026"
  },
  "IEHWYo2yxlM": {
-  "estado": "produzindo",
+  "estado": "agendado",
   "ordem": 1,
   "canal": "Caleno",
   "titulo": "Sou Editor de Vídeo e perdi meu emprego para IA",
@@ -17,7 +17,12 @@
   "tentativas": 1,
   "comecou": "2026-12-17 04:01",
   "edicao": "2026-12-17-caleno",
-  "motivo": "claude sem cota (até 17/12 04:00)"
+  "motivo": "",
+  "quando": "2026-12-17 12:00",
+  "itens": {
+   "lives3": 4895,
+   "lives1": 4896
+  }
  },
  "OovTIngZtCY": {
   "estado": "fila",
