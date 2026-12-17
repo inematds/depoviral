@@ -307,6 +307,8 @@ def avatar(e, n):
         r = subprocess.run(["node", str(HEYGEN / "heygen-studio.mjs"), "--titulo", f"DEPOVIRAL-{e.name}-{n}", "--fala-arquivo", str(a / f"{n}.txt"), "--perfil", str(Path.home() / ".cache/inemaccbot/perfil-heygen"), "--template", "TEMPLATE-AVATAR16"],
                            cwd=HEYGEN.parent, capture_output=True, text=True, timeout=12000, env=dict(os.environ, DISPLAY=os.environ.get("DISPLAY") or ":99"))
         lg.write_text(r.stdout + r.stderr); m = re.search(r"create-v4/([a-f0-9]{32})", r.stdout + r.stderr)
+        if r.returncode == 4 and not m:   # página do HeyGen não carregou: nada foi enviado, pode religar
+            lg.rename(lg.with_name(lg.name + ".nada-enviado")); raise Travado(f"avatar {n}: página do HeyGen não carregou; nada foi enviado, pode religar")
         if not m: raise Travado(f"avatar {n}: envio sem id (ver {lg}); não reenvio")
         idf.write_text(m.group(1))
     sh("node", HEYGEN / "heygen-estudio-baixar.mjs", "--id", idf.read_text().strip(), "--saida", mp4, "--minutos", 170, "--intervalo", 60, cwd=HEYGEN.parent, timeout=11000)
