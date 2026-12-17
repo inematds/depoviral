@@ -1,0 +1,11 @@
+[Unit]
+Description=depoviral diário: caso real de quem perdeu o trabalho para a IA -> duas versões (lives1 e lives3) no x3 para o meio-dia
+
+[Service]
+Type=oneshot
+WorkingDirectory=%h/projetos/depoviral
+Environment=PATH=%h/.npm-global/bin:%h/.local/bin:/usr/local/bin:/usr/bin:/bin
+Environment=DISPLAY=:99 FILA_ROTINA=1
+ExecStart=/usr/bin/python3 %h/projetos/depoviral/diario/depoviral.py
+MemoryMax=32G
+TimeoutStartSec=15h

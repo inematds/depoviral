@@ -79,6 +79,16 @@ yt-pubx publicar edicoes/<slug>/<v>.mp4 --canal <canal> --title "..." --descript
 yt-pubx publicar edicoes/<slug>/<v>.mp4 --canal <canal> --plano <plano.json>
 ```
 
+## 7. Automatizar (um caso por dia)
+
+- `diario/depoviral.py` junta os passos 2 a 6. Estado em `diario/casos.json`; cada passo pronto deixa arquivo na edição, então retomar pula o que já existe.
+- Cada edição guarda a sua origem em `edicoes/<slug>/ref/` e declara `PESSOA = dict(nome=…, data=…)` no `roteiro.py`; o motor usa isso no crédito.
+- As instruções de cada etapa de IA ficam em `diario/prompts/`; motor e modelo em `diario/ia.yaml`.
+- `validar()` barra, sem IA, fala que não está na transcrição, visual fora da fala, duração e descrição sem crédito.
+- Timers em `systemd/`: 20:30 produz, 12h às 15h confere.
+
+Conferir: `python3 -m unittest diario/testes/test_diario.py` e `systemctl --user list-timers | grep depoviral`.
+
 ## Testes
 
 | Teste | Comando | Esperado |

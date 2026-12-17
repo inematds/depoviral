@@ -1,0 +1,49 @@
+{
+ "l6BXssmS9p0": {
+  "estado": "publicado_antes",
+  "canal": "Emily Hong",
+  "titulo": "La IA destruyó mi futuro en China, y la de muchos jóvenes",
+  "url": "https://www.youtube.com/watch?v=l6BXssmS9p0",
+  "nota": "três vídeos feitos à mão em 13 e 14/12/2026"
+ },
+ "IEHWYo2yxlM": {
+  "estado": "produzindo",
+  "ordem": 1,
+  "canal": "Caleno",
+  "titulo": "Sou Editor de Vídeo e perdi meu emprego para IA",
+  "views": 71770,
+  "url": "https://www.youtube.com/watch?v=IEHWYo2yxlM",
+  "nota": "Daniel, editor de vídeo brasileiro. Conta também que a empresa perdia clientes para a concorrência (09:20): a IA não foi a única causa. A noiva saiu no mesmo dia; os dois vivem da loja de fotocards.",
+  "tentativas": 1,
+  "comecou": "2026-12-17 04:01",
+  "edicao": "2026-12-17-caleno",
+  "motivo": "claude sem cota (até 17/12 04:00)"
+ },
+ "OovTIngZtCY": {
+  "estado": "fila",
+  "ordem": 2,
+  "canal": "Midlife Crisis Diaries",
+  "titulo": "AI took my job as a translator. I'm starting over at 39",
+  "views": 315336,
+  "url": "https://www.youtube.com/watch?v=OovTIngZtCY",
+  "nota": "Tradutora freelancer no Reino Unido: perdeu clientes e renda, NÃO foi demitida. A perda de 80% veio da agência que automatizou a distribuição dos trabalhos (02:17); outro cliente, cerca de 30%, trocou por tradução com IA (01:41)."
+ },
+ "eXyxQEkp58Y": {
+  "estado": "fila",
+  "ordem": 3,
+  "canal": "Zhenqi in China",
+  "titulo": "I Lost My Job to AI in China... Now What?",
+  "views": 1384688,
+  "url": "https://www.youtube.com/watch?v=eXyxQEkp58Y",
+  "nota": "Cenários 3D, China. O gerente citou a IA na demissão. Legenda em inglês fixa na imagem. Não decidiu o próximo passo."
+ },
+ "GvKy1jXIBVs": {
+  "estado": "fila",
+  "ordem": 4,
+  "canal": "Unplanned and Unprepared",
+  "titulo": "I lost my job to AI... now what?",
+  "views": 497907,
+  "url": "https://www.youtube.com/watch?v=GvKy1jXIBVs",
+  "nota": "Desenvolvedor que acabara de comprar casa. Na reunião a empresa alega 'economic challenges' (05:56), não IA: dizer isso. Tem palavrões: não usar esses trechos. Falou da foto dos filhos: não expor."
+ }
+}

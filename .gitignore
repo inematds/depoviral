@@ -17,3 +17,11 @@ edicoes/*/*.mp4
 *.envio-v3.json
 *.envio-*.json
 *.log
+edicoes/*/ref/
+edicoes/*/dub-*/*.wav
+edicoes/*/dub-*/*_w/
+edicoes/*/dub-*/p*.json
+edicoes/*/avatar/*.palavras.json
+edicoes/*/*.prompt
+diario/.lock*
+ia-execucoes.jsonl

@@ -1,0 +1,9 @@
+[Unit]
+Description=depoviral: confere a publicação das 12h
+
+[Timer]
+OnCalendar=*-*-* 12..15:10/20:00
+Persistent=false
+
+[Install]
+WantedBy=timers.target

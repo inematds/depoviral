@@ -1,0 +1,9 @@
+[Unit]
+Description=depoviral: o que o x3 publicou ao meio-dia entra nos READMEs (commit + push); atraso avisa no v3
+
+[Service]
+Type=oneshot
+WorkingDirectory=%h/projetos/depoviral
+Environment=PATH=%h/.npm-global/bin:%h/.local/bin:/usr/local/bin:/usr/bin:/bin
+ExecStart=/usr/bin/python3 %h/projetos/depoviral/diario/depoviral.py --conferir
+TimeoutStartSec=1h

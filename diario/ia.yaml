@@ -1,0 +1,14 @@
+# Motor de cada etapa do depoviral diário. Modelo/esforço por nível: ~/.config/inema/modelos.env (TOPO).
+# Só assinatura (Claude ou Codex). API fica desligada: exige autorização expressa do Nei para este projeto.
+versao: 1
+api:
+  autorizada: false
+  autorizacao: ''
+  etapas_autorizadas: []
+etapas:
+  # escolha: lê a lista da busca e aponta os depoimentos reais (só texto)
+  escolha: {tipo: assinatura, motor: claude, modelo: TOPO, esforco: TOPO, capacidade: texto, timeout: 1200, max_tokens: 4000}
+  # roteiro: escreve BRIEF, roteiro.py, fatos.json e pub.json (agente com ferramentas)
+  roteiro: {tipo: assinatura, motor: claude, modelo: TOPO, esforco: TOPO, capacidade: agente, timeout: 7200, max_tokens: 12000}
+  # revisor: contexto novo, nunca a mesma execução que escreveu
+  revisor: {tipo: assinatura, motor: claude, modelo: TOPO, esforco: TOPO, capacidade: agente, timeout: 3600, max_tokens: 8000}

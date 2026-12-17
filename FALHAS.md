@@ -2,6 +2,8 @@
 
 | data | o que quebrou | menor correção | tipo |
 |---|---|---|---|
+| 2026-12-17 | a cota do Claude acabou no meio do caso e a produção ficou parada, sem nova tentativa | `retoma()` em `diario/depoviral.py` religa o serviço 10 min depois da volta da cota | infra |
+| 2026-12-17 | no painel de cima o texto (135 px, 2 linhas) cobria os olhos da pessoa quando ela está perto da câmera | `motor/palco.html`: imagem 90 px mais alta quando há texto e texto em 104 px | infra |
 | 2026-12-16 | a tradução EN veio com uma palavra em coreano no meio da frase | depois do `inema-traduz`, `grep -nP` por caracteres não latinos nas páginas en/ e es/ | infra |
 | 2026-12-16 | guia prometia crédito e aviso "o tempo todo", música separada e omitia o inemavox | conferir cada promessa de tela contra `motor/palco.html` e os vídeos antes do revisor | prompt |
 | 2026-12-16 | guia dizia que a manchete "A IA destruiu meu futuro" foi "tirada da boca dela"; é o título do vídeo da Emily, ela não fala a frase | conferir toda aspa do guia em `ref/tr/transcript.txt`; texto corrigido nas 3 línguas | prompt |

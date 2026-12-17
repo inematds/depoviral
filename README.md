@@ -20,6 +20,10 @@ Guia completo (landing + passo a passo): **https://inematds.github.io/depoviral/
 | "A IA destruiu meu futuro": 3 sinais (2min35) | INEMA FTD (lives3) | https://www.youtube.com/watch?v=ajjtAqAT9ps |
 | Demitida pela IA, mas agora empreendedora (1min17, dublado) | INEMA TDS (lives1) | https://www.youtube.com/watch?v=zKZDv3Xsmtc |
 
+<!-- casos:inicio -->
+
+<!-- casos:fim -->
+
 Depoimento de origem: Emily Hong, ["La IA destruyó mi futuro en China, y la de muchos jóvenes"](https://www.youtube.com/watch?v=l6BXssmS9p0) (585 mil visualizações em 3 dias, cerca de 8 vezes a mediana do canal).
 
 ## Peça para a sua IA
@@ -61,6 +65,34 @@ Depoimento de origem: Emily Hong, ["La IA destruyó mi futuro en China, y la de 
 | 10 | Revisor do vídeo | folha de quadros (`ffmpeg … tile`) + agente novo; reprovou → corrige e pede só a conferência | 🤖 |
 | 11 | Bot v3 | `node bin/enviar_bot_v3.mjs <mp4> "<legenda>"` | ⚙️ |
 | 12 | Publicar | `yt-pubx publicar <mp4> --canal <canal> --title … --description … --dry-run`, depois `--plano <plano.json>`; o canal distribui no TikTok/Instagram pelo Metricool quando configurado (`yt-pubx distribuir --canal <canal> <id>` retoma) | ⚙️ |
+
+## O processo diário (automático)
+
+Pedido do Nei em 17/12/2026: um caso novo por dia, duas versões, meio-dia. 🤖 = `claude -p` pela assinatura, um contexto novo por etapa (`diario/ia.yaml`).
+
+| # | Passo | Comando / o que acontece | Quem |
+|---|---|---|---|
+| 1 | Começar | `depoviral-diario.timer`, 20:30 → `python3 diario/depoviral.py` | ⚙️ |
+| 2 | Escolher o caso | próximo da fila em `diario/casos.json`; fila vazia → busca pública do YouTube (sem API) e escolha de depoimentos em primeira pessoa; ninguém se repete | ⚙️ 🤖 |
+| 3 | Preparar | baixa, transcreve, tempo das palavras, mapa de quadros | ⚙️ |
+| 4 | Roteiro das duas versões | `lives3` conta a perda, `lives1` conta a virada ou a lição | 🤖 |
+| 5 | Conferir a verdade | cada fala citada tem de existir na transcrição, perto do segundo indicado; crédito e link na descrição | ⚙️ |
+| 6 | Revisor do roteiro | compara com o depoimento inteiro; outra causa além da IA tem de ser dita | 🤖 |
+| 7 | Avatar, dublagem e montagem | estúdio HeyGen; dublagem só de voz feminina em inglês ou espanhol (a voz genérica é feminina); os outros ficam com a voz original e legenda | ⚙️ |
+| 8 | Revisor do vídeo | reprovou → corrige só o visual, a fala gravada não muda | 🤖 |
+| 9 | Marcar | entra no [yt-pub-x3](https://github.com/inematds/yt-pub-x3) com hora marcada: 12:00, `lives1` e `lives3` | ⚙️ |
+| 10 | Depois de publicar | `depoviral-conferir.timer` (12h às 15h) põe os links nestes READMEs e no guia | ⚙️ |
+
+Caso que não passa é descartado e a rodada tenta o seguinte (até 3). Sem vídeo aprovado, nada é publicado e o bot v3 recebe "Falhou". Acompanhar: painel do x3 → **Geração** → Depoviral.
+
+```bash
+python3 diario/depoviral.py --status          # estado de cada caso
+python3 diario/depoviral.py --buscar          # o que a busca traz hoje
+python3 diario/depoviral.py --caso <ID>       # produz ou retoma um caso
+python3 -m unittest diario/testes/test_diario.py
+cp systemd/depoviral-* ~/.config/systemd/user/ && systemctl --user daemon-reload
+systemctl --user enable --now depoviral-diario.timer depoviral-conferir.timer
+```
 
 ## Instalação técnica
 

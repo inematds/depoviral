@@ -20,6 +20,10 @@ Guía completa (página de presentación + paso a paso) **https://inematds.githu
 | "La IA destruyó mi futuro": 3 señales (2min35) | INEMA FTD (lives3) | https://www.youtube.com/watch?v=ajjtAqAT9ps |
 | Despedida por la IA, pero ahora emprendedora (1min17, doblado) | INEMA TDS (lives1) | https://www.youtube.com/watch?v=zKZDv3Xsmtc |
 
+<!-- casos:inicio -->
+
+<!-- casos:fim -->
+
 El testimonio original es de Emily Hong, ["La IA destruyó mi futuro en China, y la de muchos jóvenes"](https://www.youtube.com/watch?v=l6BXssmS9p0) (585 mil visualizaciones en 3 días, cerca de 8 veces la mediana del canal).
 
 ## Pídeselo a tu IA
@@ -61,6 +65,25 @@ El testimonio original es de Emily Hong, ["La IA destruyó mi futuro en China, y
 | 10 | Revisión del video | Hoja de fotogramas (`ffmpeg … tile`) + agente nuevo. Si el video no pasa la revisión, se corrige y se pide que comprueben solo los cambios | 🤖 |
 | 11 | Bot v3 | `node bin/enviar_bot_v3.mjs <mp4> "<legenda>"` | ⚙️ |
 | 12 | Publicar | `yt-pubx publicar <mp4> --canal <canal> --title … --description … --dry-run` y luego `--plano <plano.json>`. Si está configurado, el canal distribuye el video en TikTok e Instagram mediante Metricool (`yt-pubx distribuir --canal <canal> <id>` permite reanudar la distribución) | ⚙️ |
+
+## El proceso diario (automático)
+
+Un caso nuevo por día, dos versiones, al mediodía (hora de Brasilia). 🤖 = `claude -p` con la suscripción, un contexto nuevo por etapa (`diario/ia.yaml`).
+
+| # | Paso | Comando / qué ocurre | Quién |
+|---|---|---|---|
+| 1 | Empezar | `depoviral-diario.timer`, 20:30 → `python3 diario/depoviral.py` | ⚙️ |
+| 2 | Elegir el caso | el siguiente de `diario/casos.json`; cola vacía → búsqueda pública en YouTube (sin API) y selección de testimonios en primera persona; nadie se repite | ⚙️ 🤖 |
+| 3 | Preparar | descarga, transcripción, tiempo de cada palabra, mapa de fotogramas | ⚙️ |
+| 4 | Guion de las dos versiones | `lives3` cuenta la pérdida, `lives1` cuenta el giro o la lección | 🤖 |
+| 5 | Comprobar los hechos | cada frase citada debe existir en la transcripción, cerca del segundo indicado; crédito y enlace en la descripción | ⚙️ |
+| 6 | Revisor del guion | compara con el testimonio completo; si hay otra causa además de la IA, hay que decirla | 🤖 |
+| 7 | Avatar, doblaje y montaje | estudio HeyGen; solo se doblan voces femeninas en inglés o español (la voz genérica es femenina); las demás conservan la voz original con subtítulos | ⚙️ |
+| 8 | Revisor del video | si no pasa, solo se corrige lo visual; la voz grabada no cambia | 🤖 |
+| 9 | Programar | entra en [yt-pub-x3](https://github.com/inematds/yt-pub-x3) para las 12:00 en `lives1` y `lives3` | ⚙️ |
+| 10 | Después de publicar | `depoviral-conferir.timer` añade los enlaces a estos README y a la guía | ⚙️ |
+
+Un caso que no pasa se descarta y se intenta el siguiente (hasta 3). Sin video aprobado no se publica nada y se envía un aviso de fallo. Comandos: ver el [README en portugués](README.md).
 
 ## Instalación técnica
 

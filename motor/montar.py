@@ -8,7 +8,11 @@ import whisper
 E = Path(sys.argv[1]).resolve(); V = sys.argv[2]; sys.path.insert(0, str(E))
 import roteiro
 VIDEOS = roteiro.VIDEOS
-v = VIDEOS[V]; FPS = 30; REF = RAIZ / "ref/video.mp4"; AV = E / f"avatar/{V}.mp4"; Q = E / "quadros" / V
+# quem deu o depoimento: cada edição declara o seu PESSOA; as edições antigas (Emily) usam o padrão
+PESSOA = getattr(roteiro, "PESSOA", dict(nome="Emily Hong", data="09/12/2026"))
+v = VIDEOS[V]; FPS = 30; REF = E / "ref/video.mp4" if (E / "ref/video.mp4").exists() else RAIZ / "ref/video.mp4"
+DUB = E / f"dub-{V}" if (E / f"dub-{V}").exists() else E / "dub"   # dublagem por vídeo, quando a edição tem mais de um
+AV = E / f"avatar/{V}.mp4"; Q = E / "quadros" / V
 sh = lambda *a: subprocess.run([str(x) for x in a], check=True)
 
 def alinhar(fala, pw, i0):
@@ -42,7 +46,7 @@ for n, b in enumerate(v["blocos"]):
         vf = f"fps={FPS},crop=608:1080:'min(max(iw*({exp})-304,0),iw-608)':0,scale=1080:1920:flags=lanczos"; fonte = REF
         extra = dict(leg=[[round(t + x - ini, 3), y] for x, y in b["leg"]])
         if b.get("dub"):   # fala dublada: voz local por cima do original baixinho; a legenda sai do tempo da dublagem
-            kd += 1; wav = E / f"dub/seg_{kd:04d}.wav"; dp = json.loads((E / f"dub/p{kd}.json").read_text()); dw = b["dub"].split()
+            kd += 1; wav = DUB / f"seg_{kd:04d}.wav"; dp = json.loads((DUB / f"p{kd}.json").read_text()); dw = b["dub"].split()
             _, DT, _ = alinhar(b["dub"], dp, 0); dur = max(dur, whisper.dur(wav) + .5); lg, gr = [], []
             if b.get("frases"):   # quebra escrita no roteiro: cada frase entra na sua 1ª palavra
                 if " ".join(b["frases"]) != " ".join(dw): sys.exit(f"REPROVOU: 'frases' não somam a dublagem: {b['dub'][:50]}")
@@ -112,9 +116,9 @@ for n, b in enumerate(v["blocos"]):
     feitos = len(list(d.glob("*.jpg"))); blocos.append(dict(tipo=b["tipo"], t0=round(t, 4), t1=round(t + dur, 4), n=feitos, dir=f"file://{d}/", **extra))
     aud.append((fonte, ini, dur, b["tipo"], (wav, b["fim"] - b["ini"]) if b.get("dub") else None)); t += dur
 CAUDA = v.get("cauda", 3.5)
-cena = dict(faixas=faixas, dur=t + CAUDA, fps=FPS, blocos=blocos, manchete=v["manchete"], man_ate=max(4.0, 0), fim=v["fim"])
+cena = dict(pessoa=PESSOA, faixas=faixas, dur=t + CAUDA, fps=FPS, blocos=blocos, manchete=v["manchete"], man_ate=max(4.0, 0), fim=v["fim"])
 cj = Q / "cena.js"; cj.write_text("window.CENA=" + json.dumps(cena, ensure_ascii=False))
-print(f"{V}: {t + CAUDA:.1f} s · trechos da Emily {sum(a[2] for a in aud if a[3] == 'clip'):.1f} s")
+print(f"{V}: {t + CAUDA:.1f} s · trechos de {PESSOA['nome']} {sum(a[2] for a in aud if a[3] == 'clip'):.1f} s")
 if "--quadros" in sys.argv:
     sh("node", R / "render.mjs", cj, E / f"quadros/{V}", sys.argv[sys.argv.index("--quadros") + 1]); sys.exit()
 mudo = Q / "mudo.mp4"; sh("node", R / "render.mjs", cj, mudo)
