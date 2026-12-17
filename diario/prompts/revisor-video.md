@@ -6,7 +6,7 @@ Olhe: `{{EDICAO}}/rev/{{VIDEO}}-inicio.jpg` (um quadro por segundo, 5 primeiros 
 
 Lista de verificação:
 1. A manchete do começo está inteira, enorme e legível, sem cortar na borda nem tapar o rosto todo?
-2. O rosto da pessoa aparece enquadrado quando ela fala, sem cortar metade?
+2. O rosto da pessoa aparece enquadrado quando ela fala, sem cortar metade? E no painel dividido, os olhos da pessoa ficam visíveis, sem texto por cima?
 3. Algum texto cortado, por cima de outro, errado ou ilegível? (A legenda fixa do vídeo original pode aparecer ao fundo; só é defeito se atrapalhar a leitura.)
 4. Alguma cena mostra outra coisa que não o que está sendo dito, a ponto de confundir? Quadro preto, congelado ou vazio?
 5. O crédito da pessoa aparece quando ela fala, e a opinião do Nei está marcada como opinião?
