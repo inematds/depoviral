@@ -24,6 +24,8 @@ Guia completo (landing + passo a passo): **https://inematds.github.io/depoviral/
 
 | Caso do dia | Canal | Link |
 |---|---|---|
+| “A IA tirou meu trabalho”: os sinais que a tradutora viu antes de a renda quase zerar | INEMA FTD (lives3) | https://www.youtube.com/watch?v=NZw-UV_ihoI |
+| Sem renda aos 39, a tradutora não culpa a IA e decidiu apostar na própria voz | INEMA TDS (lives1) | https://www.youtube.com/watch?v=O8EKSOQltkw |
 | “Perdi meu emprego para IA”: os sinais que o editor de vídeo viu antes da demissão | INEMA FTD (lives3) | https://www.youtube.com/watch?v=oaKvHSmZvRg |
 | Ele foi substituído pela IA, mas já tinha um plano B pronto | INEMA TDS (lives1) | https://www.youtube.com/watch?v=4tjGLd_SjkE |
 <!-- casos:fim -->

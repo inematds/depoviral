@@ -33,30 +33,64 @@
   }
  },
  "OovTIngZtCY": {
-  "estado": "fila",
+  "estado": "publicado",
   "ordem": 2,
   "canal": "Midlife Crisis Diaries",
   "titulo": "AI took my job as a translator. I'm starting over at 39",
   "views": 315336,
   "url": "https://www.youtube.com/watch?v=OovTIngZtCY",
-  "nota": "Tradutora freelancer no Reino Unido: perdeu clientes e renda, NÃO foi demitida. A perda de 80% veio da agência que automatizou a distribuição dos trabalhos (02:17); outro cliente, cerca de 30%, trocou por tradução com IA (01:41)."
+  "nota": "Tradutora freelancer no Reino Unido: perdeu clientes e renda, NÃO foi demitida. A perda de 80% veio da agência que automatizou a distribuição dos trabalhos (02:17); outro cliente, cerca de 30%, trocou por tradução com IA (01:41).",
+  "tentativas": 1,
+  "comecou": "2026-12-17 20:30",
+  "edicao": "2026-12-17-midlife-crisis-diaries",
+  "quando": "2026-12-18 12:00",
+  "itens": {
+   "lives3": 4971,
+   "lives1": 4972
+  },
+  "motivo": "",
+  "urls": {
+   "lives3": "https://www.youtube.com/watch?v=NZw-UV_ihoI",
+   "lives1": "https://www.youtube.com/watch?v=O8EKSOQltkw"
+  },
+  "avisado": true,
+  "titulos": {
+   "lives3": "“A IA tirou meu trabalho”: os sinais que a tradutora viu antes de a renda quase zerar",
+   "lives1": "Sem renda aos 39, a tradutora não culpa a IA e decidiu apostar na própria voz"
+  }
  },
  "eXyxQEkp58Y": {
-  "estado": "fila",
+  "estado": "descartado",
   "ordem": 3,
   "canal": "Zhenqi in China",
   "titulo": "I Lost My Job to AI in China... Now What?",
   "views": 1384688,
   "url": "https://www.youtube.com/watch?v=eXyxQEkp58Y",
-  "nota": "Cenários 3D, China. O gerente citou a IA na demissão. Legenda em inglês fixa na imagem. Não decidiu o próximo passo."
+  "nota": "Cenários 3D, China. O gerente citou a IA na demissão. Legenda em inglês fixa na imagem. Não decidiu o próximo passo.",
+  "tentativas": 1,
+  "comecou": "2026-12-18 20:30",
+  "edicao": "2026-12-18-zhenqi-in-china",
+  "motivo": "Só há uma fala dele para a câmera: a abertura, de 6,6 a 28 s, uma tomada contínua de cerca de 20 s ('Today my manager told me I've been laid off because of AI'). O resto do vídeo (28 a 814 s) é narração por cima de cenas: renders, tela do computador, rua, rio, prédios e selfies caladas. Conferido quadro a quadro em 276, 397, 636, 664 e 736 s: a boca fica fechada enquanto a voz fala. Não dá 3 trechos bons dele falando para a câmera, e as duas versões precisariam de pelo menos 5 trechos diferentes. A história em si serviria: emprego (não freelancer), demitido em 1ª pessoa, e a empresa deu como motivo a IA fazer mais trabalho. Canal Zhenqi in China, 'I Lost My Job to AI in China... Now What?', 01/10/2026, https://www.youtube.com/watch?v=eXyxQEkp58Y"
  },
  "GvKy1jXIBVs": {
-  "estado": "fila",
+  "estado": "agendado",
   "ordem": 4,
   "canal": "Unplanned and Unprepared",
   "titulo": "I lost my job to AI... now what?",
   "views": 497907,
   "url": "https://www.youtube.com/watch?v=GvKy1jXIBVs",
-  "nota": "Desenvolvedor que acabara de comprar casa. Na reunião a empresa alega 'economic challenges' (05:56), não IA: dizer isso. Tem palavrões: não usar esses trechos. Falou da foto dos filhos: não expor."
+  "nota": "Desenvolvedor que acabara de comprar casa. Na reunião a empresa alega 'economic challenges' (05:56), não IA: dizer isso. Tem palavrões: não usar esses trechos. Falou da foto dos filhos: não expor.",
+  "tentativas": 1,
+  "comecou": "2026-12-18 20:40",
+  "edicao": "2026-12-18-unplanned-and-unprepared",
+  "quando": "2026-12-19 12:00",
+  "itens": {
+   "lives3": 5044,
+   "lives1": 5045
+  },
+  "motivo": "",
+  "urls": {
+   "lives3": "https://www.youtube.com/watch?v=chiexElOS4w"
+  }
  }
 }
