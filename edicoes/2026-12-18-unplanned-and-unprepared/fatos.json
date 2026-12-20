@@ -1,0 +1,23 @@
+[
+ {"seg": 326.5, "literal": "it's basically a redundancy", "pt": "Manchete do lives3: “PERDI MEU EMPREGO PARA A IA”, título do vídeo dele (“I lost my job to AI... now what?”) traduzido sem aumentar; na fala, ele diz que é basicamente um corte de pessoal.", "uso": "manchete"},
+ {"seg": 310.4, "literal": "the meeting that will kind of decide whether I have a job or not", "pt": "Manchete do lives1, sem aspas: SEM EMPREGO NA ERA DA IA. E AGORA? (do título “I lost my job to AI... now what?”); na fala, a reunião que vai decidir se ele tem emprego.", "uso": "manchete"},
+ {"seg": 326.5, "literal": "it's basically a redundancy. I think they will cut around 30 jobs company wide.", "pt": "É basicamente um corte de pessoal. Acho que vão cortar uns trinta empregos na empresa toda.", "uso": "trecho"},
+ {"seg": 116.6, "literal": "and ai is doing a lot of our work at the moment like it's increased my productivity", "pt": "E a IA está fazendo boa parte do nosso trabalho agora. Ela aumentou a minha produtividade.", "uso": "trecho"},
+ {"seg": 149.3, "literal": "But few weeks back, I think three developers were made redundant.", "pt": "Mas, umas semanas atrás, acho que três desenvolvedores foram cortados.", "uso": "trecho"},
+ {"seg": 339.2, "literal": "I kind of wish we didn't buy that house if I knew this was going to happen we wouldn't have bought the house", "pt": "Queria que a gente não tivesse comprado aquela casa. Se eu soubesse que isso ia acontecer, a gente não teria comprado a casa.", "uso": "trecho"},
+ {"seg": 305.7, "literal": "So it's five minutes before the meeting starts the meeting that will kind of decide whether I have a job or not", "pt": "Faltam cinco minutos para a reunião, a reunião que vai decidir se eu tenho emprego ou não.", "uso": "trecho"},
+ {"seg": 122.5, "literal": "The amount of work I would do in two weeks I can probably do in two days now. Maybe three days.", "pt": "O trabalho que eu fazia em duas semanas, agora acho que consigo fazer em dois dias. Talvez três.", "uso": "trecho"},
+ {"seg": 224.4, "literal": "I don't know what to do. Because I know some people who were in a similar position. I know they couldn't find a job for like six months.", "pt": "Não sei o que fazer. Conheço gente que passou por algo parecido e ficou uns seis meses sem conseguir emprego.", "uso": "trecho"},
+ {"seg": 260.5, "literal": "so I may have to potentially figure out a way to change careers", "pt": "Então talvez eu tenha que dar um jeito de mudar de carreira.", "uso": "trecho"},
+ {"seg": 105.8, "literal": "so i'm a software developer", "pt": "Ele é desenvolvedor de software.", "uso": "fala"},
+ {"seg": 8.1, "literal": "I recently moved house like literally a few days ago", "pt": "Ele tinha acabado de se mudar para uma casa nova.", "uso": "fala"},
+ {"seg": 109.2, "literal": "recently my company has heavily invested into like ai and ai is doing a lot of our work", "pt": "A empresa investiu pesado em IA, e a IA já faz boa parte do trabalho.", "uso": "fala"},
+ {"seg": 138.6, "literal": "the last few months everyone has been reassured that all the permanent full-time employees are safe. No one's job is at risk.", "pt": "Nos últimos meses, a empresa garantiu que nenhum funcionário efetivo corria risco.", "uso": "fala"},
+ {"seg": 38.1, "literal": "the email says invitation to discuss changes to my role", "pt": "Chegou um e-mail: convite para conversar sobre mudanças na função dele.", "uso": "fala"},
+ {"seg": 80.6, "literal": "the meeting is conducted by like the head of tech and also an HR person", "pt": "A reunião seria com o chefe de tecnologia e alguém do RH.", "uso": "fala"},
+ {"seg": 364.1, "literal": "so what's going on is that due to economic challenges", "pt": "Na reunião, a empresa falou em dificuldades econômicas (outra causa, não a IA).", "uso": "fala"},
+ {"seg": 371.1, "literal": "During this review we identified your role as being at risk", "pt": "A função dele foi apontada como em risco.", "uso": "fala"},
+ {"seg": 165.3, "literal": "the job market is terrible at the moment especially in software development", "pt": "Ele cita o mercado de trabalho ruim, principalmente em desenvolvimento de software (outra causa).", "uso": "fala"},
+ {"seg": 174.5, "literal": "And we just bought this house", "pt": "Ele tinha acabado de comprar a casa.", "uso": "fala"},
+ {"seg": 267.7, "literal": "I need to do something that can pay the same amount of money so I can pay my new mortgage", "pt": "Ele precisa de algo que pague o mesmo, para pagar o financiamento novo.", "uso": "fala"}
+]

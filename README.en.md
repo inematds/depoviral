@@ -24,6 +24,10 @@ Full guide (landing page and step-by-step instructions): **https://inematds.gith
 
 | Caso do dia | Canal | Link |
 |---|---|---|
+| “Perdi meu trabalho de redator para a IA”: os sinais que vieram meses antes | INEMA FTD (lives3) | https://www.youtube.com/watch?v=EulOkghDVlo |
+| Trocado pela IA, o redator aposta no que nenhuma ferramenta copia | INEMA TDS (lives1) | https://www.youtube.com/watch?v=YHsbSZzDhSs |
+| “Perdi meu emprego para a IA”: os três sinais que o desenvolvedor viu antes do corte | INEMA FTD (lives3) | https://www.youtube.com/watch?v=chiexElOS4w |
+| Com a IA, ele fazia duas semanas de trabalho em dois dias. E ficou sem emprego | INEMA TDS (lives1) | https://www.youtube.com/watch?v=mFJr5sW0xUI |
 | “A IA tirou meu trabalho”: os sinais que a tradutora viu antes de a renda quase zerar | INEMA FTD (lives3) | https://www.youtube.com/watch?v=NZw-UV_ihoI |
 | Sem renda aos 39, a tradutora não culpa a IA e decidiu apostar na própria voz | INEMA TDS (lives1) | https://www.youtube.com/watch?v=O8EKSOQltkw |
 | “Perdi meu emprego para IA”: os sinais que o editor de vídeo viu antes da demissão | INEMA FTD (lives3) | https://www.youtube.com/watch?v=oaKvHSmZvRg |

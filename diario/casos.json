@@ -73,7 +73,7 @@
   "motivo": "Só há uma fala dele para a câmera: a abertura, de 6,6 a 28 s, uma tomada contínua de cerca de 20 s ('Today my manager told me I've been laid off because of AI'). O resto do vídeo (28 a 814 s) é narração por cima de cenas: renders, tela do computador, rua, rio, prédios e selfies caladas. Conferido quadro a quadro em 276, 397, 636, 664 e 736 s: a boca fica fechada enquanto a voz fala. Não dá 3 trechos bons dele falando para a câmera, e as duas versões precisariam de pelo menos 5 trechos diferentes. A história em si serviria: emprego (não freelancer), demitido em 1ª pessoa, e a empresa deu como motivo a IA fazer mais trabalho. Canal Zhenqi in China, 'I Lost My Job to AI in China... Now What?', 01/10/2026, https://www.youtube.com/watch?v=eXyxQEkp58Y"
  },
  "GvKy1jXIBVs": {
-  "estado": "agendado",
+  "estado": "publicado",
   "ordem": 4,
   "canal": "Unplanned and Unprepared",
   "titulo": "I lost my job to AI... now what?",
@@ -90,7 +90,75 @@
   },
   "motivo": "",
   "urls": {
-   "lives3": "https://www.youtube.com/watch?v=chiexElOS4w"
+   "lives3": "https://www.youtube.com/watch?v=chiexElOS4w",
+   "lives1": "https://www.youtube.com/watch?v=mFJr5sW0xUI"
+  },
+  "avisado": true,
+  "titulos": {
+   "lives3": "“Perdi meu emprego para a IA”: os três sinais que o desenvolvedor viu antes do corte",
+   "lives1": "Com a IA, ele fazia duas semanas de trabalho em dois dias. E ficou sem emprego"
   }
+ },
+ "0L9Eucq6sps": {
+  "estado": "publicado",
+  "titulo": "I Lost My Freelance Writing Job To AI.",
+  "canal": "Alex Wei",
+  "views": 791067,
+  "url": "https://www.youtube.com/watch?v=0L9Eucq6sps",
+  "nota": "Alex Wei, redator freelancer, conta que perdeu o trabalho de redação para a IA. Conferir se ele fala para a câmera em primeira pessoa e se a IA é a causa principal, não uma entre várias.",
+  "achado_em": "2026-12-19",
+  "tentativas": 1,
+  "comecou": "2026-12-20 00:10",
+  "edicao": "2026-12-19-alex-wei",
+  "motivo": "",
+  "quando": "2026-12-20 12:00",
+  "itens": {
+   "lives3": 5079,
+   "lives1": 5080
+  },
+  "urls": {
+   "lives3": "https://www.youtube.com/watch?v=EulOkghDVlo",
+   "lives1": "https://www.youtube.com/watch?v=YHsbSZzDhSs"
+  },
+  "titulos": {
+   "lives3": "“Perdi meu trabalho de redator para a IA”: os sinais que vieram meses antes",
+   "lives1": "Trocado pela IA, o redator aposta no que nenhuma ferramenta copia"
+  }
+ },
+ "XV54mhzefMw": {
+  "estado": "fila",
+  "titulo": "I Lost My Job as a Translator Thanks to AI",
+  "canal": "Bullen The Bun",
+  "views": 31239,
+  "url": "https://www.youtube.com/watch?v=XV54mhzefMw",
+  "nota": "Tradutor de canal pequeno (31 mil views em vídeo curto) conta que perdeu o trabalho de tradução por causa da IA. Conferir se é a própria pessoa falando, e não narração ou humor (o nome do canal, Bullen The Bun, deixa dúvida), e se a perda foi real.",
+  "achado_em": "2026-12-19"
+ },
+ "TM77n5emF1o": {
+  "estado": "fila",
+  "titulo": "I Was Replaced by AI | My Story of Losing My Job in China",
+  "canal": "Luna lives in China ",
+  "views": 334417,
+  "url": "https://www.youtube.com/watch?v=TM77n5emF1o",
+  "nota": "Luna, que vive na China, conta que foi substituída pela IA e perdeu o emprego. Conferir qual era a profissão, se ela fala em primeira pessoa e se o motivo da demissão foi mesmo a IA.",
+  "achado_em": "2026-12-19"
+ },
+ "PqFDy7YplG4": {
+  "estado": "fila",
+  "titulo": "I lost my UX career to AI (I'm done)",
+  "canal": "Inès Mir",
+  "views": 70109,
+  "url": "https://www.youtube.com/watch?v=PqFDy7YplG4",
+  "nota": "Inès Mir, designer de UX, diz que perdeu a carreira para a IA. Conferir se houve perda concreta de emprego ou de clientes, e não só desânimo com a área, e se ela cita outras causas, como o mercado ou demissões em massa.",
+  "achado_em": "2026-12-19"
+ },
+ "fb7xqZVa-zo": {
+  "estado": "fila",
+  "titulo": "I built a simple life in nature. Then AI took my job.",
+  "canal": "chiara.",
+  "views": 165166,
+  "url": "https://www.youtube.com/watch?v=fb7xqZVa-zo",
+  "nota": "Chiara, que tinha montado uma vida simples na natureza, conta que a IA tirou o trabalho dela (165 mil views num canal pequeno). Conferir qual era o trabalho, se a renda caiu de verdade e se é depoimento para a câmera, e não vlog encenado.",
+  "achado_em": "2026-12-19"
  }
 }
