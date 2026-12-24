@@ -55,6 +55,28 @@ El testimonio original es de Emily Hong, ["La IA destruyó mi futuro en China, y
 - El guion y el video pasan por una revisión independiente antes de publicarse.
 - La duración objetivo es de alrededor de 1 minuto (o hasta 3 en el formato largo). La duración por sí sola no es motivo de rechazo.
 
+## Qué incluye el kit
+
+Este kit te ayuda a convertir un testimonio real publicado en YouTube en un video vertical de reacción sin grabarte: la persona aparece hablando y tu avatar comenta. Para eso, recibes lo siguiente:
+
+**Las piezas principales**
+
+- **[Editor de video](motor/montar.py)**: combina los fragmentos del testimonio, el avatar, los subtítulos y el sonido en un video vertical, y se detiene si lo que dice el avatar no coincide con el guion.
+- **[Diseño en pantalla](motor/palco.html)**: diseña el titular en letras grandes, la franja amarilla de arriba, el crédito de la fuente, las tarjetas y los subtítulos.
+- **[Marcador de palabras](motor/palavras.py)**: registra cuándo se dijo cada palabra a partir de la transcripción hecha en tu computadora.
+- **[Doblaje en portugués](motor/dublar.sh)**: graba las frases traducidas con la voz de referencia que indiques, usando inemavox en tu computadora.
+- **[Envío del comentario y descarga del avatar](heygen)**: envía el texto del comentario al estudio de HeyGen desde tu cuenta y descarga el video del avatar cuando está listo.
+- **[Prompts de selección, guion y revisión](diario/prompts)**: guía a la IA para que elija el testimonio, escriba el guion, revise el texto y el video, y corrija el diseño en pantalla.
+- **[Producción de un testimonio al día](diario/depoviral.py)**: busca un testimonio, verifica las frases en la transcripción y produce dos versiones. Requiere que lo adaptes a tus canales.
+
+**Qué más incluye**
+
+- **[Playbook (en portugués)](PLAYBOOK.md)**: te muestra cómo construir el proyecto desde una carpeta vacía hasta publicar el video, con indicaciones de qué revisar en cada paso.
+- **[Proyectos de ejemplo](edicoes)**: te muestra casos ya producidos con los hechos, el guion y el texto del comentario del avatar para que los uses como modelo. Los videos terminados no vienen incluidos.
+- **[Pruebas de la producción diaria](diario/testes/test_diario.py)**: verifica que el programa detecte y bloquee las citas inventadas, los segundos incorrectos, la falta de crédito de la fuente y los títulos repetidos.
+- **[Tareas programadas para Linux](systemd)**: inicia la producción todas las noches y la revisión de los videos publicados a primera hora de la tarde.
+- **[Música de fondo y envío a Telegram](bin/enviar_bot_v3.mjs)**: incluye la música de fondo y un programa que envía el video a un chat de Telegram por medio de un bot. El bot no viene en el kit.
+
 ---
 
 ## El proceso, de principio a fin

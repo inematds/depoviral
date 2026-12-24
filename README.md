@@ -55,6 +55,28 @@ Depoimento de origem: Emily Hong, ["La IA destruyó mi futuro en China, y la de 
 - Revisor independente no roteiro e no vídeo antes de publicar.
 - A duração alvo é cerca de 1 minuto (ou até 3 no longo), mas não reprova.
 
+## O que vem no kit
+
+Este kit serve para transformar um depoimento real do YouTube num vídeo vertical de react, com a pessoa falando e o seu avatar comentando, sem você gravar. Para isso, você recebe:
+
+**As peças principais**
+
+- **[Montador do vídeo](motor/montar.py)**: junta trechos do depoimento, avatar, legenda e som num vídeo vertical, e para se o avatar não falou o roteiro.
+- **[Palco da tela](motor/palco.html)**: desenha a manchete gigante, a faixa do topo, o crédito, os cartões e as legendas do vídeo.
+- **[Marcador de palavras](motor/palavras.py)**: anota o segundo em que cada palavra foi dita, com a transcrição feita no seu computador.
+- **[Dublagem em português](motor/dublar.sh)**: grava as falas traduzidas com a voz de referência que você indicar, usando o inemavox no seu computador.
+- **[Envio e download do avatar](heygen)**: manda a fala ao estúdio do HeyGen, na sua conta, e baixa o vídeo do avatar quando fica pronto.
+- **[Prompts de escolha, roteiro e revisão](diario/prompts)**: orienta a IA a escolher o caso, escrever o roteiro, revisar texto e vídeo e corrigir o visual.
+- **[Produção de um caso por dia](diario/depoviral.py)**: busca um caso, confere as falas na transcrição e produz duas versões; pede adaptação aos seus canais.
+
+**O que vem junto**
+
+- **[Playbook](PLAYBOOK.md)**: mostra como construir o projeto da pasta vazia ao vídeo publicado, com o que conferir nos passos.
+- **[Projetos de exemplo](edicoes)**: mostra casos já feitos, com fatos, roteiro e fala do avatar, para usar de modelo; os vídeos prontos não vêm junto.
+- **[Testes da produção diária](diario/testes/test_diario.py)**: confere se o programa barra fala inventada, segundo errado, falta de crédito e título repetido.
+- **[Agendadores para Linux](systemd)**: liga a produção todo dia à noite e a conferência dos vídeos publicados no começo da tarde.
+- **[Trilha e envio ao Telegram](bin/enviar_bot_v3.mjs)**: traz a música de fundo e um programa que envia o vídeo a um chat do Telegram por meio de um bot; o bot não vem no kit.
+
 ---
 
 ## O processo, do início ao fim

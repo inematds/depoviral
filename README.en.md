@@ -55,6 +55,28 @@ Original story by Emily Hong, ["La IA destruyó mi futuro en China, y la de much
 - Have an independent reviewer check the script and the video before publication.
 - Aim for around 1 minute (or up to 3 for the longer format). Duration alone is no reason to reject a video.
 
+## What’s in the kit
+
+This kit helps you turn a real testimonial posted on YouTube into a vertical reaction video without filming yourself. The person speaks in their own words, and your avatar reacts. Here’s what you get:
+
+**The main components**
+
+- **[Video assembler](motor/montar.py)**: puts the testimonial clips, your avatar, captions, and audio together in a vertical video, and stops if your avatar didn't deliver the script.
+- **[Video layout](motor/palco.html)**: lays out the huge headline, top banner, source credit, cards, and captions.
+- **[Word timestamps](motor/palavras.py)**: records when each word was spoken, in seconds, using the transcript generated on your computer.
+- **[Portuguese dubbing](motor/dublar.sh)**: records the translated lines using the reference voice you choose, with inemavox running on your computer.
+- **[Avatar submission and download](heygen)**: sends your commentary to the HeyGen studio through your account and downloads the avatar video when it's ready.
+- **[Prompts for selection, scripting, and review](diario/prompts)**: guides the AI in choosing a testimonial, writing the script, reviewing the text and video, and fixing visual issues.
+- **[One testimonial a day](diario/depoviral.py)**: finds a testimonial, checks the quotes against the transcript, and makes two versions. It asks you to adapt them to your channels.
+
+**What's included**
+
+- **[Playbook (in Portuguese)](PLAYBOOK.md)**: shows you how to build the project from an empty folder through publishing a video, with checks along the way.
+- **[Example projects](edicoes)**: gives you past examples to work from, with the facts, script, and avatar commentary. The finished videos aren't included.
+- **[Daily production tests](diario/testes/test_diario.py)**: checks that the program catches fabricated quotes, incorrect timestamps, missing source credits, and duplicate titles.
+- **[Linux schedulers](systemd)**: starts production every evening and checks published videos in the early afternoon.
+- **[Background music and Telegram delivery](bin/enviar_bot_v3.mjs)**: includes background music and a program that sends the video to a Telegram chat through a bot. The bot isn't included.
+
 ---
 
 ## The process, from start to finish
