@@ -126,39 +126,125 @@
   }
  },
  "XV54mhzefMw": {
-  "estado": "fila",
+  "estado": "descartado",
   "titulo": "I Lost My Job as a Translator Thanks to AI",
   "canal": "Bullen The Bun",
   "views": 31239,
   "url": "https://www.youtube.com/watch?v=XV54mhzefMw",
   "nota": "Tradutor de canal pequeno (31 mil views em vídeo curto) conta que perdeu o trabalho de tradução por causa da IA. Conferir se é a própria pessoa falando, e não narração ou humor (o nome do canal, Bullen The Bun, deixa dúvida), e se a perda foi real.",
-  "achado_em": "2026-12-19"
+  "achado_em": "2026-12-19",
+  "tentativas": 1,
+  "comecou": "2026-12-22 20:30",
+  "edicao": "2026-12-21-bullen-the-bun",
+  "motivo": "O vídeo é todo desenho animado: quem fala aparece só como um boneco desenhado, com narração por cima. Conferido um quadro por segundo, de 0 a 287 s: nenhum trecho mostra o rosto real da pessoa. A única imagem filmada, por volta de 152 s, dura cerca de 1 s e parece um trecho de filme usado como piada. É narração sem rosto: não há nenhum trecho falando para a câmera (o mínimo é 3), e o formato pede a imagem real da pessoa. A história em si serviria, com ressalva: em 1ª pessoa, tradução freelancer do inglês para o sueco por 10 anos, diz 'I lost my job to AI' e que há bem menos trabalho ('way less work going around these days'), mas ainda trabalha, revisando tradução feita por IA ('I'm not out on the street yet'). Seria perda de trabalho e renda de freelancer, não demissão. Canal Bullen The Bun, 'I Lost My Job as a Translator Thanks to AI', 06/04/2026, https://www.youtube.com/watch?v=XV54mhzefMw"
  },
  "TM77n5emF1o": {
-  "estado": "fila",
+  "estado": "descartado",
   "titulo": "I Was Replaced by AI | My Story of Losing My Job in China",
   "canal": "Luna lives in China ",
   "views": 334417,
   "url": "https://www.youtube.com/watch?v=TM77n5emF1o",
   "nota": "Luna, que vive na China, conta que foi substituída pela IA e perdeu o emprego. Conferir qual era a profissão, se ela fala em primeira pessoa e se o motivo da demissão foi mesmo a IA.",
-  "achado_em": "2026-12-19"
+  "achado_em": "2026-12-19",
+  "tentativas": 1,
+  "comecou": "2026-12-20 20:30",
+  "edicao": "2026-12-20-luna-lives-in-china",
+  "motivo": "Só há fala dela para a câmera na abertura, de 0 a 19,6 s, numa tomada selfie contínua com quatro frases curtas ('A while ago I got laid off. The reason was AI.', 'I've been thinking about it for some time.', 'And today I want to share what really happened and how do I feel.', 'This is the building where I used to work.'). Só a primeira traz a perda. O resto do vídeo (19,6 a 445 s) é narração sobre cenas: prédio, escritório, tela de ferramentas em chinês, rua, restaurante e metrô. Conferido quadro a quadro em 136,5–144 s (Starbucks), 176,5–181 s (rua) e 413–417 s (metrô, de máscara): a boca fica fechada enquanto a voz fala. Não há 3 trechos bons dela falando para a câmera, e as duas versões precisariam de pelo menos 5 trechos diferentes. É o mesmo caso do descarte de 2026-12-18-zhenqi-in-china. A história em si serviria: emprego (não freelancer), trabalhava há cinco anos com operações de loja na Amazon, conta em 1ª pessoa que foi cortada quando a empresa adotou a IA para ganhar eficiência e reduziu a equipe de execução, e acrescenta que os funcionários mais antigos costumam sair primeiro. Canal Luna lives in China, 'I Was Replaced by AI | My Story of Losing My Job in China', 14/10/2026, https://www.youtube.com/watch?v=TM77n5emF1o"
  },
  "PqFDy7YplG4": {
-  "estado": "fila",
+  "estado": "descartado",
   "titulo": "I lost my UX career to AI (I'm done)",
   "canal": "Inès Mir",
   "views": 70109,
   "url": "https://www.youtube.com/watch?v=PqFDy7YplG4",
   "nota": "Inès Mir, designer de UX, diz que perdeu a carreira para a IA. Conferir se houve perda concreta de emprego ou de clientes, e não só desânimo com a área, e se ela cita outras causas, como o mercado ou demissões em massa.",
-  "achado_em": "2026-12-19"
+  "achado_em": "2026-12-19",
+  "tentativas": 1,
+  "comecou": "2026-12-20 21:59",
+  "edicao": "2026-12-20-ines-mir",
+  "motivo": "Inès Mir não perdeu emprego, clientes nem renda por causa da IA. O título 'I lost my UX career to AI' é figurado. No vídeo ela diz que continua trabalhando como principal product designer em uma big tech, há cinco anos, e que não vai sair da empresa ('I'm not gonna be leaving my company'; 'I'm gonna do all these experiments while still working full-time'). O relato é de desânimo com a área: com a IA, PMs e engenheiros fazem protótipos, o papel dela vira consultoria e designers são vistos como gargalo. Ela também diz que gosta de IA ('I really love AI'). Os planos dela (imóveis e um salão de unhas) são experimentos paralelos ao emprego, não a resposta a uma perda. Não atende ao critério: perda concreta, em primeira pessoa, de trabalho, clientes ou renda."
  },
  "fb7xqZVa-zo": {
-  "estado": "fila",
+  "estado": "travado",
   "titulo": "I built a simple life in nature. Then AI took my job.",
   "canal": "chiara.",
   "views": 165166,
   "url": "https://www.youtube.com/watch?v=fb7xqZVa-zo",
   "nota": "Chiara, que tinha montado uma vida simples na natureza, conta que a IA tirou o trabalho dela (165 mil views num canal pequeno). Conferir qual era o trabalho, se a renda caiu de verdade e se é depoimento para a câmera, e não vlog encenado.",
-  "achado_em": "2026-12-19"
+  "achado_em": "2026-12-19",
+  "tentativas": 1,
+  "comecou": "2026-12-20 20:36",
+  "edicao": "2026-12-20-chiara",
+  "motivo": "avatar lives1: envio sem id (ver /home/nmaldaner/projetos/depoviral/edicoes/2026-12-20-chiara/avatar/lives1.envio.log); não reenvio"
+ },
+ "6qapeAb_zmQ": {
+  "estado": "descartado",
+  "titulo": "I Lost My Graphic Design Career to AI",
+  "canal": "The Visible Image Studio",
+  "views": 25675,
+  "url": "https://www.youtube.com/watch?v=6qapeAb_zmQ",
+  "nota": "Profissional de design gráfico (canal The Visible Image Studio) conta que perdeu a carreira para a IA; conferir se fala para a câmera em primeira pessoa, se cita perda concreta de clientes ou renda e se o vídeo não vende curso ou serviço.",
+  "achado_em": "2026-12-22",
+  "tentativas": 1,
+  "comecou": "2026-12-22 20:31",
+  "edicao": "2026-12-22-the-visible-image-studio",
+  "motivo": "vídeo lives3 não passou: fila-vaga render saiu 1: REPROVOU: o avatar não fala o roteiro (56/66): Kaleb Lopez trabalhou mais de vinte anos como designer. Como"
+ },
+ "FjWUCvqcYBM": {
+  "estado": "descartado",
+  "titulo": "I Was Replaced by AI, So What Should I Do Now? |  My Story of Losing My Job in China",
+  "canal": "marcy in china",
+  "views": 258458,
+  "url": "https://www.youtube.com/watch?v=FjWUCvqcYBM",
+  "nota": "Marcy, que vive na China, conta como perdeu o emprego e foi substituída pela IA, em canal que parece pequeno e com 258 mil visualizações; conferir a profissão, se a empresa atribuiu a demissão à IA e se o vídeo está em inglês.",
+  "achado_em": "2026-12-22",
+  "tentativas": 1,
+  "comecou": "2026-12-22 23:36",
+  "edicao": "2026-12-22-marcy-in-china",
+  "motivo": "Dois impedimentos. 1) Ela não perdeu o emprego por causa da IA, apesar do título ('I Was Replaced by AI'). No vídeo ela diz que ficou desempregada porque a empresa fechou ('After my former company went out of business, I'd been unemployed for a while', 23 a 36 s), sem ligar o fechamento à IA. A IA aparece numa entrevista para uma vaga nova de atendimento ao cliente: anunciada a 650 dólares por mês, com só 300 garantidos se o sistema de IA não desse problema, porque a função era ser reserva da IA. É uma vaga pior do que o anunciado, não perda de trabalho, clientes ou renda que ela tinha. A frase mais próxima é uma suposição: 'Maybe I'm falling behind the times and my job is gradually being replaced by AI' (235 a 241 s). Ela também cita a idade como possível barreira nas entrevistas. 2) O vídeo é narração em inglês sobre cenas do dia, sem 3 trechos bons dela falando para a câmera. Conferido a 3 quadros por segundo nos principais planos de rosto (7,5 a 10,9; 343,5 a 352,5; 418,9 a 424; 503,9 a 510,4; 553,6 a 575,9 s): são selfies em que ela anda, bebe ou acena, sem falar o texto que se ouve. Só em 483,5 a 492,5 s a boca se mexe um pouco, o que daria no máximo um trecho duvidoso, sobre o canal dela e não sobre a perda. Canal marcy in china, 'I Was Replaced by AI, So What Should I Do Now? | My Story of Losing My Job in China', 21/10/2026, https://www.youtube.com/watch?v=FjWUCvqcYBM"
+ },
+ "9SBbV6n_R7g": {
+  "estado": "publicado",
+  "titulo": "La Inteligencia Artificial me dejó sin trabajo",
+  "canal": "Alexios Mateo",
+  "views": 167047,
+  "url": "https://www.youtube.com/watch?v=9SBbV6n_R7g",
+  "nota": "Alexios Mateo conta em espanhol que a inteligência artificial o deixou sem trabalho; conferir a profissão, se a perda já aconteceu de fato e se não vira análise geral ou venda de curso.",
+  "achado_em": "2026-12-22",
+  "tentativas": 1,
+  "comecou": "2026-12-23 20:30",
+  "edicao": "2026-12-23-alexios-mateo",
+  "quando": "2026-12-24 12:00",
+  "itens": {
+   "lives3": 5475,
+   "lives1": 5476
+  },
+  "motivo": "",
+  "urls": {
+   "lives3": "https://www.youtube.com/watch?v=K73dBo7lx_4",
+   "lives1": "https://www.youtube.com/watch?v=-7qVipnGmus"
+  },
+  "titulos": {
+   "lives3": "“A IA me deixou sem trabalho”: os três sinais que vieram antes da demissão",
+   "lives1": "Com a IA, ele chegou a trabalhar 12 horas por dia. E ficou sem emprego"
+  }
+ },
+ "-YhnSwrxGDA": {
+  "estado": "fila",
+  "titulo": "VIDEO EDITOR: THEY REPLACED ME with AI... WHAT NOW?",
+  "canal": "Vlog do Editor",
+  "views": 86985,
+  "url": "https://www.youtube.com/watch?v=-YhnSwrxGDA",
+  "nota": "Editor de vídeo do canal Vlog do Editor, ao que tudo indica brasileiro, diz que foi trocado pela IA; conferir se o caso é da própria pessoa, se o áudio original é em português, se houve perda real de cliente ou emprego e se não é chamada para curso.",
+  "achado_em": "2026-12-22"
+ },
+ "qGrfp1YuYOI": {
+  "estado": "fila",
+  "titulo": "La IA me quitó mi trabajo así que ahora pinto cuadros | Xuri Fenton",
+  "canal": "Xuri Fenton",
+  "views": 63059,
+  "url": "https://www.youtube.com/watch?v=qGrfp1YuYOI",
+  "nota": "Xuri Fenton conta em espanhol que a IA tirou seu trabalho e que agora pinta quadros; conferir qual era o trabalho anterior, se a IA foi mesmo a causa citada e se o vídeo não é só divulgação das obras.",
+  "achado_em": "2026-12-22"
  }
 }

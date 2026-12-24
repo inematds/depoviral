@@ -24,6 +24,8 @@ Guia completo (landing + passo a passo): **https://inematds.github.io/depoviral/
 
 | Caso do dia | Canal | Link |
 |---|---|---|
+| “A IA me deixou sem trabalho”: os três sinais que vieram antes da demissão | INEMA FTD (lives3) | https://www.youtube.com/watch?v=K73dBo7lx_4 |
+| Com a IA, ele chegou a trabalhar 12 horas por dia. E ficou sem emprego | INEMA TDS (lives1) | https://www.youtube.com/watch?v=-7qVipnGmus |
 | “Perdi meu trabalho de redator para a IA”: os sinais que vieram meses antes | INEMA FTD (lives3) | https://www.youtube.com/watch?v=EulOkghDVlo |
 | Trocado pela IA, o redator aposta no que nenhuma ferramenta copia | INEMA TDS (lives1) | https://www.youtube.com/watch?v=YHsbSZzDhSs |
 | “Perdi meu emprego para a IA”: os três sinais que o desenvolvedor viu antes do corte | INEMA FTD (lives3) | https://www.youtube.com/watch?v=chiexElOS4w |
