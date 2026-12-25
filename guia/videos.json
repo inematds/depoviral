@@ -2,6 +2,26 @@
  "versao": 1,
  "videos": [
   {
+   "id": "_xWz3Ki0PCE",
+   "titulo": "“A IA levou o meu trampo”: ele é editor de vídeo e continua usando IA",
+   "data": "2026-12-25",
+   "canal": "",
+   "tipo": "exemplo",
+   "formato": "9:16",
+   "idioma": "pt",
+   "fonte": "manual"
+  },
+  {
+   "id": "81VuVB8RuGg",
+   "titulo": "“Me trocaram por uma IA”: os sinais que este editor viu antes de perder o trabalho",
+   "data": "2026-12-25",
+   "canal": "",
+   "tipo": "exemplo",
+   "formato": "9:16",
+   "idioma": "pt",
+   "fonte": "manual"
+  },
+  {
    "id": "VH4zdrkJ-L8",
    "tipo": "explicativo",
    "formato": "16:9",
