@@ -57,6 +57,14 @@ Original story by Emily Hong, ["La IA destruyó mi futuro en China, y la de much
 - Have an independent reviewer check the script and the video before publication.
 - Aim for around 1 minute (or up to 3 for the longer format). Duration alone is no reason to reject a video.
 
+## How much it costs
+
+The guide and the kit are free. You pay for your Claude Code or Codex subscription and for HeyGen, which makes the avatar. Check their official sites for pricing. Transcribing, dubbing, and putting the video together all run on your computer's graphics card, with no usage fees.
+
+- **🧠 AI:** Picks the clips, writes the script, and reviews the text and the video. This uses up the limit on your Claude Code or Codex subscription.
+- **⚙️ Software, no AI:** Downloads the testimonial, transcribes it, creates the voice for the dub, and puts the video together on your computer, without using up your subscription limit.
+- **🔌 External service:** HeyGen: the avatar is created in HeyGen Studio through your paid subscription. The API key only checks on the video and downloads it. Sending to Telegram is optional.
+
 ## What’s in the kit
 
 This kit helps you turn a real testimonial posted on YouTube into a vertical reaction video without filming yourself. The person speaks in their own words, and your avatar reacts. Here’s what you get:

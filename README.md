@@ -57,6 +57,14 @@ Depoimento de origem: Emily Hong, ["La IA destruyó mi futuro en China, y la de 
 - Revisor independente no roteiro e no vídeo antes de publicar.
 - A duração alvo é cerca de 1 minuto (ou até 3 no longo), mas não reprova.
 
+## Quanto custa
+
+O guia e o kit são gratuitos. Você paga a assinatura do Claude Code ou do Codex e a do HeyGen, que faz o avatar: confira os preços nos sites oficiais. Transcrever, dublar e montar roda no seu computador com placa de vídeo, sem cobrança por uso.
+
+- **🧠 IA:** Escolhe trechos, escreve o roteiro e revisa texto e vídeo. Isso gasta o limite da sua assinatura do Claude Code ou do Codex.
+- **⚙️ Programa, sem IA:** Baixa o depoimento, transcreve, faz a voz da dublagem e monta o vídeo no seu computador, sem gastar o limite da assinatura.
+- **🔌 Serviço externo:** HeyGen: o avatar é criado no estúdio, pela assinatura paga. A chave da API só consulta e baixa o vídeo. O envio ao Telegram é opcional.
+
 ## O que vem no kit
 
 Este kit serve para transformar um depoimento real do YouTube num vídeo vertical de react, com a pessoa falando e o seu avatar comentando, sem você gravar. Para isso, você recebe:

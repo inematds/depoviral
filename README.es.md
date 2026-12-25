@@ -57,6 +57,14 @@ El testimonio original es de Emily Hong, ["La IA destruyó mi futuro en China, y
 - El guion y el video pasan por una revisión independiente antes de publicarse.
 - La duración objetivo es de alrededor de 1 minuto (o hasta 3 en el formato largo). La duración por sí sola no es motivo de rechazo.
 
+## Cuánto cuesta
+
+La guía y el kit son gratuitos. Pagas la suscripción de Claude Code o de Codex y la de HeyGen, que crea el avatar: consulta los precios en los sitios oficiales. Transcribir, doblar y editar se hace en tu computadora con tarjeta gráfica, sin cobro por uso.
+
+- **🧠 IA:** Elige fragmentos, escribe el guion y revisa el texto y el video. Esto consume el límite de tu suscripción de Claude Code o de Codex.
+- **⚙️ Programa, sin IA:** Descarga el testimonio, lo transcribe, genera la voz del doblaje y edita el video en tu computadora, sin consumir el límite de la suscripción.
+- **🔌 Servicio externo:** HeyGen: el avatar se crea en el estudio, con la suscripción de pago. La clave de la API solo consulta y descarga el video. El envío a Telegram es opcional.
+
 ## Qué incluye el kit
 
 Este kit te ayuda a convertir un testimonio real publicado en YouTube en un video vertical de reacción sin grabarte: la persona aparece hablando y tu avatar comenta. Para eso, recibes lo siguiente:
