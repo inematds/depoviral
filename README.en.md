@@ -24,6 +24,8 @@ Full guide (landing page and step-by-step instructions): **https://inematds.gith
 
 | Caso do dia | Canal | Link |
 |---|---|---|
+| “Me trocaram por uma IA”: os sinais que este editor viu antes de perder o trabalho | INEMA FTD (lives3) | https://www.youtube.com/watch?v=81VuVB8RuGg |
+| “A IA levou o meu trampo”: ele é editor de vídeo e continua usando IA | INEMA TDS (lives1) | https://www.youtube.com/watch?v=_xWz3Ki0PCE |
 | “A IA me deixou sem trabalho”: os três sinais que vieram antes da demissão | INEMA FTD (lives3) | https://www.youtube.com/watch?v=K73dBo7lx_4 |
 | Com a IA, ele chegou a trabalhar 12 horas por dia. E ficou sem emprego | INEMA TDS (lives1) | https://www.youtube.com/watch?v=-7qVipnGmus |
 | “Perdi meu trabalho de redator para a IA”: os sinais que vieram meses antes | INEMA FTD (lives3) | https://www.youtube.com/watch?v=EulOkghDVlo |

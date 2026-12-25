@@ -230,13 +230,30 @@
   }
  },
  "-YhnSwrxGDA": {
-  "estado": "fila",
+  "estado": "publicado",
   "titulo": "VIDEO EDITOR: THEY REPLACED ME with AI... WHAT NOW?",
   "canal": "Vlog do Editor",
   "views": 86985,
   "url": "https://www.youtube.com/watch?v=-YhnSwrxGDA",
   "nota": "Editor de vídeo do canal Vlog do Editor, ao que tudo indica brasileiro, diz que foi trocado pela IA; conferir se o caso é da própria pessoa, se o áudio original é em português, se houve perda real de cliente ou emprego e se não é chamada para curso.",
-  "achado_em": "2026-12-22"
+  "achado_em": "2026-12-22",
+  "tentativas": 1,
+  "comecou": "2026-12-24 20:30",
+  "edicao": "2026-12-24-vlog-do-editor",
+  "quando": "2026-12-25 12:00",
+  "itens": {
+   "lives3": 5566,
+   "lives1": 5567
+  },
+  "motivo": "",
+  "urls": {
+   "lives3": "https://www.youtube.com/watch?v=81VuVB8RuGg",
+   "lives1": "https://www.youtube.com/watch?v=_xWz3Ki0PCE"
+  },
+  "titulos": {
+   "lives3": "“Me trocaram por uma IA”: os sinais que este editor viu antes de perder o trabalho",
+   "lives1": "“A IA levou o meu trampo”: ele é editor de vídeo e continua usando IA"
+  }
  },
  "qGrfp1YuYOI": {
   "estado": "fila",

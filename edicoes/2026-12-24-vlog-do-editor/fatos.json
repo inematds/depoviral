@@ -1,0 +1,23 @@
+[
+ {"seg": 0.6, "literal": "fui demitido da empresa que eu trabalhava há quase dois anos por conta de IA", "pt": "Manchete do lives3: “ME TROCARAM POR UMA IA... E AGORA?”, título do vídeo dele; esta é a fala que a sustenta.", "uso": "manchete"},
+ {"seg": 46.2, "literal": "a IA levou o meu trampo", "pt": "Manchete do lives1, entre aspas. O complemento E ELE AINDA USA IA vem de 548,3 s.", "uso": "manchete"},
+ {"seg": 0.0, "literal": "É isso aí, fui demitido da empresa que eu trabalhava há quase dois anos por conta de IA.", "pt": "É isso aí, fui demitido da empresa que eu trabalhava há quase dois anos por conta de IA.", "uso": "trecho"},
+ {"seg": 161.06, "literal": "Isso aqui que está acontecendo aqui dentro não vai dar bom, isso vai ser problema.", "pt": "Isso aqui que está acontecendo aqui dentro não vai dar bom. Isso vai ser problema.", "uso": "trecho"},
+ {"seg": 120.44, "literal": "nesses dois anos eu me fechei um pouco com o mercado. Então, assim, eu parei de ficar pegando trabalho, parei de ficar atendendo até outros produtores. Eu tenho a minha produtora, ficou na geladeira.", "pt": "Nesses dois anos eu me fechei um pouco com o mercado. Parei de pegar trabalho e de atender outros produtores. A minha produtora ficou na geladeira.", "uso": "trecho"},
+ {"seg": 288.66, "literal": "quando chegou agora o final do ano, geralmente é quando a gente renova o contrato, e aí veio o aperto de mão do tipo, é isso aí, não vamos mais renovar.", "pt": "No final do ano, quando geralmente se renova o contrato, veio o aperto de mão: não vamos mais renovar.", "uso": "trecho"},
+ {"seg": 46.18, "literal": "a IA levou o meu trampo, mas eu estou muito tranquilo, estou muito bem", "pt": "A IA levou o meu trampo, mas eu estou muito tranquilo, estou muito bem.", "uso": "trecho"},
+ {"seg": 267.72, "literal": "Mas usando assim não é como a gente usa aqui, que é uma ferramenta pra ajudar, otimizar auxiliar, é realmente jogando pra IA e a IA devolve um vídeo pronto editado.", "pt": "Mas usando assim não é como a gente usa aqui, que é uma ferramenta pra ajudar, otimizar, auxiliar. É realmente jogando pra IA e a IA devolve um vídeo pronto, editado.", "uso": "trecho"},
+ {"seg": 546.36, "literal": "agente de edição ajuda muito, eu uso o Clóde aqui com o MCP pra legendar", "pt": "Agente de edição ajuda muito. Eu uso o Claude aqui com o MCP pra legendar. (A transcrição errou “Claude”.)", "uso": "trecho"},
+ {"seg": 456.42, "literal": "Então, eu me reencontrei, falei, cara, eu vou fazer o que eu gosto de fazer, eu gosto de trabalhar com vídeo", "pt": "Então, eu me reencontrei. Falei: cara, eu vou fazer o que eu gosto de fazer. Eu gosto de trabalhar com vídeo.", "uso": "trecho"},
+ {"seg": 55.76, "literal": "Quando eu entrei há um ano e pouco nessa empresa Tudo era maravilhoso Tudo, tudo que eu fazia era maravilhoso", "pt": "Quando entrou na empresa, tudo o que fazia era maravilhoso.", "uso": "fala"},
+ {"seg": 110.2, "literal": "isso foi chegando cada vez mais dentro do nosso setor ali, do marketing que eu fazia parte", "pt": "A IA foi chegando no setor dele, o marketing.", "uso": "fala"},
+ {"seg": 174.7, "literal": "começou a ter muita execução de trabalho com IA, full IA, de pegar um monte de vídeo, jogar dentro de uma IA e pronto", "pt": "Um monte de vídeo ia direto para a IA e já saía editado.", "uso": "fala"},
+ {"seg": 194.0, "literal": "é um troço que não tem ritmo, não tem dinâmica, o corte é feio", "pt": "Ele achava malfeito.", "uso": "fala"},
+ {"seg": 250.0, "literal": "quando isso vem de cima pra baixo por mais que você fale", "pt": "A ordem vinha de cima.", "uso": "fala"},
+ {"seg": 258.46, "literal": "sempre parece que você tá dando de conta sempre parece que você tá sendo o chato da sala", "pt": "Quando falava, se sentia o chato da sala.", "uso": "fala"},
+ {"seg": 280.92, "literal": "Muitas das vezes, 90 % das vezes, estranho, mal editado, mal feito", "pt": "Na maioria das vezes, o vídeo saía estranho.", "uso": "fala"},
+ {"seg": 299.12, "literal": "ali ficou claro para mim que a empresa teve esse entendimento de que, que, cara, por que a gente vai ficar pagando um editor caro", "pt": "Conclusão dele: a empresa não quis mais pagar um editor caro. Ele não conta que a empresa tenha dito isso.", "uso": "fala"},
+ {"seg": 369.94, "literal": "eu vi o quanto eu estava infeliz dentro de uma porra de um setor de marketing", "pt": "Ele andava infeliz no setor de marketing.", "uso": "fala"},
+ {"seg": 422.84, "literal": "eu tinha esquecido o prazer que eu sentia em abrir um programa de edição e montar um vídeo", "pt": "Montar o vídeo ainda é o prazer dele.", "uso": "fala"},
+ {"seg": 597.62, "literal": "Vou focar cada vez mais no canal agora", "pt": "O plano dele é focar no canal.", "uso": "fala"}
+]
