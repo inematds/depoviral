@@ -256,12 +256,29 @@
   }
  },
  "qGrfp1YuYOI": {
-  "estado": "fila",
+  "estado": "publicado",
   "titulo": "La IA me quitó mi trabajo así que ahora pinto cuadros | Xuri Fenton",
   "canal": "Xuri Fenton",
   "views": 63059,
   "url": "https://www.youtube.com/watch?v=qGrfp1YuYOI",
   "nota": "Xuri Fenton conta em espanhol que a IA tirou seu trabalho e que agora pinta quadros; conferir qual era o trabalho anterior, se a IA foi mesmo a causa citada e se o vídeo não é só divulgação das obras.",
-  "achado_em": "2026-12-22"
+  "achado_em": "2026-12-22",
+  "tentativas": 1,
+  "comecou": "2026-12-25 20:30",
+  "edicao": "2026-12-25-xuri-fenton",
+  "quando": "2026-12-26 12:00",
+  "itens": {
+   "lives3": 5662,
+   "lives1": 5663
+  },
+  "motivo": "",
+  "urls": {
+   "lives3": "https://www.youtube.com/watch?v=fsm2pTuepxg",
+   "lives1": "https://www.youtube.com/watch?v=D80Z1wt9q4w"
+  },
+  "titulos": {
+   "lives3": "“A IA me tirou o trabalho”: os 3 sinais que esta ilustradora conta",
+   "lives1": "“A IA tirou o trabalho”: a ilustradora que decidiu ir para a tinta e o pincel"
+  }
  }
 }

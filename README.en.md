@@ -24,6 +24,8 @@ Full guide (landing page and step-by-step instructions): **https://inematds.gith
 
 | Caso do dia | Canal | Link |
 |---|---|---|
+| “A IA me tirou o trabalho”: os 3 sinais que esta ilustradora conta | INEMA FTD (lives3) | https://www.youtube.com/watch?v=fsm2pTuepxg |
+| “A IA tirou o trabalho”: a ilustradora que decidiu ir para a tinta e o pincel | INEMA TDS (lives1) | https://www.youtube.com/watch?v=D80Z1wt9q4w |
 | “Me trocaram por uma IA”: os sinais que este editor viu antes de perder o trabalho | INEMA FTD (lives3) | https://www.youtube.com/watch?v=81VuVB8RuGg |
 | “A IA levou o meu trampo”: ele é editor de vídeo e continua usando IA | INEMA TDS (lives1) | https://www.youtube.com/watch?v=_xWz3Ki0PCE |
 | “A IA me deixou sem trabalho”: os três sinais que vieram antes da demissão | INEMA FTD (lives3) | https://www.youtube.com/watch?v=K73dBo7lx_4 |
