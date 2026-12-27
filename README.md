@@ -24,6 +24,8 @@ Guia completo (landing + passo a passo): **https://inematds.github.io/depoviral/
 
 | Caso do dia | Canal | Link |
 |---|---|---|
+| A IA tirou o emprego de Anya: depois do aviso, só mais dois dias de trabalho | INEMA FTD (lives3) | https://www.youtube.com/watch?v=PiQ3eqIO7Cg |
+| Perdeu o emprego e diz que odeia a IA. Dá para fugir dela? | INEMA TDS (lives1) | https://www.youtube.com/watch?v=r0i5rRyu1mo |
 | “A IA me tirou o trabalho”: os 3 sinais que esta ilustradora conta | INEMA FTD (lives3) | https://www.youtube.com/watch?v=fsm2pTuepxg |
 | “A IA tirou o trabalho”: a ilustradora que decidiu ir para a tinta e o pincel | INEMA TDS (lives1) | https://www.youtube.com/watch?v=D80Z1wt9q4w |
 | “Me trocaram por uma IA”: os sinais que este editor viu antes de perder o trabalho | INEMA FTD (lives3) | https://www.youtube.com/watch?v=81VuVB8RuGg |

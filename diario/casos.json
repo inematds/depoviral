@@ -280,5 +280,72 @@
    "lives3": "“A IA me tirou o trabalho”: os 3 sinais que esta ilustradora conta",
    "lives1": "“A IA tirou o trabalho”: a ilustradora que decidiu ir para a tinta e o pincel"
   }
+ },
+ "Z9XOS5gs-Xs": {
+  "estado": "descartado",
+  "titulo": "\"I Lost my Job to AI at 63 — \"They Said a Machine Could Do It Faster\"",
+  "canal": "Vicki Retired",
+  "views": 51130,
+  "url": "https://www.youtube.com/watch?v=Z9XOS5gs-Xs",
+  "nota": "Pessoa de 63 anos, do canal Vicki Retired, conta que perdeu o emprego para a IA porque disseram que a máquina fazia mais rápido; conferir qual era a profissão, se é a própria pessoa falando para a câmera e se não é relato lido por narrador ou gerado por IA, já que o título vem entre aspas.",
+  "achado_em": "2026-12-26",
+  "tentativas": 1,
+  "comecou": "2026-12-26 20:30",
+  "edicao": "2026-12-26-vicki-retired",
+  "motivo": "vídeo lives1 não passou: fila-vaga render saiu 1: REPROVOU: o avatar não fala o roteiro (22/28): Ela fala de uns sete anos antes do vídeo, que é de dois mil"
+ },
+ "WWMndw4I0i8": {
+  "estado": "fila",
+  "titulo": "I lost my job to AI at 49. Starting over.",
+  "canal": "Professional Side-Quester",
+  "views": 42794,
+  "url": "https://www.youtube.com/watch?v=WWMndw4I0i8",
+  "nota": "Pessoa de 49 anos conta que perdeu o emprego para a IA e está recomeçando do zero; conferir a profissão, se a IA foi mesmo a causa da demissão e se o vídeo não vira venda de curso ou renda extra.",
+  "achado_em": "2026-12-26"
+ },
+ "ZqHq_oLJbQ4": {
+  "estado": "fila",
+  "titulo": "I Was Fired! I Lost My Job to AI in Tokyo 🇯🇵",
+  "canal": "Hopeless Salaryman in Tokyo",
+  "views": 17705,
+  "url": "https://www.youtube.com/watch?v=ZqHq_oLJbQ4",
+  "nota": "Trabalhador assalariado em Tóquio conta que foi demitido e perdeu o emprego para a IA; conferir a função que exercia, se aparece falando para a câmera e se o relato é real, não humor ou personagem.",
+  "achado_em": "2026-12-26"
+ },
+ "DfBWl-3jioQ": {
+  "estado": "fila",
+  "titulo": "AI Took My Job at 30. I Had to Start Over.",
+  "canal": "Thinh's Life",
+  "views": 60743,
+  "url": "https://www.youtube.com/watch?v=DfBWl-3jioQ",
+  "nota": "Pessoa conta que perdeu o trabalho para a IA aos 30 anos e teve de recomeçar, em vídeo de 3 dias com cerca de 60 mil visualizações; conferir a profissão, como a IA causou a perda e se não há venda de curso.",
+  "achado_em": "2026-12-26"
+ },
+ "VspaN7EQMz4": {
+  "estado": "publicado",
+  "titulo": "AI took my job.",
+  "canal": "Anya Nova",
+  "views": 95930,
+  "url": "https://www.youtube.com/watch?v=VspaN7EQMz4",
+  "nota": "Anya Nova conta em primeira pessoa que a IA tomou seu emprego; conferir a profissão, se a perda já aconteceu de fato e se é relato pessoal para a câmera, não análise ou publicidade.",
+  "achado_em": "2026-12-26",
+  "tentativas": 1,
+  "comecou": "2026-12-26 23:02",
+  "edicao": "2026-12-26-anya-nova",
+  "quando": "2026-12-27 12:00",
+  "itens": {
+   "lives3": 5762,
+   "lives1": 5763
+  },
+  "motivo": "",
+  "urls": {
+   "lives3": "https://www.youtube.com/watch?v=PiQ3eqIO7Cg",
+   "lives1": "https://www.youtube.com/watch?v=r0i5rRyu1mo"
+  },
+  "avisado": true,
+  "titulos": {
+   "lives3": "A IA tirou o emprego de Anya: depois do aviso, só mais dois dias de trabalho",
+   "lives1": "Perdeu o emprego e diz que odeia a IA. Dá para fugir dela?"
+  }
  }
 }

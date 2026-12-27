@@ -1,0 +1,116 @@
+[
+ {
+  "seg": 11.5,
+  "literal": "I was talking about that potentially I'm going to lose my job to AI. And I lost it.",
+  "pt": "Eu falei que talvez fosse perder meu emprego para a IA. E perdi.",
+  "uso": "manchete"
+ },
+ {
+  "seg": 11.5,
+  "literal": "I was talking about that potentially I'm going to lose my job to AI. And I lost it.",
+  "pt": "Eu falei que talvez fosse perder meu emprego para a IA. E perdi.",
+  "uso": "trecho"
+ },
+ {
+  "seg": 197.3,
+  "literal": "still had to work which is you know whatever but I only have to work two more days after they told me",
+  "pt": "Ainda tive que trabalhar, tanto faz, mas são só mais dois dias depois que me avisaram.",
+  "uso": "trecho"
+ },
+ {
+  "seg": 65.5,
+  "literal": "because I had to call a law firm, I was answered by an AI bot",
+  "pt": "Precisei ligar para um escritório de advocacia e quem me atendeu foi um robô de IA.",
+  "uso": "trecho"
+ },
+ {
+  "seg": 141.6,
+  "literal": "that was someone's job a receptionist a customer you know care person does not have a job there",
+  "pt": "Aquilo era o emprego de alguém. Uma pessoa na recepção, no atendimento, não tem emprego ali.",
+  "uso": "trecho"
+ },
+ {
+  "seg": 24.8,
+  "literal": "I'm now jobless for the foreseeable future.",
+  "pt": "Agora estou sem emprego, por tempo indeterminado.",
+  "uso": "trecho"
+ },
+ {
+  "seg": 83.4,
+  "literal": "basically ai is everywhere and i hate it i hate it with a deep passion",
+  "pt": "A IA está em todo lugar, e eu odeio isso. Odeio com todas as forças.",
+  "uso": "trecho"
+ },
+ {
+  "seg": 86.3,
+  "literal": "i hate it i hate it with a deep passion",
+  "pt": "Odeio isso. Odeio com todas as forças. (isso = a IA)",
+  "uso": "manchete"
+ },
+ {
+  "seg": 156.7,
+  "literal": "but of course the majority of the stuff that you know has to do with AI is completely out of my control so I can't really really do too much but I will do as much as I can",
+  "pt": "Mas a maior parte do que envolve IA está fora do meu controle. Então não dá pra fazer muita coisa, mas vou fazer tudo o que eu puder.",
+  "uso": "trecho"
+ },
+ {
+  "seg": 181.0,
+  "literal": "I hope that we can retain like the human beauty of imperfection of creating your own things about sharing with other people and not AI",
+  "pt": "Eu espero que a gente consiga manter a beleza humana da imperfeição: criar as próprias coisas, dividir com outras pessoas, e não com a IA.",
+  "uso": "trecho"
+ },
+ {
+  "seg": 612.2,
+  "literal": "besides that I feel good I feel positive about the future",
+  "pt": "Fora isso, eu estou bem. Vejo o futuro com otimismo.",
+  "uso": "trecho"
+ },
+ {
+  "seg": 9.2,
+  "literal": "in my last video, as a quick little update, I was talking about that potentially I'm going to lose my job to AI.",
+  "pt": "No vídeo anterior, já tinha contado que podia perder o emprego para a IA.",
+  "uso": "fala"
+ },
+ {
+  "seg": 18.9,
+  "literal": "My last day is on Friday",
+  "pt": "O último dia é na sexta.",
+  "uso": "fala"
+ },
+ {
+  "seg": 191.4,
+  "literal": "today is Thursday so tomorrow's my last day",
+  "pt": "Hoje é quinta, então amanhã é o último dia.",
+  "uso": "fala"
+ },
+ {
+  "seg": 62.3,
+  "literal": "I can really see how AI is developing, because I had to call a law firm",
+  "pt": "Dá para ver como a IA está avançando, porque precisei ligar para um escritório de advocacia.",
+  "uso": "fala"
+ },
+ {
+  "seg": 90.9,
+  "literal": "we as a family are not consuming anything that has ai in it like any youtube videos any music videos or any music any songs",
+  "pt": "Em casa não consomem nada que tenha IA: vídeos do YouTube, clipes, músicas.",
+  "uso": "fala"
+ },
+ {
+  "seg": 102.7,
+  "literal": "even before i was fired or even knew that i was potentially going to be fired we already stopped using anything ai",
+  "pt": "Antes mesmo da demissão, já tinham parado de usar qualquer coisa com IA.",
+  "uso": "fala"
+ },
+ {
+  "seg": 28.9,
+  "literal": "until obviously i can find something",
+  "pt": "Até encontrar alguma coisa, claro. (ainda sem emprego novo)",
+  "uso": "fala"
+ },
+ {
+  "seg": 574.5,
+  "literal": "i finished my work that's my last day",
+  "pt": "Terminei o trabalho, é o meu último dia. (mesma gravação do trecho de 612 s)",
+  "uso": "fala"
+ }
+]
